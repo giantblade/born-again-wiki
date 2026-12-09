@@ -59,7 +59,6 @@ const hasNote = !!noteFor('enemies', slug);
 			{attacks.length ? (
 				<div class="attack-grid">{attacks.map((_, i) => <AttackCard def={def} index={i} />)}</div>
 			) : <p>None.</p>}
-			{attacks.length > 0 && <p class="edit-hint">Damage is before the target’s defense.</p>}
 
 			<Notes section="enemies" slug={slug} />
 		</div>
@@ -67,6 +66,7 @@ const hasNote = !!noteFor('enemies', slug);
 	<HoverTips defs={drops.flatMap((d) => d.items)} />
 </StarlightPage>
 <style>
-	.attack-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0.75rem; }
+	/* one attack a row, on shared columns: icon, damage, shots, range or radius */
+	.attack-grid { display: grid; grid-template-columns: max-content max-content max-content 1fr; gap: 0.6rem 0.75rem; align-items: center; justify-content: start; }
 	.attack-grid > * { margin: 0 !important; }
 </style>

@@ -107,6 +107,20 @@
 		"w": 12,
 		"h": 12
 	},
+	"world-ui-outline-shadow-inner": {
+		"w": 8,
+		"h": 8,
+		"border": [
+			3,
+			3,
+			3,
+			3
+		]
+	},
+	"world-ui-paths-center": {
+		"w": 34,
+		"h": 34
+	},
 	"world-ui-scroll": {
 		"w": 16,
 		"h": 16,

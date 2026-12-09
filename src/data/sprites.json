@@ -6159,6 +6159,111 @@
 		"h": 11,
 		"frames": 1
 	},
+	"paths-a-agility": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"paths-a-agility-power": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-a-agility-support": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-a-defense": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"paths-a-defense-agility": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-a-defense-finesse": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-a-defense-power": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-a-defense-support": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-a-finesse": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"paths-a-finesse-agility": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-a-finesse-focus": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-a-finesse-power": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-a-finesse-support": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-a-focus": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"paths-a-focus-agility": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-a-focus-agility-support": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-a-focus-power": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-a-focus-support": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-a-power": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"paths-a-power-support": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-a-support": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
 	"paths-agility-cd": {
 		"w": 9,
 		"h": 8,
@@ -6180,6 +6285,11 @@
 		"frames": 1
 	},
 	"paths-block-big": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"paths-block-med": {
 		"w": 11,
 		"h": 11,
 		"frames": 1
@@ -6219,6 +6329,41 @@
 		"h": 10,
 		"frames": 1
 	},
+	"paths-crit-med": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-d-agility": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-d-defense": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-d-finesse": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-d-focus": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-d-power": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-d-support": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
 	"paths-dagger-cd": {
 		"w": 10,
 		"h": 8,
@@ -6237,6 +6382,111 @@
 	"paths-dot-immunity": {
 		"w": 12,
 		"h": 12,
+		"frames": 1
+	},
+	"paths-h-agility": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-h-agility-power": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-h-agility-support": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-h-defense": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-h-defense-agility": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-h-defense-finesse": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-h-defense-power": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-h-defense-support": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-h-finesse": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-h-finesse-agility": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-h-finesse-focus": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-h-finesse-power": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-h-finesse-support": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-h-focus": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-h-focus-agility": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-h-focus-agility-support": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-h-focus-power": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-h-focus-support": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-h-power": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-h-power-support": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-h-support": {
+		"w": 10,
+		"h": 10,
 		"frames": 1
 	},
 	"paths-hammer-cd": {
@@ -6274,6 +6524,11 @@
 		"h": 9,
 		"frames": 1
 	},
+	"paths-kill-cd": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
 	"paths-kill-heal": {
 		"w": 9,
 		"h": 9,
@@ -6284,10 +6539,35 @@
 		"h": 9,
 		"frames": 1
 	},
+	"paths-line": {
+		"w": 11,
+		"h": 1,
+		"frames": 1
+	},
+	"paths-modifier": {
+		"w": 24,
+		"h": 24,
+		"frames": 1
+	},
+	"paths-modifier-active": {
+		"w": 16,
+		"h": 16,
+		"frames": 1
+	},
 	"paths-node": {
 		"w": 7,
 		"h": 7,
 		"frames": 1
+	},
+	"paths-node-active": {
+		"w": 14,
+		"h": 14,
+		"frames": 1
+	},
+	"paths-receiver": {
+		"w": 24,
+		"h": 24,
+		"frames": 2
 	},
 	"paths-rooted": {
 		"w": 9,
@@ -6321,6 +6601,11 @@
 	},
 	"paths-stunned": {
 		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-support-cd": {
+		"w": 11,
 		"h": 8,
 		"frames": 1
 	},
@@ -6360,6 +6645,11 @@
 		"frames": 1
 	},
 	"paths-true-big": {
+		"w": 10,
+		"h": 9,
+		"frames": 1
+	},
+	"paths-true-med": {
 		"w": 10,
 		"h": 9,
 		"frames": 1

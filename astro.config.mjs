@@ -74,6 +74,11 @@ export default defineConfig({
 					items: [
 						{ label: 'Food', link: '/consumables/food/' },
 						{ label: 'Potions', link: '/consumables/potions/' },
+						{ label: 'Crystals', link: '/consumables/crystals/' },
+						{ label: 'Spirits', link: '/consumables/spirits/' },
+						{ label: 'Bells', link: '/consumables/bells/' },
+						{ label: 'Quests', link: '/consumables/quests/' },
+						{ label: 'Spawners', link: '/consumables/spawners/' },
 						{ label: 'Other items', link: '/consumables/other/' },
 					],
 				},

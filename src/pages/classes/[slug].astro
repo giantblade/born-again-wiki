@@ -4,10 +4,11 @@ import Sprite from '../../components/Sprite.astro';
 import ItemLink from '../../components/ItemLink.astro';
 import HoverTips from '../../components/HoverTips.astro';
 import Notes from '../../components/Notes.astro';
+import CrystalPaths from '../../components/CrystalPaths.astro';
 import { ogImageHead } from '../../lib/og';
 import { categories, classes, enumText, get, itemsIn, slugOf, textureOf, type Def } from '../../lib/game';
 import { archetypeOf, field, list, num, statIcons, statKeys, statNames, statTypes, statAtLevel } from '../../lib/model';
-import { modifiersTooltip, styleColor } from '../../lib/tooltip';
+import { styleColor } from '../../lib/tooltip';
 import { noteEditUrl, noteFor } from '../../lib/notes';
 
 export function getStaticPaths() {
@@ -21,7 +22,6 @@ const rows = statTypes.map((s) => ({ s, name: statNames[s], lo: num(stats, statK
 const slots = list(def, 'slotTypes').map((x) => String(x).toLowerCase());
 const slotCategories = slots.map((s) => ({ slot: s, category: categories.find((c) => c.slotTypes.includes(s)) }));
 const starting = list(def, 'defaultItems').map((t) => get(t)).filter(Boolean) as Def[];
-const paths = list(def, 'crystalPaths');
 const gear = slotCategories.flatMap(({ category }) => (category ? itemsIn(category) : []));
 const hasNote = !!noteFor('classes', slug);
 const style = String(def.style ?? slotCategories.find((x) => ['power', 'agility', 'focus', 'support'].includes(x.slot))?.slot ?? 'power').toLowerCase();
@@ -80,26 +80,7 @@ const style = String(def.style ?? slotCategories.find((x) => ['power', 'agility'
 			</table></div>
 
 			<h2 id="crystal-paths">Crystal paths</h2>
-			<p>What each path gives once its crystals are filled.</p>
-			<div class="table-scroll"><table class="wiki-table">
-				<thead><tr><th>Path</th><th class="num">Crystals</th><th>Gives</th></tr></thead>
-				<tbody>
-					{paths.map((p) => {
-						const styles = list(p, 'styles').map((x) => String(x).toLowerCase());
-						const mods = list(p, 'modifiers');
-						return (
-							<tr>
-								<td>
-									{styles.map((st, i) => <>{i > 0 && ' / '}<strong style={`color:${styleColor(st)}`}>{enumText('abilitystyle', st)}</strong></>)}
-									{p.choice && <small> (choice)</small>}
-								</td>
-								<td class="num">{num(p, 'count', 1)}</td>
-								<td>{mods.length ? <div class="ba-tooltip inline-mods" set:html={modifiersTooltip(def, mods)} /> : '—'}</td>
-							</tr>
-						);
-					})}
-				</tbody>
-			</table></div>
+			<CrystalPaths def={def} />
 
 			<Notes section="classes" slug={slug} />
 		</div>
@@ -120,7 +101,4 @@ const style = String(def.style ?? slotCategories.find((x) => ['power', 'agility'
 </script>
 <style>
 	.level-pick { display: flex; gap: 0.5rem; align-items: center; margin: 0.5rem 0; }
-	.inline-mods { width: auto; border: 0; padding: 0; filter: none; text-align: left; color: inherit; font-family: inherit; }
-	.inline-mods :global(.tt-row) { justify-content: flex-start; }
-	:global(:root[data-theme='dark']) .inline-mods :global(.sub) { color: var(--sl-color-gray-3); }
 </style>

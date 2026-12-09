@@ -4,33 +4,25 @@ import type { Drop } from '../lib/drops';
 
 interface Props { drops: Drop[] }
 const { drops } = Astro.props;
-const groups = [
-	{ title: '', drops: drops.filter((d) => !d.topDamage) },
-	{ title: '100% Contribution', drops: drops.filter((d) => d.topDamage) },
-].filter((g) => g.drops.length);
 const named = (list: Drop[]) => [...new Set(list.filter((d) => d.kind === 'items' && !d.label).flatMap((d) => d.items))];
-// groups, highest tier first; one whose items all show elsewhere (a Fallback's narrower half) adds nothing
+// groups, highest tier first; one whose items all show elsewhere (a Fallback's narrower half) adds nothing,
+// and one named twice (dropped both normally and for 100% contribution) shows once
 const pools = (list: Drop[]) => {
-	const all = list.filter((d) => d.label);
+	const all = list.filter((d) => d.label).filter((d, i, a) => a.findIndex((e) => e.label === d.label && e.items.length >= d.items.length) === i);
 	const shown = new Set(named(list));
 	return all
 		.filter((p, i) => !p.items.every((d) => shown.has(d) || all.some((q, j) => j !== i && q.items.length > p.items.length && q.items.includes(d))))
 		.sort((a, b) => (b.tier ?? Infinity) - (a.tier ?? Infinity));
 };
 ---
-{groups.map((g) => (
-	<>
-		{g.title && <h3>{g.title}</h3>}
-		{named(g.drops).length > 0 && (
-			<ul class="drop-items">{named(g.drops).map((d) => <li><ItemLink def={d} /></li>)}</ul>
-		)}
-		{pools(g.drops).map((p) => (
-			<details class="drop-pool">
-				<summary>{p.label} <small>({p.items.length})</small></summary>
-				<ul class="drop-items">{p.items.map((d) => <li><ItemLink def={d} /></li>)}</ul>
-			</details>
-		))}
-	</>
+{named(drops).length > 0 && (
+	<ul class="drop-items">{named(drops).map((d) => <li><ItemLink def={d} /></li>)}</ul>
+)}
+{pools(drops).map((p) => (
+	<details class="drop-pool">
+		<summary>{p.label} <small>({p.items.length})</small></summary>
+		<ul class="drop-items">{p.items.map((d) => <li><ItemLink def={d} /></li>)}</ul>
+	</details>
 ))}
 <style>
 	.drop-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0.25rem 1rem; list-style: none; padding: 0; }

@@ -86,7 +86,8 @@ async function main() {
 	await mkdir(spriteDir, { recursive: true });
 	const spriteIndex: Record<string, { w: number; h: number; frames: number }> = {};
 	for (const anim of anims) {
-		if (!wanted.has(anim.name)) continue;
+		// paths-*: the crystal path pieces (slots, lines, node frames) class pages draw the paths with
+		if (!wanted.has(anim.name) && !anim.name.startsWith('paths-')) continue;
 		// DefinitionExtensions.GetDisplayLoop
 		const loop = ['slot', 'still', 'attack-0'].map((n) => anim.loops.find((l) => l.name === n)).find(Boolean) ?? anim.loops[0];
 		const frame = loop?.frames[0];

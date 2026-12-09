@@ -103,7 +103,13 @@ export function urlOf(d: Def | undefined): string | undefined {
 	return `/${section}/${slugOf(d)}/`;
 }
 
-export type Category = { group: string; slug: string; label: string; slotTypes: string[] };
+/** A slot type's items, or (match) those its test picks out of the rest. */
+export type Category = { group: string; slug: string; label: string; slotTypes: string[]; match?: (d: Def) => boolean };
+
+/** The game's style order (AbilityStyle) and each style's crystal (s_crystalMapping). */
+export const crystalTypes: Record<string, string> = { defense: '0x508', finesse: '0x505', focus: '0x504', agility: '0x507', power: '0x503', support: '0x506' };
+const usesAction = (d: Def, cls: string) =>
+	((d.consumable as { actions?: { class?: string }[] } | undefined)?.actions ?? []).some((a) => a.class === cls);
 
 export const categories: Category[] = [
 	{ group: 'weapons', slug: 'swords', label: 'Swords', slotTypes: ['sword'] },
@@ -125,17 +131,22 @@ export const categories: Category[] = [
 	{ group: 'armor', slug: 'accessories', label: 'Accessories', slotTypes: ['accessory'] },
 	{ group: 'consumables', slug: 'food', label: 'Food', slotTypes: ['food'] },
 	{ group: 'consumables', slug: 'potions', label: 'Potions', slotTypes: ['potion'] },
+	{ group: 'consumables', slug: 'crystals', label: 'Crystals', slotTypes: [], match: (d) => Object.values(crystalTypes).includes(d.type) },
+	{ group: 'consumables', slug: 'spirits', label: 'Spirits', slotTypes: [], match: (d) => usesAction(d, 'experience') },
+	{ group: 'consumables', slug: 'bells', label: 'Bells', slotTypes: ['bell'] },
+	{ group: 'consumables', slug: 'quests', label: 'Quests', slotTypes: [], match: (d) => usesAction(d, 'quest') },
+	{ group: 'consumables', slug: 'spawners', label: 'Spawners', slotTypes: [], match: (d) => usesAction(d, 'spawn') },
 	{ group: 'consumables', slug: 'other', label: 'Other items', slotTypes: [] },
 ];
 
-const categorized = new Set(categories.flatMap((c) => c.slotTypes));
+// an item's category: the one for its slot type, else the first whose test it passes, else Other
 export const categoryOf = (d: Def) =>
-	categories.find((c) => c.slotTypes.includes(norm(d.slotType))) ?? categories.find((c) => c.slug === 'other')!;
+	categories.find((c) => c.slotTypes.includes(norm(d.slotType))) ??
+	categories.find((c) => c.match?.(d)) ??
+	categories.find((c) => c.slug === 'other')!;
 
 export function itemsIn(category: Category): Def[] {
-	const list = category.slotTypes.length
-		? items.filter((d) => category.slotTypes.includes(norm(d.slotType)))
-		: items.filter((d) => !categorized.has(norm(d.slotType)));
+	const list = items.filter((d) => categoryOf(d) === category);
 	return list.sort((a, b) => (a.level ?? 0) - (b.level ?? 0) || rarityIndex(a.rarity) - rarityIndex(b.rarity) || a.name.localeCompare(b.name));
 }
 

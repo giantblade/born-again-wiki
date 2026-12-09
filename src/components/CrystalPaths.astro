@@ -1,0 +1,573 @@
+---
+// A class's crystal paths, drawn as the game draws them (the game client CrystalMenu) and filled by the game's rules
+// (the game server EntityDataExtensions.AddCrystal / RemoveCrystal): click an open slot to place a crystal, a crystal to
+// take one out. The placed crystals are kept in the link (#crystals=…), so a build can be shared.
+import { crystalTypes, definitions, pixel, sprites, textureOf, uiSprites, type Def } from '../lib/game';
+import { list, num, statIcons, statNames, statTypes } from '../lib/model';
+import { modifiersTooltip, scrollStyle, styleColor } from '../lib/tooltip';
+import { enumText } from '../lib/game';
+
+interface Props { def: Def }
+const { def } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+// the game's style order (AbilityStyle) and each style's crystal (s_crystalMapping): crystalTypes
+const styleOrder = ['defense', 'finesse', 'focus', 'agility', 'power', 'support'];
+// each crystal adds one of its stat (StatType = style - 1), Health five (ClientSimulation's CrystalData handler)
+const crystals = Object.fromEntries(
+	styleOrder.map((style) => {
+		const item = definitions.find((d) => d.type === crystalTypes[style]);
+		const texture = item && [item.texture, ...list(item, 'textures')].find((t) => typeof t === 'string' && sprites[t]);
+		const stat = statTypes[styleOrder.indexOf(style)];
+		const icon = statIcons[stat];
+		return [style, {
+			name: item?.name ?? style, texture: texture ?? '', label: enumText('abilitystyle', style), color: styleColor(style),
+			stat: statNames[stat], perCrystal: stat === 'maxhealth' ? 5 : 1, statIcon: uiSprites[icon] ? { name: icon, w: uiSprites[icon].w, h: uiSprites[icon].h } : null,
+		}];
+	}),
+);
+
+const raw = list(def, 'crystalPaths');
+const paths = raw.map((p) => ({
+	id: String(p.id ?? ''),
+	root: String(p.root ?? ''),
+	choice: !!p.choice,
+	fancy: !!p.fancy,
+	count: num(p, 'count', 1),
+	dir: String(p.direction ?? 'right').toLowerCase(),
+	styles: list(p, 'styles').map((s) => String(s).toLowerCase()),
+	icon: typeof p.icon === 'string' && sprites[p.icon] ? p.icon : '',
+	mods: list(p, 'modifiers').length > 0,
+}));
+const tips = raw.map((p) => modifiersTooltip(def, list(p, 'modifiers')));
+const spriteInfo = Object.fromEntries(
+	Object.entries(sprites).filter(([name]) => name.startsWith('paths-') || name === textureOf(def) || Object.values(crystals).some((c) => c.texture === name)),
+);
+// the menu's middle: its decor (world-ui-paths-center) under the paths, the class's portrait over them
+const portrait = textureOf(def);
+const ui = (name: string) => (uiSprites[name] ? { name, w: uiSprites[name].w, h: uiSprites[name].h } : null);
+const data = {
+	paths, crystals, styleOrder, sprites: spriteInfo, base, pixel,
+	center: ui('world-ui-paths-center'),
+	portrait: portrait ? { name: portrait, w: sprites[portrait].w, h: sprites[portrait].h } : null,
+};
+const inner = uiSprites['world-ui-outline-shadow-inner'];
+const scroll = scrollStyle('world-ui-scroll');
+---
+{paths.length > 0 && (
+	<div class="crystal-paths not-content" data-crystal-paths>
+		<script type="application/json" set:html={JSON.stringify(data)} />
+		<div hidden>
+			{tips.map((html, i) => html && <template data-tip-for={`crystal-path-${i}`}><div class="ba-tooltip not-content" style={scroll} set:html={html} /></template>)}
+			{tips.map((html, i) => html && <template data-gives-for={i}><div class="ba-tooltip inline-mods" set:html={html} /></template>)}
+		</div>
+		<div class="cp-toolbar">
+			<p class="cp-help">Pick an open slot to place a crystal; pick a crystal to take it out.</p>
+			<div class="cp-actions">
+				<button type="button" data-cp-copy>Copy link</button>
+				<button type="button" data-cp-reset>Clear</button>
+			</div>
+		</div>
+		<div class="cp-frame" style={scrollStyle('world-ui-scroll')}>
+			<div class="cp-inner" style={inner ? `--inner:url('${base}/ui/world-ui-outline-shadow-inner.png');--inner-slice:${inner.border?.join(' ')}` : ''}>
+				<div class="cp-board-scroll"><div class="cp-board" data-cp-board></div></div>
+			</div>
+		</div>
+		<p class="cp-message" data-cp-message role="status" aria-live="polite"></p>
+		<div class="cp-summary">
+			<div>
+				<h3>Crystals</h3>
+				<ul class="cp-tally" data-cp-tally></ul>
+			</div>
+			<div>
+				<h3>Stats</h3>
+				<ul class="cp-tally" data-cp-stats></ul>
+			</div>
+			<div>
+				<h3>Gives</h3>
+				<div class="cp-gives" data-cp-gives><p class="cp-none">Fill a path to see what it gives.</p></div>
+			</div>
+		</div>
+		<div class="cp-picker" data-cp-picker hidden></div>
+	</div>
+)}
+
+<style>
+	.crystal-paths { margin-top: 1rem; }
+	.cp-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; }
+	.cp-help { margin: 0; font-size: var(--sl-text-sm); color: var(--sl-color-gray-3); }
+	.cp-actions { display: flex; gap: 0.5rem; }
+	.cp-actions button, .cp-picker button {
+		font: inherit; font-size: var(--sl-text-sm); cursor: pointer; color: var(--sl-color-white);
+		background: var(--sl-color-gray-6); border: 1px solid var(--sl-color-gray-5); border-radius: 0.375rem; padding: 0.3rem 0.7rem;
+	}
+	.cp-actions button:hover, .cp-picker button:hover { border-color: var(--sl-color-gray-3); }
+	@media (pointer: coarse) { .cp-actions button, .cp-picker button { min-height: 44px; padding-inline: 1rem; } }
+	/* the menu (world-ui-scroll), and in it the paths' own panel: tan, with an inner shadow (world-ui-outline-shadow-inner) */
+	/* the scroll's right edge is 3 pixels thinner than its left (borders 8 6 7 9): even it out */
+	.cp-frame { margin-top: 0.75rem; padding-right: calc(3 * var(--px)); padding-left: calc(1 * var(--px)); border-style: solid; border-image-repeat: stretch; image-rendering: pixelated; background-clip: padding-box; }
+	.cp-inner { position: relative; background: #ac8974; }
+	.cp-inner::after {
+		content: ''; position: absolute; inset: calc(-1 * var(--px)); pointer-events: none; image-rendering: pixelated;
+		border: calc(3 * var(--px)) solid transparent; border-image: var(--inner) var(--inner-slice) stretch;
+	}
+	.cp-board-scroll { overflow: auto; }
+	.cp-board { position: relative; margin: auto; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+	.cp-board :global(img) { -webkit-touch-callout: none; }
+	.cp-board :global(img) { position: absolute; box-sizing: content-box; image-rendering: pixelated; translate: -50% -50%; pointer-events: none; }
+	.cp-board :global(img.cp-click), .cp-board :global(img[data-tip]) { pointer-events: auto; }
+	.cp-board :global(img.cp-click) { cursor: pointer; }
+	.cp-board :global(img.cp-click:hover) { filter: brightness(1.35); }
+	.cp-board :global(img.cp-line-v) { rotate: 90deg; }
+	.cp-message { min-height: 1.5em; margin: 0.4rem 0 0; font-size: var(--sl-text-sm); color: var(--sl-color-orange); }
+	.cp-summary { display: grid; grid-template-columns: repeat(3, minmax(9rem, 1fr)); gap: 1rem 2rem; margin-top: 0.5rem; }
+	@container (max-width: 40rem) { .cp-summary { grid-template-columns: 1fr 1fr; } .cp-summary > :last-child { grid-column: 1 / -1; } }
+	.cp-summary h3 { margin: 0 0 0.5rem; font-size: var(--sl-text-base); }
+	.cp-tally { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.25rem; }
+	.cp-tally :global(li) { display: flex; align-items: center; gap: 0.5rem; margin: 0; }
+	.cp-tally :global(img) { image-rendering: pixelated; }
+	.cp-tally :global(.cp-total) { margin-top: 0.25rem; padding-top: 0.25rem; border-top: 1px solid var(--sl-color-hairline); }
+	.cp-gives { display: grid; gap: 0.5rem; }
+	.cp-gives :global(.cp-give) { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem;
+		padding-bottom: 0.5rem; border-bottom: 1px solid var(--sl-color-hairline); }
+	.cp-gives :global(.cp-give:last-child) { padding-bottom: 0; border-bottom: 0; }
+	.cp-gives :global(.tt-row) { flex-wrap: nowrap; align-items: flex-start; }
+	.cp-gives :global(.tt-row img) { flex: none; }
+	.cp-none { margin: 0; color: var(--sl-color-gray-3); font-size: var(--sl-text-sm); }
+	.cp-picker {
+		position: fixed; z-index: 50; display: flex; flex-direction: column; gap: 0.35rem; padding: 0.5rem;
+		background: var(--sl-color-black); border: 1px solid var(--sl-color-gray-5); border-radius: 0.5rem; box-shadow: var(--sl-shadow-md);
+	}
+	.cp-picker[hidden] { display: none; }
+	.cp-picker button { display: flex; align-items: center; gap: 0.5rem; text-align: start; }
+	.cp-picker :global(img) { image-rendering: pixelated; }
+</style>
+
+<script>
+	type Path = { id: string; root: string; choice: boolean; fancy: boolean; count: number; dir: string; styles: string[]; icon: string; mods: boolean };
+	type Data = {
+		paths: Path[];
+		crystals: Record<string, { name: string; texture: string; label: string; color: string; stat: string; perCrystal: number; statIcon: { name: string; w: number; h: number } | null }>;
+		styleOrder: string[];
+		sprites: Record<string, { w: number; h: number }>;
+		base: string;
+		pixel: number;
+		center: { name: string; w: number; h: number } | null;
+		portrait: { name: string; w: number; h: number } | null;
+	};
+	type Point = { path: number; j: number };
+
+	const GRID = 14; // the game's CrystalMenu spacing, in its pixels
+	const DIRS: Record<string, [number, number]> = { right: [1, 0], up: [0, 1], left: [-1, 0], down: [0, -1] };
+
+	for (const root of document.querySelectorAll<HTMLElement>('[data-crystal-paths]')) setup(root);
+
+	function setup(root: HTMLElement) {
+		const data = JSON.parse(root.querySelector('script[type="application/json"]')!.textContent!) as Data;
+		const { paths, crystals, styleOrder, sprites, base, center, portrait } = data;
+		const board = root.querySelector<HTMLElement>('[data-cp-board]')!;
+		const scroller = board.parentElement!;
+		const message = root.querySelector<HTMLElement>('[data-cp-message]')!;
+		const tally = root.querySelector<HTMLElement>('[data-cp-tally]')!;
+		const gives = root.querySelector<HTMLElement>('[data-cp-gives]')!;
+		const statList = root.querySelector<HTMLElement>('[data-cp-stats]')!;
+		const picker = root.querySelector<HTMLElement>('[data-cp-picker]')!;
+
+		const touch = matchMedia('(pointer: coarse)');
+		const index = new Map(paths.map((p, i) => [p.id, i]));
+		const parentOf = (i: number) => index.get(paths[i].root) ?? -1;
+		const dirOf = (i: number) => DIRS[paths[i].dir] ?? DIRS.right;
+
+		// CrystalPathGraph.GetOffset: where a path's first crystal sits
+		const offsets = paths.map((_, start) => {
+			let [x, y] = [0, 0];
+			let count = 1;
+			let i = start;
+			while (i >= 0) {
+				const [dx, dy] = dirOf(i);
+				x += dx * count; y += dy * count;
+				const parent = parentOf(i);
+				if (parent >= 0) {
+					if (paths[parent].choice) { x -= dx; y -= dy; }
+					count = paths[parent].count + 1;
+				}
+				i = parent;
+			}
+			return [x, y] as [number, number];
+		});
+
+		// CrystalPathGraph.GenerateBlocks: a cell two paths share is one slot, and filling it closes the other path
+		const cells = new Map<string, Point[]>();
+		paths.forEach((p, i) => {
+			const [dx, dy] = dirOf(i);
+			for (let j = 0; j < p.count; j++) {
+				const key = `${offsets[i][0] + dx * j},${offsets[i][1] + dy * j}`;
+				const points = cells.get(key) ?? [];
+				points.push({ path: i, j });
+				cells.set(key, points);
+			}
+		});
+		const blocks: Map<number, Point[]>[] = paths.map(() => new Map());
+		for (const points of cells.values()) if (points.length > 1) for (const pt of points) blocks[pt.path].set(pt.j, points);
+
+		const children = paths.map((_, i) => paths.map((_, c) => c).filter((c) => parentOf(c) === i));
+
+		// counts[path][style index]: the crystals of each of the path's styles (CrystalPathBits' count dimensions)
+		let counts = paths.map((p) => p.styles.map(() => 0));
+		const sum = (i: number) => counts[i].reduce((a, b) => a + b, 0);
+
+		// the link keeps the build: each path's packed count (WriteCountDimensions), base 36
+		const pack = (i: number) => counts[i].reduce((acc, c, d) => acc + c * (paths[i].count + 1) ** d, 0);
+		function unpack(i: number, value: number) {
+			return paths[i].styles.map(() => { const c = value % (paths[i].count + 1); value = Math.floor(value / (paths[i].count + 1)); return c; });
+		}
+		function load() {
+			const match = /(?:^#|&)crystals=([0-9a-z.]*)/.exec(location.hash);
+			if (!match) return;
+			const values = match[1].split('.').map((v) => parseInt(v || '0', 36) || 0);
+			const loaded = paths.map((_, i) => unpack(i, values[i] ?? 0));
+			// keep only what the rules allow, placed in path order
+			counts = paths.map((p) => p.styles.map(() => 0));
+			let placed = true;
+			while (placed) {
+				placed = false;
+				paths.forEach((_, i) => loaded[i].forEach((want, d) => {
+					if (counts[i][d] < want && canAdd(i)) { counts[i][d]++; placed = true; }
+				}));
+			}
+		}
+		function save() {
+			const values = paths.map((_, i) => pack(i));
+			while (values.length && values[values.length - 1] === 0) values.pop();
+			const hash = values.length ? `#crystals=${values.map((v) => v.toString(36)).join('.')}` : '';
+			history.replaceState(null, '', `${location.pathname}${location.search}${hash}`);
+		}
+
+		// the next slot a path can take: its first empty one once it has begun or its root is full (BuildFrontPaths)
+		function nextActive(i: number) {
+			if (!paths[i].root || sum(i) > 0) return sum(i);
+			const parent = parentOf(i);
+			return parent >= 0 && sum(parent) === paths[parent].count ? 0 : -1;
+		}
+		// TryAddCrystal
+		function canAdd(i: number) {
+			const filled = sum(i);
+			if (filled >= paths[i].count) return false;
+			const block = blocks[i].get(filled);
+			if (block?.some((pt) => sum(pt.path) > pt.j)) return false;
+			const parent = parentOf(i);
+			return parent < 0 || sum(parent) >= paths[parent].count;
+		}
+		// RemoveCrystal: the first style holding a crystal loses one, if nothing past the path has any
+		const hasCrystalAfter = (i: number): boolean => children[i].some((c) => sum(c) > 0 || hasCrystalAfter(c));
+
+		function add(i: number, style: string) {
+			const d = paths[i].styles.indexOf(style);
+			if (d < 0 || !canAdd(i)) return;
+			counts[i][d]++;
+			changed();
+		}
+		function remove(i: number) {
+			if (hasCrystalAfter(i)) {
+				say('Take out the crystals further along this path first.');
+				return;
+			}
+			const d = counts[i].findIndex((c) => c > 0);
+			if (d < 0) return;
+			counts[i][d]--;
+			changed();
+		}
+		function say(text: string) {
+			message.textContent = text;
+		}
+		function changed() {
+			say('');
+			save();
+			render();
+		}
+
+		const spriteName = (state: 'a' | 'h' | 'd', styles: Iterable<string>): string => {
+			const sorted = [...new Set(styles)].sort((a, b) => styleOrder.indexOf(a) - styleOrder.indexOf(b));
+			const name = `paths-${state}-${sorted.join('-')}`;
+			// the art has no disabled slot for two or more styles; the hidden one stands in
+			return sprites[name] ? name : state === 'd' ? spriteName('h', sorted) : name;
+		};
+
+		function render() {
+			closePicker();
+			const width = scroller.clientWidth || 600;
+			// every position the board draws, to size it
+			// the middle, where the decor sits, is always on the board
+			const positions: [number, number][] = [[-1, -1], [1, 1]];
+			paths.forEach((p, i) => {
+				const [dx, dy] = dirOf(i);
+				for (let j = 0; j <= p.count; j++) positions.push([offsets[i][0] + dx * j, offsets[i][1] + dy * j]);
+			});
+			const xs = positions.map((p) => p[0]), ys = positions.map((p) => p[1]);
+			const [minX, maxX, minY, maxY] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+			const cellsWide = maxX - minX + 2, cellsHigh = maxY - minY + 2;
+			// the game's pixels at 3× or 2× when that fits; else as large as fits the panel, down to 1.5× (then it scrolls)
+			// on a touch screen, always 3×, so a slot is a finger wide: the board pans instead
+			const fit = width / (cellsWide * GRID);
+			const scale = fit >= 3 || touch.matches ? 3 : fit >= 2 ? 2 : Math.max(1.5, Math.floor(fit * 20) / 20);
+			const step = GRID * scale;
+			board.style.width = `${cellsWide * step}px`;
+			board.style.height = `${cellsHigh * step}px`;
+			const place = (x: number, y: number) => [(x - minX + 1) * step, (maxY - y + 1) * step];
+
+			const nodes: HTMLElement[] = [];
+			// what can be clicked answers across its whole cell, not just its sprite
+			const target = (img: HTMLImageElement) => {
+				img.style.padding = `${Math.max(0, (step - img.height) / 2)}px ${Math.max(0, (step - img.width) / 2)}px`;
+			};
+			const draw = (name: string, x: number, y: number, extra?: (img: HTMLImageElement) => void, uiInfo?: { w: number; h: number }) => {
+				const info = uiInfo ?? sprites[name];
+				if (!info) return undefined;
+				const img = document.createElement('img');
+				img.src = `${base}/${uiInfo ? 'ui' : 'sprites'}/${name}.png`;
+				img.width = info.w * scale;
+				img.height = info.h * scale;
+				img.alt = '';
+				const [left, top] = place(x, y);
+				img.style.left = `${left}px`;
+				img.style.top = `${top}px`;
+				extra?.(img);
+				nodes.push(img);
+				return img;
+			};
+			const line = (i: number, at: number) => {
+				const [dx, dy] = dirOf(i);
+				draw('paths-line', offsets[i][0] + dx * at - dx * 0.5, offsets[i][1] + dy * at - dy * 0.5, (img) => dy && img.classList.add('cp-line-v'));
+			};
+
+			if (center) draw(center.name, 0, 0, undefined, center);
+
+			// back: lines and the frames of the bigger nodes (BuildBackPaths)
+			paths.forEach((p, i) => {
+				const [dx, dy] = dirOf(i);
+				const [ox, oy] = offsets[i];
+				if (p.mods && p.fancy) draw('paths-modifier', ox + dx * p.count, oy + dy * p.count);
+				else if (p.icon) line(i, p.count);
+				const parent = parentOf(i);
+				const rootPath = parent >= 0 ? paths[parent] : undefined;
+				for (let j = 0; j < p.count; j++) {
+					if (j !== 0 || (rootPath && !(rootPath.mods && rootPath.fancy) && (!rootPath.choice || rootPath.dir === p.dir))) line(i, j);
+				}
+			});
+
+			// front: nodes, crystals and slots (BuildFrontPaths)
+			const active = paths.map((_, i) => nextActive(i));
+			const blocksUsed = new Set<Point[]>();
+			paths.forEach((p, i) => {
+				const [dx, dy] = dirOf(i);
+				const [ox, oy] = offsets[i];
+				const filled = sum(i);
+				let disabled = false;
+				for (let c = parentOf(i); c >= 0 && !disabled; c = parentOf(c)) {
+					for (const points of blocks[c].values()) if (points.some((pt) => pt.path !== c && sum(pt.path) > pt.j)) disabled = true;
+				}
+
+				if (p.icon) {
+					const [x, y] = [ox + dx * p.count, oy + dy * p.count];
+					if (filled >= p.count && p.mods) draw(p.fancy ? 'paths-modifier-active' : 'paths-node-active', x, y);
+					draw(p.icon, x, y, (img) => {
+						if (p.mods) {
+							img.dataset.tip = `crystal-path-${i}`;
+							img.alt = 'Path reward';
+						}
+					});
+				}
+
+				for (let j = 0; j < p.count; j++) {
+					const [x, y] = [ox + dx * j, oy + dy * j];
+					if (j < filled) {
+						// crystals by style, in the path's style order
+						let d = 0, left = j;
+						while (left >= counts[i][d]) left -= counts[i][d++];
+						const crystal = crystals[p.styles[d]];
+						draw(crystal.texture, x, y, (img) => {
+							img.classList.add('cp-click');
+							target(img);
+							img.alt = img.title = `${crystal.name}: click to take it out`;
+							img.addEventListener('click', () => remove(i));
+						});
+						continue;
+					}
+
+					let isActive = j === active[i];
+					let sprite = spriteName(isActive ? 'a' : disabled ? 'd' : 'h', p.styles);
+					let choices: [string, number][] = p.styles.map((s) => [s, i]);
+					const block = blocks[i].get(j);
+					if (block) {
+						if (block.some((pt) => sum(pt.path) > pt.j)) { disabled = true; continue; }
+						if (blocksUsed.has(block)) continue;
+						blocksUsed.add(block);
+						const open = block.filter((pt) => sum(pt.path) === pt.j && active[pt.path] >= 0);
+						if (open.length) isActive = true;
+						sprite = spriteName(isActive ? 'a' : 'h', block.flatMap((pt) => paths[pt.path].styles));
+						choices = open.flatMap((pt) => paths[pt.path].styles.map((s) => [s, pt.path] as [string, number]));
+					}
+					draw(sprite, x, y, (img) => {
+						if (!isActive || !choices.length) return;
+						img.classList.add('cp-click');
+						target(img);
+						img.alt = img.title = choices.length === 1 ? `Place ${article(crystals[choices[0][0]].name)}` : 'Place a crystal';
+						img.addEventListener('click', (e) => {
+							e.stopPropagation();
+							if (choices.length === 1) add(choices[0][1], choices[0][0]);
+							else openPicker(img, choices);
+						});
+					});
+				}
+			});
+			if (portrait) draw(portrait.name, 0, 0, (img) => (img.alt = 'Class portrait'));
+			board.replaceChildren(...nodes);
+			renderSummary();
+		}
+
+		const article = (name: string) => `${/^[aeiou]/i.test(name) ? 'an' : 'a'} ${name}`;
+
+		function crystalImg(style: string, scale = 2) {
+			const c = crystals[style];
+			const info = sprites[c.texture];
+			const img = document.createElement('img');
+			if (!info) return img;
+			img.src = `${base}/sprites/${c.texture}.png`;
+			img.width = info.w * scale;
+			img.height = info.h * scale;
+			img.alt = '';
+			return img;
+		}
+
+		function renderSummary() {
+			const totals = new Map<string, number>();
+			paths.forEach((p, i) => p.styles.forEach((s, d) => totals.set(s, (totals.get(s) ?? 0) + counts[i][d])));
+			const rows = styleOrder.filter((s) => totals.get(s)).map((s) => {
+				const li = document.createElement('li');
+				const label = document.createElement('span');
+				label.textContent = `${totals.get(s)} ${crystals[s].name}${totals.get(s) === 1 ? '' : 's'}`;
+				li.append(crystalImg(s), label);
+				return li;
+			});
+			const all = [...totals.values()].reduce((a, b) => a + b, 0);
+			const total = document.createElement('li');
+			total.className = 'cp-total';
+			total.textContent = all ? `${all} crystal${all === 1 ? '' : 's'} placed` : 'None placed';
+			tally.replaceChildren(...rows, total);
+
+			const statRows = styleOrder.filter((s) => totals.get(s)).map((s) => {
+				const c = crystals[s];
+				const li = document.createElement('li');
+				if (c.statIcon) {
+					const icon = document.createElement('img');
+					icon.src = `${base}/ui/${c.statIcon.name}.png`;
+					icon.width = c.statIcon.w * 2;
+					icon.height = c.statIcon.h * 2;
+					icon.alt = '';
+					li.append(icon);
+				}
+				const label = document.createElement('span');
+				label.textContent = `+${totals.get(s)! * c.perCrystal} ${c.stat}`;
+				li.append(label);
+				return li;
+			});
+			if (!statRows.length) {
+				const none = document.createElement('li');
+				none.className = 'cp-none';
+				none.textContent = 'None yet';
+				statRows.push(none);
+			}
+			statList.replaceChildren(...statRows);
+
+			const done = paths.map((p, i) => (p.mods && sum(i) >= p.count ? i : -1)).filter((i) => i >= 0);
+			if (!done.length) {
+				const none = document.createElement('p');
+				none.className = 'cp-none';
+				none.textContent = 'Fill a path to see what it gives.';
+				gives.replaceChildren(none);
+				return;
+			}
+			// the same reward from several paths is listed once, its numbers added up (+1% and +5% true damage chance: +6%)
+			const signed = /([+\-−])(\d+(?:\.\d+)?)/g;
+			const textNodes = (node: Node) => {
+				const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT);
+				const out: Text[] = [];
+				while (walker.nextNode()) out.push(walker.currentNode as Text);
+				return out;
+			};
+			const grouped = new Map<string, { node: DocumentFragment; sums: number[] }>();
+			for (const i of done) {
+				const t = root.querySelector<HTMLTemplateElement>(`template[data-gives-for="${i}"]`);
+				if (!t) continue;
+				const node = t.content.cloneNode(true) as DocumentFragment;
+				const values: number[] = [];
+				const key = textNodes(node)
+					.map((text) => text.data.replace(signed, (_, sign: string, n: string) => (values.push((sign === '+' ? 1 : -1) * Number(n)), `${sign === '+' ? '+' : '-'}#`)))
+					.join('|') + '|' + [...node.querySelectorAll('img')].map((img) => img.getAttribute('src')).join('|');
+				const entry = grouped.get(key);
+				if (entry) values.forEach((v, k) => (entry.sums[k] += v));
+				else grouped.set(key, { node, sums: values });
+			}
+			gives.replaceChildren(...[...grouped.values()].map(({ node, sums }) => {
+				let k = 0;
+				for (const text of textNodes(node)) {
+					text.data = text.data.replace(signed, () => {
+						const v = Math.round(sums[k++] * 100) / 100;
+						return `${v < 0 ? '-' : '+'}${Math.abs(v)}`;
+					});
+				}
+				const row = document.createElement('div');
+				row.className = 'cp-give';
+				row.append(node);
+				return row;
+			}));
+		}
+
+		function openPicker(anchor: HTMLElement, choices: [string, number][]) {
+			picker.replaceChildren(...choices.map(([style, i]) => {
+				const button = document.createElement('button');
+				button.type = 'button';
+				const label = document.createElement('span');
+				label.textContent = crystals[style].name;
+				button.append(crystalImg(style), label);
+				button.addEventListener('click', (e) => { e.stopPropagation(); add(i, style); });
+				return button;
+			}));
+			picker.hidden = false;
+			const r = anchor.getBoundingClientRect();
+			const p = picker.getBoundingClientRect();
+			picker.style.left = `${Math.min(innerWidth - p.width - 8, Math.max(8, r.left + r.width / 2 - p.width / 2))}px`;
+			picker.style.top = `${r.bottom + 6 + p.height > innerHeight ? r.top - p.height - 6 : r.bottom + 6}px`;
+			picker.querySelector('button')?.focus();
+		}
+		function closePicker() {
+			picker.hidden = true;
+		}
+		document.addEventListener('click', (e) => { if (!picker.hidden && !picker.contains(e.target as Node)) closePicker(); });
+		document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePicker(); });
+		addEventListener('scroll', closePicker, { passive: true });
+
+		root.querySelector('[data-cp-reset]')!.addEventListener('click', () => {
+			counts = paths.map((p) => p.styles.map(() => 0));
+			changed();
+		});
+		root.querySelector('[data-cp-copy]')!.addEventListener('click', async () => {
+			try {
+				await navigator.clipboard.writeText(location.href);
+				say('Link copied: it opens with these crystals placed.');
+			} catch {
+				say('Copy the address bar to share this build.');
+			}
+		});
+
+		let lastWidth = 0;
+		new ResizeObserver(() => {
+			const w = scroller.clientWidth;
+			if (Math.abs(w - lastWidth) > 1) { lastWidth = w; render(); }
+		}).observe(scroller);
+		load();
+		render();
+		// the paths start in the middle: on a narrow screen, open the board there
+		scroller.scrollLeft = (scroller.scrollWidth - scroller.clientWidth) / 2;
+	}
+</script>

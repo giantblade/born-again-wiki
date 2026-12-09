@@ -90,7 +90,7 @@ img.sprite, .pixel { image-rendering: pixelated; image-rendering: crisp-edges; m
 	background: radial-gradient(circle at 50% 70%, color-mix(in srgb, var(--sl-color-accent) 18%, transparent), transparent 70%); }
 .infobox table { width: 100%; margin: 0 !important; font-size: var(--sl-text-sm); display: table; }
 .infobox th, .infobox td { padding: 0.3rem 0.75rem; border: 0; border-top: 1px solid var(--sl-color-gray-5); vertical-align: top; }
-.infobox th { width: 40%; color: var(--sl-color-gray-2); font-weight: 600; text-align: left; }
+.infobox th { width: 1%; white-space: nowrap; color: var(--sl-color-gray-2); font-weight: 600; text-align: left; } /* as wide as its label: the rest is the value's */
 .infobox .infobox-tooltip { display: flex; justify-content: center; padding: 0.75rem 0; }
 .sl-markdown-content { container-type: inline-size; }
 /* a narrow column: wide tables scroll in place (their headers can't stick then) */
@@ -255,3 +255,8 @@ img.sprite, .pixel { image-rendering: pixelated; image-rendering: crisp-edges; m
 .hero .sl-link-button.minimal { color: #fff; }
 /* the home page has the wordmark in its hero */
 body:has(.hero) .site-title img { visibility: hidden; }
+
+/* modifiers as plain text, out of the tooltip's scroll (class pages' path table and crystal paths) */
+.ba-tooltip.inline-mods { width: auto; border: 0; padding: 0; filter: none; text-align: left; color: inherit; font-family: inherit; }
+.inline-mods .tt-row { justify-content: flex-start; }
+:root[data-theme='dark'] .inline-mods .sub { color: var(--sl-color-gray-3); }

@@ -1,5 +1,5 @@
 ---
-import { attackTooltip, scrollStyle } from '../lib/tooltip';
+import { attackTooltip } from '../lib/tooltip';
 import type { Def } from '../lib/game';
 import type { Obj } from '../lib/model';
 
@@ -8,11 +8,22 @@ const { def, index, action, title } = Astro.props;
 const html = attackTooltip(def, index, action);
 ---
 {html && (
-	<div class="ba-tooltip attack-card not-content" style={scrollStyle('world-ui-scroll')}>
+	<div class="ba-tooltip inline-mods attack-card not-content">
 		{title && <div class="s6 sub">{title}</div>}
 		<Fragment set:html={html} />
 	</div>
 )}
 <style>
 	.attack-card { width: auto; text-align: left; }
+	/* off the scroll, each attack is a row of the list's grid (its cells line up with the other attacks'),
+	   and the game's black numbers take the page's text color */
+	.attack-card { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; }
+	.attack-card :global(.tt-row) { display: contents; }
+	.attack-card :global(.tt-row > img) { grid-column: 1; justify-self: center; }
+	.attack-card :global(.tt-row > .s11) { grid-column: 2; justify-self: end; font-variant-numeric: tabular-nums; }
+	.attack-card :global(.tt-row > .s6:not(.r)) { grid-column: 3; }
+	.attack-card :global(.tt-row > .r) { grid-column: 4; margin: 0 !important; }
+	.attack-card :global(.tt-row > .s7) { grid-column: 2 / -1; }
+	.attack-card > .sub { grid-column: 1 / -1; }
+	.attack-card :global([style*='color:#000000']) { color: var(--sl-color-white) !important; }
 </style>
