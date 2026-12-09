@@ -1,0 +1,43 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import Sprite from '../../components/Sprite.astro';
+import SortableTable from '../../components/SortableTable.astro';
+import { biomeName, enemiesByBiome, textureOf, urlOf } from '../../lib/game';
+import { field, num } from '../../lib/model';
+const groups = enemiesByBiome();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const kinds: Record<string, string> = { encounter: 'Boss', campleader: 'Camp leader', mob: 'Mob', minion: 'Minion', encounterminion: 'Boss minion' };
+---
+<StarlightPage
+	frontmatter={{ title: 'Enemies', description: 'Every enemy in Born Again, by area.', editUrl: false }}
+	headings={groups.map(([b]) => ({ depth: 2, slug: b, text: biomeName(b === 'other' ? undefined : b) }))}
+>
+	{groups.map(([biome, list]) => (
+		<>
+			<h2 id={biome}>{biomeName(biome === 'other' ? undefined : biome)}</h2>
+			<SortableTable id={`enemies-${biome}`} search={false}>
+				<table class="wiki-table stack">
+					<thead><tr>
+						<th data-sort="text">Enemy</th><th data-sort="text">Kind</th><th data-sort="num" class="num">Level</th>
+						<th data-sort="num" class="num">Health</th><th data-sort="num" class="num">Defense</th><th data-sort="num" class="num">Essence</th>
+					</tr></thead>
+					<tbody>
+						{list.map((e) => (
+							<tr data-name={e.name.toLowerCase()}>
+								<td data-value={e.name}><a href={base + urlOf(e)} class="enemy-link"><Sprite name={textureOf(e)} />{e.name}</a></td>
+								<td data-label="Kind">{kinds[String(e.archetype ?? '').toLowerCase()] ?? '—'}</td>
+								<td class:list={['num', { empty: !num(e, 'level') }]} data-label="Level">{num(e, 'level') || '—'}</td>
+								<td class="num" data-label="Health" data-value={num(field(e, 'stats'), 'maxHealth')}>{num(field(e, 'stats'), 'maxHealth').toLocaleString('en-US')}</td>
+								<td class="num" data-label="Defense">{num(field(e, 'stats'), 'defense')}</td>
+								<td class:list={['num', { empty: !num(e, 'exp') }]} data-label="Essence" data-value={num(e, 'exp')}>{num(e, 'exp').toLocaleString('en-US') || '—'}</td>
+							</tr>
+						))}
+					</tbody>
+				</table>
+			</SortableTable>
+		</>
+	))}
+</StarlightPage>
+<style>
+	.enemy-link { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.4rem; }
+</style>

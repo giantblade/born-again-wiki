@@ -1,0 +1,52 @@
+---
+interface Props { id: string; search?: boolean; filterLabel?: string; filterOptions?: string[] }
+const { id, search = true, filterLabel, filterOptions = [] } = Astro.props;
+---
+<div class="sortable" data-table={id}>
+	{(search || filterOptions.length > 0) && (
+		<div class="table-filter not-content">
+			{search && <input type="search" placeholder="Filter by name…" aria-label="Filter by name" data-search />}
+			{filterOptions.length > 0 && (
+				<select aria-label={filterLabel} data-filter>
+					<option value="">{filterLabel}: all</option>
+					{filterOptions.map((o) => <option value={o.toLowerCase()}>{o}</option>)}
+				</select>
+			)}
+		</div>
+	)}
+	<div class="table-scroll"><slot /></div>
+</div>
+<script>
+	for (const root of document.querySelectorAll<HTMLElement>('.sortable')) {
+		const table = root.querySelector('table')!;
+		const body = table.tBodies[0];
+		const search = root.querySelector<HTMLInputElement>('[data-search]');
+		const filter = root.querySelector<HTMLSelectElement>('[data-filter]');
+		const apply = () => {
+			const q = search?.value.trim().toLowerCase() ?? '';
+			const f = filter?.value ?? '';
+			for (const row of body.rows) {
+				const ok = (!q || row.dataset.name!.includes(q)) && (!f || row.dataset.filter === f);
+				row.hidden = !ok;
+			}
+		};
+		search?.addEventListener('input', apply);
+		filter?.addEventListener('change', apply);
+		table.querySelectorAll<HTMLTableCellElement>('th[data-sort]').forEach((th, _, all) => {
+			th.addEventListener('click', () => {
+				const index = th.cellIndex;
+				const asc = th.getAttribute('aria-sort') !== 'ascending';
+				all.forEach((h) => h.removeAttribute('aria-sort'));
+				th.setAttribute('aria-sort', asc ? 'ascending' : 'descending');
+				const numeric = th.dataset.sort === 'num';
+				const key = (r: HTMLTableRowElement) => r.cells[index].dataset.value ?? r.cells[index].textContent!.trim();
+				const rows = [...body.rows].sort((a, b) => {
+					const x = key(a), y = key(b);
+					const c = numeric ? Number(x) - Number(y) : x.localeCompare(y);
+					return asc ? c : -c;
+				});
+				body.append(...rows);
+			});
+		});
+	}
+</script>

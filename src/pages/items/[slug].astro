@@ -1,0 +1,71 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import Sprite from '../../components/Sprite.astro';
+import Tooltip from '../../components/Tooltip.astro';
+import Notes from '../../components/Notes.astro';
+import { enumText, items, rarityName, slugOf, textureOf, urlOf, type Def } from '../../lib/game';
+import { summary } from '../../lib/summary';
+import { noteEditUrl, noteFor } from '../../lib/notes';
+import { sourcesOf } from '../../lib/drops';
+
+export function getStaticPaths() {
+	return items.map((def) => ({ params: { slug: slugOf(def) }, props: { def } }));
+}
+
+const { def } = Astro.props as { def: Def };
+const s = summary(def);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const slug = slugOf(def);
+const kind = def.slotType ? enumText('slottype', def.slotType) : 'Item';
+const sources = sourcesOf(def);
+const named = sources.filter((x) => !x.pool);
+const pooled = sources.filter((x) => x.pool);
+const poolNames = [...new Set(pooled.map((x) => x.pool!))];
+const hasNote = !!noteFor('items', slug);
+---
+<StarlightPage
+	frontmatter={{ title: def.name, description: def.description || `${rarityName(def.rarity)} ${kind.toLowerCase()} in Born Again.`, editUrl: noteEditUrl('items', slug), tableOfContents: false }}
+>
+	<div class="article">
+		<aside class="infobox not-content">
+			<h1 id="_top" class="sr-only">{def.name}</h1>
+			<div class="infobox-tooltip"><Tooltip def={def} /></div>
+			<table>
+				<tbody>
+					{s.classes.length > 0 && (
+						<tr><th>Used by</th><td>
+							<ul class="chips">{s.classes.map((c) => <li><a class="chip" href={base + urlOf(c)}><Sprite name={textureOf(c)} />{c.name}</a></li>)}</ul>
+						</td></tr>
+					)}
+				</tbody>
+			</table>
+		</aside>
+		<div class="article-body">
+
+			<h2 id="where-to-find">Where to find</h2>
+			{sources.length === 0 && <p>No enemy drops it.</p>}
+			{named.length > 0 && (
+				<ul class="sources">
+					{named.map((x) => <li><a href={base + urlOf(x.enemy)}><Sprite name={textureOf(x.enemy)} />{x.enemy.name}</a></li>)}
+				</ul>
+			)}
+			{pooled.length > 0 && (
+				<details class="sources-more">
+					<summary>{named.length ? 'Also' : 'Dropped'} as {poolNames.join(', or ')} by {pooled.length} {pooled.length === 1 ? 'enemy' : 'enemies'}</summary>
+					<ul class="sources">
+						{pooled.map((x) => <li><a href={base + urlOf(x.enemy)}><Sprite name={textureOf(x.enemy)} />{x.enemy.name}</a></li>)}
+					</ul>
+				</details>
+			)}
+
+			{hasNote && <Notes section="items" slug={slug} />}
+		</div>
+	</div>
+</StarlightPage>
+<style>
+	.sources { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: 0.5rem 1rem; align-items: center; list-style: none; padding: 0; }
+	.sources li { margin: 0 !important; }
+	.sources a { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 600; text-decoration: none; }
+	.sources-more { margin-top: 1rem; }
+	.sources-more summary { cursor: pointer; }
+</style>

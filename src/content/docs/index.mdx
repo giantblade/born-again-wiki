@@ -1,0 +1,33 @@
+---
+title: Born Again Wiki
+description: The community wiki for Born Again.
+template: splash
+editUrl: false
+hero:
+  tagline: Items, classes, enemies and guides for Born Again, updated with every game update.
+  image:
+    file: ../../assets/logo.png
+  actions:
+    - text: Browse items
+      link: /items/
+      icon: right-arrow
+    - text: Classes
+      link: /classes/
+      variant: minimal
+    - text: Enemies
+      link: /enemies/
+      variant: minimal
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+<CardGrid>
+	<LinkCard title="Weapons" description="Swords, katanas, hammers, daggers, kunai, bows, staves and tekko." href="/weapons/swords/" />
+	<LinkCard title="Abilities" description="Power, Agility, Focus and Support." href="/abilities/power/" />
+	<LinkCard title="Armor" description="Armor, robes, boots, tabi and accessories." href="/armor/armor/" />
+	<LinkCard title="Enemies" description="Every enemy by area, with its attacks and drops." href="/enemies/" />
+	<LinkCard title="Blessings" description="Threads and blessings." href="/blessings/" />
+	<LinkCard title="Cosmetics" description="Hats and pets." href="/hats/" />
+</CardGrid>
+
+Know something the pages don’t say? [Add it](/contributing/).

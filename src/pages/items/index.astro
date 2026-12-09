@@ -1,0 +1,9 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import ItemTable from '../../components/ItemTable.astro';
+import { items, rarityIndex } from '../../lib/game';
+const list = [...items].sort((a, b) => a.name.localeCompare(b.name) || rarityIndex(a.rarity) - rarityIndex(b.rarity));
+---
+<StarlightPage frontmatter={{ title: 'All items', description: 'Every item in Born Again.', editUrl: false, tableOfContents: false }}>
+	<ItemTable items={list} id="all" showSlot />
+</StarlightPage>

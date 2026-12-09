@@ -1,0 +1,125 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import Sprite from '../../components/Sprite.astro';
+import ItemLink from '../../components/ItemLink.astro';
+import HoverTips from '../../components/HoverTips.astro';
+import Notes from '../../components/Notes.astro';
+import { categories, classes, enumText, get, itemsIn, slugOf, textureOf, type Def } from '../../lib/game';
+import { archetypeOf, field, list, num, statIcons, statKeys, statNames, statTypes, statAtLevel } from '../../lib/model';
+import { modifiersTooltip, styleColor } from '../../lib/tooltip';
+import { noteEditUrl, noteFor } from '../../lib/notes';
+
+export function getStaticPaths() {
+	return classes.map((def) => ({ params: { slug: slugOf(def) }, props: { def } }));
+}
+const { def } = Astro.props as { def: Def };
+const slug = slugOf(def);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const stats = field(def, 'stats'), max = field(def, 'max');
+const rows = statTypes.map((s) => ({ s, name: statNames[s], lo: num(stats, statKeys[s]), hi: num(max, statKeys[s]) }));
+const slots = list(def, 'slotTypes').map((x) => String(x).toLowerCase());
+const slotCategories = slots.map((s) => ({ slot: s, category: categories.find((c) => c.slotTypes.includes(s)) }));
+const starting = list(def, 'defaultItems').map((t) => get(t)).filter(Boolean) as Def[];
+const paths = list(def, 'crystalPaths');
+const gear = slotCategories.flatMap(({ category }) => (category ? itemsIn(category) : []));
+const hasNote = !!noteFor('classes', slug);
+const style = String(def.style ?? slotCategories.find((x) => ['power', 'agility', 'focus', 'support'].includes(x.slot))?.slot ?? 'power').toLowerCase();
+---
+<StarlightPage
+	frontmatter={{ title: def.name, description: def.description, editUrl: noteEditUrl('classes', slug) }}
+	headings={[
+		{ depth: 2, slug: 'stats', text: 'Stats' },
+		{ depth: 2, slug: 'equipment', text: 'Equipment' },
+		{ depth: 2, slug: 'crystal-paths', text: 'Crystal paths' },
+		...(hasNote ? [{ depth: 2, slug: 'notes', text: 'Notes' }] : []),
+	]}
+>
+	<div class="article">
+		<aside class="infobox not-content">
+			<h1 id="_top" class="infobox-title">{def.name}</h1>
+			<div class="infobox-art"><Sprite name={textureOf(def)} alt={def.name} /></div>
+			<table>
+				<tbody>
+					<tr><th>Style</th><td><strong style={`color:${styleColor(style)}`}>{enumText('abilitystyle', style)}</strong></td></tr>
+					<tr><th>Rate of fire</th><td>{Math.round(num(def, 'rateOfFire', 1) * 100)}%</td></tr>
+				</tbody>
+			</table>
+		</aside>
+		<div class="article-body">
+			<p>{def.description}</p>
+
+			<h2 id="stats">Stats</h2>
+			<label class="level-pick not-content">Level <input type="range" min="1" max="20" value="20" data-level /> <output>20</output></label>
+			<div class="table-scroll"><table class="wiki-table" data-stats>
+				<thead><tr><th>Stat</th><th class="num">Level 1</th><th class="num">Level 20</th><th class="num">Level <span data-level-label>20</span></th></tr></thead>
+				<tbody>
+					{rows.map((r) => (
+						<tr>
+							<td><Sprite name={statIcons[r.s]} ui /> {r.name}</td>
+							<td class="num">{r.lo}</td>
+							<td class="num">{r.hi}</td>
+							<td class="num" data-lo={r.lo} data-hi={r.hi}>{statAtLevel(r.lo, r.hi, 20)}</td>
+						</tr>
+					))}
+				</tbody>
+			</table></div>
+
+			<h2 id="equipment">Equipment</h2>
+			<div class="table-scroll"><table class="wiki-table">
+				<thead><tr><th>Slot</th><th>Uses</th><th>Starts with</th></tr></thead>
+				<tbody>
+					{slotCategories.map(({ slot, category }, i) => (
+						<tr>
+							<td>{enumText('slotarchetype', archetypeOf(slot))}</td>
+							<td>{category ? <a href={`${base}/${category.group}/${category.slug}/`}>{category.label}</a> : enumText('slottype', slot)}</td>
+							<td>{starting.filter((d) => String(d.slotType ?? '').toLowerCase() === slot).map((d) => <ItemLink def={d} />)}</td>
+						</tr>
+					))}
+				</tbody>
+			</table></div>
+
+			<h2 id="crystal-paths">Crystal paths</h2>
+			<p>What each path gives once its crystals are filled.</p>
+			<div class="table-scroll"><table class="wiki-table">
+				<thead><tr><th>Path</th><th class="num">Crystals</th><th>Gives</th></tr></thead>
+				<tbody>
+					{paths.map((p) => {
+						const styles = list(p, 'styles').map((x) => String(x).toLowerCase());
+						const mods = list(p, 'modifiers');
+						return (
+							<tr>
+								<td>
+									{styles.map((st, i) => <>{i > 0 && ' / '}<strong style={`color:${styleColor(st)}`}>{enumText('abilitystyle', st)}</strong></>)}
+									{p.choice && <small> (choice)</small>}
+								</td>
+								<td class="num">{num(p, 'count', 1)}</td>
+								<td>{mods.length ? <div class="ba-tooltip inline-mods" set:html={modifiersTooltip(def, mods)} /> : '—'}</td>
+							</tr>
+						);
+					})}
+				</tbody>
+			</table></div>
+
+			<Notes section="classes" slug={slug} />
+		</div>
+	</div>
+	<HoverTips defs={[...starting, ...gear]} />
+</StarlightPage>
+<script>
+	const input = document.querySelector<HTMLInputElement>('[data-level]');
+	input?.addEventListener('input', () => {
+		const level = Number(input.value);
+		input.nextElementSibling!.textContent = String(level);
+		document.querySelector('[data-level-label]')!.textContent = String(level);
+		for (const cell of document.querySelectorAll<HTMLElement>('[data-lo]')) {
+			const lo = Number(cell.dataset.lo), hi = Number(cell.dataset.hi);
+			cell.textContent = String(lo + Math.trunc(((hi - lo) * (level - 1)) / 19));
+		}
+	});
+</script>
+<style>
+	.level-pick { display: flex; gap: 0.5rem; align-items: center; margin: 0.5rem 0; }
+	.inline-mods { width: auto; border: 0; padding: 0; filter: none; text-align: left; color: inherit; font-family: inherit; }
+	.inline-mods :global(.tt-row) { justify-content: flex-start; }
+	:global(:root[data-theme='dark']) .inline-mods :global(.sub) { color: var(--sl-color-gray-3); }
+</style>

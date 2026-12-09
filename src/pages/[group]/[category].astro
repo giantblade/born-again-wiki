@@ -1,0 +1,17 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import ItemTable from '../../components/ItemTable.astro';
+import { categories, classesFor, itemsIn, textureOf, urlOf, type Category } from '../../lib/game';
+
+export function getStaticPaths() {
+	return categories.map((c) => ({ params: { group: c.group, category: c.slug }, props: { category: c } }));
+}
+const { category } = Astro.props as { category: Category };
+const list = itemsIn(category);
+const users = list.length ? classesFor(list[0]) : [];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<StarlightPage frontmatter={{ title: category.label, description: `Every ${category.label.toLowerCase()} in Born Again.`, editUrl: false, tableOfContents: false }}>
+	{users.length > 0 && <p>Used by {users.map((c, i) => <>{i > 0 && (i === users.length - 1 ? ' and ' : ', ')}<a href={base + urlOf(c)}>{c.name}</a></>)}.</p>}
+	<ItemTable items={list} id={category.slug} showSlot={category.slug === 'other'} />
+</StarlightPage>

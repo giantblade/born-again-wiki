@@ -1,0 +1,19 @@
+---
+import { pixel, sprites, uiSprites } from '../lib/game';
+
+interface Props { name?: string; ui?: boolean; alt?: string; class?: string }
+const { name, ui = false, alt = '', class: className } = Astro.props;
+const info = name ? (ui ? uiSprites[name] : sprites[name]) : undefined;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+{info && (
+	<img
+		class:list={['sprite', className]}
+		src={`${base}/${ui ? 'ui' : 'sprites'}/${name}.png`}
+		width={info.w * pixel}
+		height={info.h * pixel}
+		alt={alt}
+		loading="lazy"
+		decoding="async"
+	/>
+)}

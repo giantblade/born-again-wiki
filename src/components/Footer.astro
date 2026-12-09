@@ -1,0 +1,13 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+import { contentVersion } from '../lib/game';
+const created = new Date(contentVersion.createdAt);
+---
+<Default />
+<p class="content-version">
+	Game data as of {created.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}.
+	Game text and art belong to Born Again’s developers.
+</p>
+<style>
+	.content-version { font-size: var(--sl-text-xs); color: var(--sl-color-gray-3); margin-top: 1rem; }
+</style>

@@ -1,0 +1,27 @@
+{
+  "name": "born-again-wiki",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync.ts",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "drops": "node scripts/drops.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.2",
+    "@fontsource/noto-serif": "^5.3.1",
+    "astro": "^7.4.14",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/pngjs": "^6.0.5",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,71 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import Sprite from '../../components/Sprite.astro';
+import AttackCard from '../../components/AttackCard.astro';
+import Notes from '../../components/Notes.astro';
+import DropList from '../../components/DropList.astro';
+import HoverTips from '../../components/HoverTips.astro';
+import { dropsOf } from '../../lib/drops';
+import { biomeName, enemies, slugOf, textureOf, type Def } from '../../lib/game';
+import { field, list, num } from '../../lib/model';
+import { noteEditUrl, noteFor } from '../../lib/notes';
+
+export function getStaticPaths() {
+	return enemies.map((def) => ({ params: { slug: slugOf(def) }, props: { def } }));
+}
+const { def } = Astro.props as { def: Def };
+const slug = slugOf(def);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const stats = field(def, 'stats');
+const archetypes: Record<string, string> = {
+	encounter: 'Boss', campleader: 'Camp leader', mob: 'Mob', minion: 'Minion', encounterminion: 'Boss minion',
+};
+const archetype = archetypes[String(def.archetype ?? '').toLowerCase()] ?? '—';
+const attacks = list(def, 'attacks');
+const drops = dropsOf(def);
+const hasNote = !!noteFor('enemies', slug);
+---
+<StarlightPage
+	frontmatter={{ title: def.name, description: `${def.name}, ${archetype.toLowerCase()} of ${biomeName(def.biome)} in Born Again.`, editUrl: noteEditUrl('enemies', slug) }}
+	headings={[
+		{ depth: 2, slug: 'drops', text: 'Drops' },
+		{ depth: 2, slug: 'attacks', text: 'Attacks' },
+		...(hasNote ? [{ depth: 2, slug: 'notes', text: 'Notes' }] : []),
+	]}
+>
+	<div class="article">
+		<aside class="infobox not-content">
+			<h1 id="_top" class="infobox-title">{def.name}</h1>
+			<div class="infobox-art"><Sprite name={textureOf(def)} alt={def.name} /></div>
+			<table>
+				<tbody>
+					<tr><th>Kind</th><td>{archetype}</td></tr>
+					{num(def, 'level') > 0 && <tr><th>Level</th><td>{num(def, 'level')}</td></tr>}
+					<tr><th>Health</th><td>{num(stats, 'maxHealth').toLocaleString('en-US')}</td></tr>
+					<tr><th>Defense</th><td>{num(stats, 'defense')}</td></tr>
+					{num(def, 'armor') > 0 && <tr><th>Armor</th><td>{num(def, 'armor')}</td></tr>}
+					{num(def, 'exp') > 0 && <tr><th>Essence</th><td>{num(def, 'exp').toLocaleString('en-US')}</td></tr>}
+				</tbody>
+			</table>
+		</aside>
+		<div class="article-body">
+			{def.description && !/^[.\s…]*$/.test(def.description) && <p>{def.description}</p>}
+
+			<h2 id="drops">Drops</h2>
+			{drops.length ? <DropList drops={drops} /> : <p>Nothing.</p>}
+
+			<h2 id="attacks">Attacks</h2>
+			{attacks.length ? (
+				<div class="attack-grid">{attacks.map((_, i) => <AttackCard def={def} index={i} />)}</div>
+			) : <p>None.</p>}
+			{attacks.length > 0 && <p class="edit-hint">Damage is before the target’s defense.</p>}
+
+			<Notes section="enemies" slug={slug} />
+		</div>
+	</div>
+	<HoverTips defs={drops.flatMap((d) => d.items)} />
+</StarlightPage>
+<style>
+	.attack-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0.75rem; }
+	.attack-grid > * { margin: 0 !important; }
+</style>

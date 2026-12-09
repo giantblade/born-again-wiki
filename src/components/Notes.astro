@@ -1,0 +1,14 @@
+---
+import { render } from 'astro:content';
+import { noteEditUrl, noteFor } from '../lib/notes';
+
+interface Props { section: string; slug: string }
+const { section, slug } = Astro.props;
+const note = noteFor(section, slug);
+const { Content } = note ? await render(note) : { Content: null };
+---
+{Content && <>
+	<h2 id="notes">Notes</h2>
+	<Content />
+	<p class="edit-hint"><a href={noteEditUrl(section, slug)}>Edit these notes</a></p>
+</>}

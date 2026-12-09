@@ -1,0 +1,8 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import Gallery from '../../components/Gallery.astro';
+import { hats } from '../../lib/game';
+---
+<StarlightPage frontmatter={{ title: 'Hats', description: 'Every hat in Born Again.', editUrl: false, tableOfContents: false }}>
+	<Gallery defs={hats} />
+</StarlightPage>

@@ -1,0 +1,55 @@
+---
+import ItemLink from './ItemLink.astro';
+import SortableTable from './SortableTable.astro';
+import HoverTips from './HoverTips.astro';
+import Sprite from './Sprite.astro';
+import { rarityIndex, rarityKey, rarityName, rarities, type Def } from '../lib/game';
+import { statIcons } from '../lib/model';
+import { summary } from '../lib/summary';
+
+interface Props { items: Def[]; id: string; showSlot?: boolean }
+const { items, id, showSlot = false } = Astro.props;
+const rows = items.map((d) => ({ d, s: summary(d) }));
+const anyDamage = rows.some((r) => r.s.damage);
+const anyRange = rows.some((r) => r.s.range);
+const anyStats = rows.some((r) => r.s.stats.length);
+const usedRarities = rarities.filter((r) => rows.some(({ d }) => rarityKey(d.rarity) === r)).map((r) => rarityName(r));
+---
+<SortableTable id={id} filterLabel="Rarity" filterOptions={usedRarities}>
+	<table class="wiki-table stack">
+		<thead>
+			<tr>
+				<th data-sort="text">Name</th>
+				{showSlot && <th data-sort="text">Type</th>}
+				<th data-sort="num">Rarity</th>
+				{anyDamage && <th data-sort="num" class="num">Damage</th>}
+				{anyRange && <th data-sort="num" class="num">Range</th>}
+				{anyStats && <th>Stats</th>}
+			</tr>
+		</thead>
+		<tbody>
+			{rows.map(({ d, s }) => (
+				<tr data-name={d.name.toLowerCase()} data-filter={rarityName(d.rarity).toLowerCase()}>
+					<td data-value={d.name}><ItemLink def={d} /></td>
+					{showSlot && <td data-label="Type">{String(d.slotType ?? '')}</td>}
+					<td data-label="Rarity" data-value={rarityIndex(d.rarity)}><span class:list={['rarity', `rarity-${rarityKey(d.rarity)}`]}>{s.rarity}</span></td>
+					{anyDamage && <td class:list={['num', { empty: !s.damage }]} data-label="Damage" data-value={s.damage?.[1] ?? 0}>{s.damage ? (s.damage[0] === s.damage[1] ? s.damage[0] : `${s.damage[0]}–${s.damage[1]}`) : '—'}</td>}
+					{anyRange && <td class:list={['num', { empty: !s.range }]} data-label="Range" data-value={s.range ?? 0}>{s.range ?? '—'}</td>}
+					{anyStats && (
+						<td class:list={{ empty: !s.stats.length }} data-label="Stats">
+							{s.stats.map((x) => (
+								<span class="stat-chip" title={x.name}>
+									<Sprite name={statIcons[x.stat]} ui alt={x.name} />{x.value > 0 ? '+' : ''}{x.value}
+								</span>
+							))}
+						</td>
+					)}
+				</tr>
+			))}
+		</tbody>
+	</table>
+</SortableTable>
+<HoverTips defs={items} />
+<style>
+	.stat-chip { display: inline-flex; align-items: center; gap: 0.15rem; margin-right: 0.5rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+</style>

@@ -1,0 +1,52 @@
+---
+import Tooltip from './Tooltip.astro';
+import { isHidden, type Def } from '../lib/game';
+
+interface Props { defs: Def[] }
+const unique = [...new Map(Astro.props.defs.filter((d) => !isHidden(d)).map((d) => [d.type, d])).values()];
+---
+<div hidden>
+	{unique.map((d) => <template data-tip-for={d.type}><Tooltip def={d} /></template>)}
+</div>
+<div class="ba-hover-tip" aria-hidden="true"></div>
+<script>
+	const box = document.querySelector<HTMLElement>('.ba-hover-tip')!;
+	let current: string | null = null;
+	const templateFor = (type: string | null) =>
+		type ? document.querySelector<HTMLTemplateElement>(`template[data-tip-for="${type}"]`) : null;
+	function show(type: string | null, pinned: boolean) {
+		current = type;
+		const template = templateFor(type);
+		box.classList.toggle('pinned', pinned);
+		if (!template) { box.classList.remove('on'); return; }
+		box.replaceChildren(template.content.cloneNode(true));
+		box.classList.add('on');
+		if (pinned) { box.style.left = ''; box.style.top = ''; }
+	}
+	function place(e: PointerEvent) {
+		const pad = 16;
+		const r = box.getBoundingClientRect();
+		let x = e.clientX + pad, y = e.clientY + pad;
+		if (x + r.width > innerWidth) x = e.clientX - r.width - pad;
+		if (y + r.height > innerHeight) y = Math.max(4, innerHeight - r.height - 4);
+		box.style.left = `${x}px`;
+		box.style.top = `${y}px`;
+	}
+	// mouse: follow the pointer
+	document.addEventListener('pointerover', (e) => {
+		if (e.pointerType !== 'mouse' || box.classList.contains('pinned')) return;
+		const type = (e.target as Element).closest<HTMLElement>('[data-tip]')?.dataset.tip ?? null;
+		if (type !== current) show(type, false);
+	});
+	document.addEventListener('pointermove', (e) => {
+		if (e.pointerType === 'mouse' && current && !box.classList.contains('pinned')) place(e);
+	});
+	// touch: a tap on something with no page of its own opens its tooltip; the next tap closes it
+	document.addEventListener('click', (e) => {
+		if (box.classList.contains('pinned')) { show(null, false); e.preventDefault(); return; }
+		const el = (e.target as Element).closest<HTMLElement>('[data-tip]');
+		if (!el || el.closest('a[href]') || matchMedia('(hover: hover)').matches) return;
+		e.preventDefault();
+		show(el.dataset.tip!, true);
+	});
+</script>

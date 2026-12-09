@@ -1,0 +1,22 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import Gallery from '../../components/Gallery.astro';
+import Tooltip from '../../components/Tooltip.astro';
+import { blessings, enumText, slugOf } from '../../lib/game';
+const threads = blessings.filter((b) => String(b.blessingStyle).toLowerCase() === 'birth');
+const rest = blessings.filter((b) => !threads.includes(b));
+---
+<StarlightPage
+	frontmatter={{ title: 'Blessings', description: 'Threads and blessings in Born Again.', editUrl: false }}
+	headings={[{ depth: 2, slug: 'threads', text: 'Threads' }, { depth: 2, slug: 'blessings', text: 'Blessings' }]}
+>
+	<h2 id="threads">Threads</h2>
+	<p>Chosen when a character is born. A thread sets the rules it lives by.</p>
+	<div class="thread-grid">{threads.map((b) => <div id={slugOf(b)}><Tooltip def={b} /></div>)}</div>
+	<h2 id="blessings">Blessings</h2>
+	<Gallery defs={rest} sub={(b) => enumText('abilitystyle', b.abilityStyle) || 'Blessing'} />
+</StarlightPage>
+<style>
+	.thread-grid { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; }
+	.thread-grid > * { margin: 0 !important; scroll-margin-top: 5rem; }
+</style>

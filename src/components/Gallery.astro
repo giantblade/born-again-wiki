@@ -1,0 +1,17 @@
+---
+import Sprite from './Sprite.astro';
+import HoverTips from './HoverTips.astro';
+import { rarityKey, rarityName, slugOf, textureOf, type Def } from '../lib/game';
+interface Props { defs: Def[]; sub?: (d: Def) => string }
+const { defs, sub } = Astro.props;
+---
+<div class="card-grid">
+	{defs.map((d) => (
+		<div class="card" id={slugOf(d)} data-tip={d.type} tabindex="0">
+			<div class="card-art"><Sprite name={textureOf(d)} alt="" /></div>
+			<strong>{d.name}</strong>
+			<small class:list={['rarity', `rarity-${rarityKey(d.rarity)}`]}>{sub ? sub(d) : d.rarity ? rarityName(d.rarity) : ''}</small>
+		</div>
+	))}
+</div>
+<HoverTips defs={defs} />

@@ -1,0 +1,21 @@
+---
+import Sprite from './Sprite.astro';
+import { rarityKey, textureOf, urlOf, type Def } from '../lib/game';
+
+interface Props { def: Def; icon?: boolean; tip?: boolean }
+const { def, icon = true, tip = true } = Astro.props;
+const href = urlOf(def);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<a
+	class:list={['item-link', `rarity-${rarityKey(def.rarity)}`]}
+	href={href ? base + href : undefined}
+	data-tip={tip ? def.type : undefined}
+>
+	{icon && <span class="item-icon"><Sprite name={textureOf(def)} /></span>}<span>{def.name}</span>
+</a>
+<style>
+	.item-link { display: inline-flex; align-items: center; gap: 0.4rem; text-decoration: none; font-weight: 600; }
+	.item-link:not(:hover) { color: inherit; }
+	.item-icon { display: inline-grid; place-items: center; min-width: 48px; flex: none; }
+</style>

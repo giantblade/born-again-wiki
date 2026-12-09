@@ -1,0 +1,18 @@
+---
+import { attackTooltip, scrollStyle } from '../lib/tooltip';
+import type { Def } from '../lib/game';
+import type { Obj } from '../lib/model';
+
+interface Props { def: Def; index: number; action?: Obj; title?: string }
+const { def, index, action, title } = Astro.props;
+const html = attackTooltip(def, index, action);
+---
+{html && (
+	<div class="ba-tooltip attack-card not-content" style={scrollStyle('world-ui-scroll')}>
+		{title && <div class="s6 sub">{title}</div>}
+		<Fragment set:html={html} />
+	</div>
+)}
+<style>
+	.attack-card { width: auto; text-align: left; }
+</style>

@@ -1,0 +1,9 @@
+---
+import { itemTooltip, scrollStyle } from '../lib/tooltip';
+import type { Def } from '../lib/game';
+
+interface Props { def: Def }
+const { def } = Astro.props;
+const { html, scroll } = itemTooltip(def);
+---
+<div class="ba-tooltip not-content" style={scrollStyle(scroll)} set:html={html} />

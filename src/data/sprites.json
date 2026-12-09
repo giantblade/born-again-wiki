@@ -1,0 +1,8357 @@
+{
+	"abilities-agility-charm": {
+		"w": 9,
+		"h": 11,
+		"frames": 1
+	},
+	"abilities-agility-fan-1": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-agility-fan-2": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-agility-fan-3": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-agility-fan-4": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-agility-fan-5": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-agility-fan-6": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-agility-fan-7": {
+		"w": 12,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-agility-fan-8": {
+		"w": 12,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-agility-fan-9": {
+		"w": 12,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-agility-firecrackers-1": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-agility-firecrackers-2": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-agility-firecrackers-3": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-agility-firecrackers-4": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-agility-firecrackers-5": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-agility-firecrackers-6": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-agility-firecrackers-7": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-agility-firecrackers-8": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-agility-firecrackers-9": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-agility-garland": {
+		"w": 11,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-agility-grenades": {
+		"w": 10,
+		"h": 4,
+		"frames": 1
+	},
+	"abilities-agility-puffin": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"abilities-agility-slime-chunk": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-agility-smoke-bomb": {
+		"w": 6,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-agility-turkey": {
+		"w": 12,
+		"h": 10,
+		"frames": 1
+	},
+	"abilities-finesse-blowgun": {
+		"w": 7,
+		"h": 3,
+		"frames": 1
+	},
+	"abilities-finesse-bucket": {
+		"w": 6,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-finesse-plant": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-finesse-shuriken-1": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-finesse-shuriken-2": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-finesse-shuriken-3": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-finesse-shuriken-4": {
+		"w": 10,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-finesse-shuriken-5": {
+		"w": 10,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-finesse-shuriken-6": {
+		"w": 10,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-finesse-shuriken-7": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-finesse-shuriken-8": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-finesse-shuriken-9": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-finesse-stem": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-focus-barrel": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"abilities-focus-bola-1": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-focus-bola-2": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-focus-bola-3": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-focus-bola-4": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-focus-bola-5": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-focus-bola-6": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-focus-bola-7": {
+		"w": 12,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-focus-bola-8": {
+		"w": 12,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-focus-bola-9": {
+		"w": 12,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-focus-bongo": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"abilities-focus-bracers": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-focus-caltrops-1": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-focus-caltrops-2": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-focus-caltrops-3": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-focus-caltrops-4": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-focus-caltrops-5": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-focus-caltrops-6": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-focus-caltrops-7": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-focus-caltrops-8": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-focus-caltrops-9": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-focus-chain": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"abilities-focus-gong-1": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-focus-gong-2": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-focus-gong-3": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"abilities-focus-gong-4": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-focus-gong-5": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-focus-gong-6": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-focus-gong-7": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"abilities-focus-gong-8": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"abilities-focus-gong-9": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"abilities-focus-hook": {
+		"w": 8,
+		"h": 10,
+		"frames": 1
+	},
+	"abilities-focus-stone-head": {
+		"w": 10,
+		"h": 12,
+		"frames": 1
+	},
+	"abilities-focus-trap": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"abilities-focus-tree": {
+		"w": 9,
+		"h": 12,
+		"frames": 1
+	},
+	"abilities-power-bomb-1": {
+		"w": 6,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-power-bomb-2": {
+		"w": 6,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-power-bomb-3": {
+		"w": 6,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-power-bomb-4": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-power-bomb-5": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-power-bomb-6": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-power-bomb-7": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"abilities-power-bomb-8": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"abilities-power-bomb-9": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"abilities-power-cannon": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-power-cloud": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"abilities-power-hydra-head": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"abilities-power-kobukin-bomb": {
+		"w": 11,
+		"h": 12,
+		"frames": 1
+	},
+	"abilities-power-shield": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"abilities-power-throwing-bombs": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"abilities-power-wreath": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"abilities-proj-boulder": {
+		"w": 22,
+		"h": 16,
+		"frames": 1
+	},
+	"abilities-support-horn": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-support-kitsune": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"abilities-support-lotus-0": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-support-lotus-1": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-support-lotus-2": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"abilities-support-lotus-3": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"abilities-support-lotus-4": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"abilities-support-lotus-5": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"abilities-support-lotus-6": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"abilities-support-lotus-7": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"abilities-support-lotus-8": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"abilities-support-mistletoe": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"abilities-support-mushroom": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"abilities-support-shaman-skull": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"abilities-support-totem": {
+		"w": 7,
+		"h": 12,
+		"frames": 1
+	},
+	"accessory-agony": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"accessory-boggo": {
+		"w": 9,
+		"h": 11,
+		"frames": 1
+	},
+	"accessory-bullfrog": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"accessory-clover": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"accessory-defense-0": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"accessory-defense-1": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"accessory-defense-2": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"accessory-defense-3": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"accessory-defense-4": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"accessory-dexterity-0": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"accessory-dexterity-1": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"accessory-dexterity-2": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"accessory-dexterity-3": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"accessory-dexterity-4": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"accessory-guardian": {
+		"w": 10,
+		"h": 9,
+		"frames": 1
+	},
+	"accessory-gushna": {
+		"w": 11,
+		"h": 9,
+		"frames": 1
+	},
+	"accessory-hahn": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"accessory-health-0": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"accessory-health-1": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"accessory-health-2": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"accessory-health-3": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"accessory-health-4": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"accessory-heart-dune": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"accessory-horn-o-plenty": {
+		"w": 11,
+		"h": 10,
+		"frames": 1
+	},
+	"accessory-moon": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"accessory-mysterious-eye": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"accessory-pirate": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"accessory-queoti": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"accessory-sandeater": {
+		"w": 11,
+		"h": 10,
+		"frames": 1
+	},
+	"accessory-speed-0": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"accessory-speed-1": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"accessory-speed-2": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"accessory-speed-3": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"accessory-speed-4": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"accessory-strength-0": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"accessory-strength-1": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"accessory-strength-2": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"accessory-strength-3": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"accessory-strength-4": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"accessory-sugar-rush": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"accessory-sun": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"accessory-vigor-0": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"accessory-vigor-1": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"accessory-vigor-2": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"accessory-vigor-3": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"accessory-vigor-4": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"accessory-vika": {
+		"w": 9,
+		"h": 11,
+		"frames": 1
+	},
+	"accessory-wishbone": {
+		"w": 11,
+		"h": 9,
+		"frames": 1
+	},
+	"anniversary-barrel": {
+		"w": 12,
+		"h": 17,
+		"frames": 1
+	},
+	"anniversary-crate": {
+		"w": 10,
+		"h": 15,
+		"frames": 1
+	},
+	"armor-bhognin": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"armor-dragon": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"armor-dune": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"armor-ethereal": {
+		"w": 11,
+		"h": 9,
+		"frames": 1
+	},
+	"armor-grug": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"armor-hammurabi": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"armor-heavy-0": {
+		"w": 9,
+		"h": 6,
+		"frames": 1
+	},
+	"armor-heavy-1": {
+		"w": 9,
+		"h": 6,
+		"frames": 1
+	},
+	"armor-heavy-2": {
+		"w": 9,
+		"h": 6,
+		"frames": 1
+	},
+	"armor-heavy-3": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"armor-heavy-4": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"armor-heavy-5": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"armor-heavy-6": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"armor-heavy-7": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"armor-heavy-8": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"armor-heavy-9": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"armor-hydra": {
+		"w": 12,
+		"h": 8,
+		"frames": 1
+	},
+	"armor-knight": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"armor-kobukin": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"armor-mannah": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"armor-moon": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"armor-mummunt": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"armor-phoenix": {
+		"w": 12,
+		"h": 8,
+		"frames": 1
+	},
+	"armor-sun": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"assassin": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"backpack-large": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"backpack-small": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"bastion": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"bells-cathedral": {
+		"w": 8,
+		"h": 12,
+		"frames": 1
+	},
+	"bells-inferno": {
+		"w": 8,
+		"h": 12,
+		"frames": 1
+	},
+	"bells-mannah": {
+		"w": 8,
+		"h": 12,
+		"frames": 1
+	},
+	"bells-sanctum": {
+		"w": 8,
+		"h": 12,
+		"frames": 1
+	},
+	"blessing-birth-4": {
+		"w": 26,
+		"h": 26,
+		"frames": 1
+	},
+	"blessing-birth-hardcore": {
+		"w": 26,
+		"h": 26,
+		"frames": 1
+	},
+	"blessing-birth-tutorial": {
+		"w": 26,
+		"h": 26,
+		"frames": 1
+	},
+	"blessing-boar-1": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-boar-2": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-bull-1": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"blessing-bull-2": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"blessing-crab-1": {
+		"w": 12,
+		"h": 10,
+		"frames": 1
+	},
+	"blessing-crab-2": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"blessing-dragon-1": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-dragon-2": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"blessing-elephant-1": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-elephant-2": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-fox-1": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-fox-2": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"blessing-gorilla-1": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-gorilla-2": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"blessing-hippo-1": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"blessing-hippo-2": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"blessing-lion-1": {
+		"w": 12,
+		"h": 10,
+		"frames": 1
+	},
+	"blessing-lion-2": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"blessing-mantis-1": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"blessing-mantis-2": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"blessing-monkey-1": {
+		"w": 12,
+		"h": 10,
+		"frames": 1
+	},
+	"blessing-monkey-2": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-panda-1": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"blessing-panda-2": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-rabbit-1": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-rabbit-2": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"blessing-ram-1": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-ram-2": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-snake-1": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-snake-2": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"blessing-tiger-1": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-tiger-2": {
+		"w": 10,
+		"h": 12,
+		"frames": 1
+	},
+	"blessing-toad-1": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-toad-2": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-yak-1": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"blessing-yak-2": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"boosts-exp-potion": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"boosts-leveling": {
+		"w": 13,
+		"h": 11,
+		"frames": 1
+	},
+	"boosts-loot": {
+		"w": 13,
+		"h": 13,
+		"frames": 1
+	},
+	"boosts-loot-potion": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"boots-0": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-8": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-9": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-elderwood": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-elephant": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-firework": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-fur": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-fused": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-greaves": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-jade": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-leather": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-moon": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-phoenix": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-planewalker": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-sun": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-traditional": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"boots-wrapped": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"bow-0": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"bow-1": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"bow-2": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"bow-3": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"bow-4": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"bow-5": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"bow-6": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"bow-7": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"bow-8": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"bow-9": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"bow-candy-cane": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"bow-firework": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"bow-jungle": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"bow-knight": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"bow-moon": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"bow-sun": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"bow-umbra": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"bow-wapo": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"bows-proj-firework-green": {
+		"w": 17,
+		"h": 7,
+		"frames": 1
+	},
+	"bows-proj-firework-orange": {
+		"w": 17,
+		"h": 7,
+		"frames": 1
+	},
+	"bows-proj-firework-red": {
+		"w": 17,
+		"h": 7,
+		"frames": 1
+	},
+	"cathedral-dash": {
+		"w": 18,
+		"h": 18,
+		"frames": 1
+	},
+	"cathedral-dash-small": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"cathedral-katana": {
+		"w": 9,
+		"h": 27,
+		"frames": 1
+	},
+	"cathedral-knight": {
+		"w": 23,
+		"h": 27,
+		"frames": 1
+	},
+	"cathedral-kunai": {
+		"w": 11,
+		"h": 10,
+		"frames": 1
+	},
+	"cathedral-kunai-large": {
+		"w": 23,
+		"h": 20,
+		"frames": 8
+	},
+	"cathedral-lady-valeria": {
+		"w": 54,
+		"h": 37,
+		"frames": 1
+	},
+	"cathedral-lady-valeria-broken": {
+		"w": 54,
+		"h": 37,
+		"frames": 1
+	},
+	"cathedral-lightning-ball": {
+		"w": 16,
+		"h": 16,
+		"frames": 1
+	},
+	"cathedral-lightning-bolt": {
+		"w": 23,
+		"h": 10,
+		"frames": 1
+	},
+	"cathedral-lightning-rod": {
+		"w": 12,
+		"h": 24,
+		"frames": 1
+	},
+	"cathedral-proj-spear": {
+		"w": 17,
+		"h": 17,
+		"frames": 1
+	},
+	"charge-blue": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"charge-green": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"charge-grey": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"charge-orange": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"charge-red": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"charge-yellow": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"chicken-1": {
+		"w": 9,
+		"h": 8,
+		"frames": 4
+	},
+	"chicken-2": {
+		"w": 7,
+		"h": 6,
+		"frames": 4
+	},
+	"chicken-3": {
+		"w": 7,
+		"h": 6,
+		"frames": 4
+	},
+	"consumable-apple": {
+		"w": 6,
+		"h": 8,
+		"frames": 1
+	},
+	"consumable-banana": {
+		"w": 6,
+		"h": 8,
+		"frames": 1
+	},
+	"consumable-bread": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"consumable-candy-sour": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"consumable-candy-spicy": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"consumable-candy-sweet": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"consumable-cranberries": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"consumable-dragonfruit": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"consumable-drumstick": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"consumable-firework": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"consumable-grapes": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"consumable-kobukin-meat": {
+		"w": 7,
+		"h": 9,
+		"frames": 1
+	},
+	"consumable-lunar-elixir": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"consumable-mango": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"consumable-mochi-black": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"consumable-mochi-blue": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"consumable-mochi-green": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"consumable-mochi-orange": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"consumable-mochi-red": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"consumable-mochi-yellow": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"consumable-orange": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"consumable-peach": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"consumable-pineapple": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"consumable-snowball-1": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"consumable-snowball-2": {
+		"w": 11,
+		"h": 9,
+		"frames": 1
+	},
+	"consumable-snowball-3": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"consumable-thanksgiving-dinner": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"consumable-wine": {
+		"w": 5,
+		"h": 12,
+		"frames": 1
+	},
+	"cow-1": {
+		"w": 17,
+		"h": 10,
+		"frames": 4
+	},
+	"cow-2": {
+		"w": 17,
+		"h": 10,
+		"frames": 4
+	},
+	"curse-undead": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"dagger-0": {
+		"w": 7,
+		"h": 3,
+		"frames": 1
+	},
+	"dagger-1": {
+		"w": 8,
+		"h": 4,
+		"frames": 1
+	},
+	"dagger-2": {
+		"w": 8,
+		"h": 4,
+		"frames": 1
+	},
+	"dagger-3": {
+		"w": 8,
+		"h": 5,
+		"frames": 1
+	},
+	"dagger-4": {
+		"w": 8,
+		"h": 5,
+		"frames": 1
+	},
+	"dagger-5": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"dagger-6": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"dagger-7": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"dagger-8": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"dagger-9": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"dagger-candy-cane": {
+		"w": 9,
+		"h": 6,
+		"frames": 1
+	},
+	"dagger-dune": {
+		"w": 10,
+		"h": 5,
+		"frames": 1
+	},
+	"dagger-hunter": {
+		"w": 10,
+		"h": 5,
+		"frames": 1
+	},
+	"dagger-moon": {
+		"w": 10,
+		"h": 5,
+		"frames": 1
+	},
+	"dagger-pogger": {
+		"w": 8,
+		"h": 5,
+		"frames": 1
+	},
+	"dagger-proj-torment": {
+		"w": 12,
+		"h": 5,
+		"frames": 1
+	},
+	"dagger-slime-0": {
+		"w": 7,
+		"h": 4,
+		"frames": 1
+	},
+	"dagger-sun": {
+		"w": 10,
+		"h": 5,
+		"frames": 1
+	},
+	"dagger-torment": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"dagger-vika": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"daggers-proj-candy": {
+		"w": 9,
+		"h": 6,
+		"frames": 1
+	},
+	"daggers-proj-hunter-ability": {
+		"w": 13,
+		"h": 13,
+		"frames": 1
+	},
+	"daggers-proj-hunter-left": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"daggers-proj-hunter-right": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"dao-0": {
+		"w": 12,
+		"h": 3,
+		"frames": 1
+	},
+	"dao-1": {
+		"w": 12,
+		"h": 4,
+		"frames": 1
+	},
+	"dao-2": {
+		"w": 12,
+		"h": 4,
+		"frames": 1
+	},
+	"dao-3": {
+		"w": 12,
+		"h": 5,
+		"frames": 1
+	},
+	"dao-4": {
+		"w": 12,
+		"h": 5,
+		"frames": 1
+	},
+	"dao-5": {
+		"w": 12,
+		"h": 5,
+		"frames": 1
+	},
+	"dao-6": {
+		"w": 12,
+		"h": 5,
+		"frames": 1
+	},
+	"dao-7": {
+		"w": 12,
+		"h": 5,
+		"frames": 1
+	},
+	"dao-8": {
+		"w": 12,
+		"h": 5,
+		"frames": 1
+	},
+	"dao-9": {
+		"w": 12,
+		"h": 5,
+		"frames": 1
+	},
+	"dune-worm-body": {
+		"w": 17,
+		"h": 14,
+		"frames": 1
+	},
+	"dune-worm-head": {
+		"w": 17,
+		"h": 14,
+		"frames": 1
+	},
+	"dunes-bubra-bomb": {
+		"w": 8,
+		"h": 10,
+		"frames": 1
+	},
+	"dunes-bubra-chain": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"dunes-bubra-elephant": {
+		"w": 52,
+		"h": 49,
+		"frames": 1
+	},
+	"dunes-bubra-spear": {
+		"w": 20,
+		"h": 7,
+		"frames": 1
+	},
+	"dunes-bubra-stab": {
+		"w": 11,
+		"h": 13,
+		"frames": 1
+	},
+	"dunes-bubra-swinging-warrior": {
+		"w": 16,
+		"h": 16,
+		"frames": 1
+	},
+	"dunes-bubra-swinging-warrior-ground": {
+		"w": 16,
+		"h": 16,
+		"frames": 1
+	},
+	"dunes-bulpur": {
+		"w": 25,
+		"h": 17,
+		"frames": 1
+	},
+	"dunes-bulpur-catapult": {
+		"w": 25,
+		"h": 25,
+		"frames": 1
+	},
+	"dunes-bulpur-packing": {
+		"w": 25,
+		"h": 17,
+		"frames": 1
+	},
+	"dunes-caravan-warrior": {
+		"w": 13,
+		"h": 17,
+		"frames": 1
+	},
+	"dunes-catapult-ball": {
+		"w": 14,
+		"h": 14,
+		"frames": 1
+	},
+	"dunes-djinn": {
+		"w": 24,
+		"h": 27,
+		"frames": 4
+	},
+	"dunes-djinn-ball": {
+		"w": 22,
+		"h": 22,
+		"frames": 1
+	},
+	"dunes-djinn-ball-small": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"dunes-eater-wall": {
+		"w": 7,
+		"h": 15,
+		"frames": 1
+	},
+	"dunes-eater-wave": {
+		"w": 12,
+		"h": 18,
+		"frames": 1
+	},
+	"dunes-elephant": {
+		"w": 52,
+		"h": 38,
+		"frames": 1
+	},
+	"dunes-elephant-tusk": {
+		"w": 24,
+		"h": 18,
+		"frames": 1
+	},
+	"dunes-elephant-tusk-r": {
+		"w": 24,
+		"h": 18,
+		"frames": 1
+	},
+	"dunes-hula": {
+		"w": 18,
+		"h": 21,
+		"frames": 1
+	},
+	"dunes-lightning-bolt": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"dunes-mounted-caravan-warrior": {
+		"w": 19,
+		"h": 21,
+		"frames": 1
+	},
+	"dunes-npc-1": {
+		"w": 14,
+		"h": 14,
+		"frames": 4
+	},
+	"dunes-npc-2": {
+		"w": 9,
+		"h": 13,
+		"frames": 4
+	},
+	"dunes-poison": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"dunes-pukpuk": {
+		"w": 10,
+		"h": 13,
+		"frames": 4
+	},
+	"dunes-pukpuk-ball": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"dunes-queoti-elder": {
+		"w": 28,
+		"h": 24,
+		"frames": 1
+	},
+	"dunes-queoti-enforcer": {
+		"w": 23,
+		"h": 17,
+		"frames": 1
+	},
+	"dunes-queoti-guard": {
+		"w": 20,
+		"h": 21,
+		"frames": 1
+	},
+	"dunes-queoti-poison": {
+		"w": 15,
+		"h": 13,
+		"frames": 1
+	},
+	"dunes-queoti-queen": {
+		"w": 36,
+		"h": 41,
+		"frames": 1
+	},
+	"dunes-queoti-queen-tail": {
+		"w": 20,
+		"h": 17,
+		"frames": 1
+	},
+	"dunes-queoti-queen-tail-middle": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"dunes-queoti-queen-tail-section": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"dunes-queoti-queen-tail-section-broken": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"dunes-queoti-servant": {
+		"w": 18,
+		"h": 15,
+		"frames": 1
+	},
+	"dunes-queoti-spear": {
+		"w": 18,
+		"h": 21,
+		"frames": 1
+	},
+	"dunes-sand-cloud": {
+		"w": 23,
+		"h": 11,
+		"frames": 4
+	},
+	"dunes-sand-eater-body": {
+		"w": 42,
+		"h": 25,
+		"frames": 1
+	},
+	"dunes-sand-eater-head": {
+		"w": 41,
+		"h": 25,
+		"frames": 1
+	},
+	"dunes-sand-eater-tail": {
+		"w": 43,
+		"h": 21,
+		"frames": 1
+	},
+	"dunes-sand-spiral": {
+		"w": 13,
+		"h": 14,
+		"frames": 1
+	},
+	"dunes-snake": {
+		"w": 20,
+		"h": 14,
+		"frames": 1
+	},
+	"dunes-vulture": {
+		"w": 15,
+		"h": 10,
+		"frames": 8
+	},
+	"dunes-worm-wave": {
+		"w": 8,
+		"h": 14,
+		"frames": 1
+	},
+	"events-baby-turkey": {
+		"w": 14,
+		"h": 17,
+		"frames": 1
+	},
+	"events-candy-cane": {
+		"w": 7,
+		"h": 10,
+		"frames": 1
+	},
+	"events-chinese-dragon": {
+		"w": 31,
+		"h": 26,
+		"frames": 4
+	},
+	"events-chinese-dragon-body": {
+		"w": 22,
+		"h": 19,
+		"frames": 4
+	},
+	"events-chinese-dragon-tail": {
+		"w": 25,
+		"h": 19,
+		"frames": 4
+	},
+	"events-dragon-breath": {
+		"w": 16,
+		"h": 17,
+		"frames": 1
+	},
+	"events-dragon-breath-small": {
+		"w": 9,
+		"h": 9,
+		"frames": 4
+	},
+	"events-dragon-cloud": {
+		"w": 23,
+		"h": 11,
+		"frames": 4
+	},
+	"events-dragon-pulse": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"events-dragon-whirl": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"events-easter-egg-1": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"events-easter-egg-10": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"events-easter-egg-11": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"events-easter-egg-12": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"events-easter-egg-2": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"events-easter-egg-3": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"events-easter-egg-4": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"events-easter-egg-5": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"events-easter-egg-6": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"events-easter-egg-7": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"events-easter-egg-8": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"events-easter-egg-9": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"events-festive-lantern": {
+		"w": 9,
+		"h": 11,
+		"frames": 1
+	},
+	"events-festive-lantern-p": {
+		"w": 11,
+		"h": 13,
+		"frames": 1
+	},
+	"events-jolly-kobukin": {
+		"w": 14,
+		"h": 14,
+		"frames": 1
+	},
+	"events-looming-wraith": {
+		"w": 32,
+		"h": 28,
+		"frames": 1
+	},
+	"events-lost-soul": {
+		"w": 23,
+		"h": 25,
+		"frames": 4
+	},
+	"events-lunar-bomb": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"events-present-bomb-green": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"events-present-bomb-red": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"events-prized-turkey-egg-1": {
+		"w": 14,
+		"h": 16,
+		"frames": 1
+	},
+	"events-prized-turkey-egg-2": {
+		"w": 14,
+		"h": 16,
+		"frames": 1
+	},
+	"events-prized-turkey-egg-3": {
+		"w": 14,
+		"h": 16,
+		"frames": 1
+	},
+	"events-prized-turkey-egg-4": {
+		"w": 14,
+		"h": 16,
+		"frames": 1
+	},
+	"events-prized-turkey-egg-5": {
+		"w": 14,
+		"h": 16,
+		"frames": 1
+	},
+	"events-prized-turkey-egg-6": {
+		"w": 14,
+		"h": 16,
+		"frames": 1
+	},
+	"events-prized-turkey-egg-7": {
+		"w": 14,
+		"h": 16,
+		"frames": 1
+	},
+	"events-prized-turkey-egg-8": {
+		"w": 14,
+		"h": 16,
+		"frames": 1
+	},
+	"events-saint-klaus": {
+		"w": 34,
+		"h": 33,
+		"frames": 1
+	},
+	"events-turkey-berries": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"events-turkey-claw": {
+		"w": 18,
+		"h": 9,
+		"frames": 1
+	},
+	"events-turkey-egg-1": {
+		"w": 13,
+		"h": 16,
+		"frames": 1
+	},
+	"events-turkey-egg-2": {
+		"w": 13,
+		"h": 16,
+		"frames": 1
+	},
+	"events-turkey-egg-3": {
+		"w": 13,
+		"h": 16,
+		"frames": 1
+	},
+	"events-turkey-egg-4": {
+		"w": 13,
+		"h": 16,
+		"frames": 1
+	},
+	"events-turkey-egg-5": {
+		"w": 13,
+		"h": 16,
+		"frames": 1
+	},
+	"events-turkey-egg-6": {
+		"w": 13,
+		"h": 16,
+		"frames": 1
+	},
+	"events-turkey-egg-7": {
+		"w": 13,
+		"h": 16,
+		"frames": 1
+	},
+	"events-turkey-egg-8": {
+		"w": 13,
+		"h": 16,
+		"frames": 1
+	},
+	"events-turkey-gust": {
+		"w": 9,
+		"h": 15,
+		"frames": 1
+	},
+	"events-valentines-fox": {
+		"w": 22,
+		"h": 16,
+		"frames": 1
+	},
+	"events-wild-pumpkin-1": {
+		"w": 14,
+		"h": 14,
+		"frames": 4
+	},
+	"events-wild-pumpkin-2": {
+		"w": 20,
+		"h": 21,
+		"frames": 4
+	},
+	"events-wild-pumpkin-3": {
+		"w": 28,
+		"h": 30,
+		"frames": 4
+	},
+	"events-wild-turkey": {
+		"w": 31,
+		"h": 30,
+		"frames": 1
+	},
+	"food-barrel-dunes": {
+		"w": 8,
+		"h": 12,
+		"frames": 1
+	},
+	"food-barrel-gorge": {
+		"w": 8,
+		"h": 12,
+		"frames": 1
+	},
+	"food-barrel-grasslands": {
+		"w": 8,
+		"h": 12,
+		"frames": 1
+	},
+	"food-barrel-isles": {
+		"w": 8,
+		"h": 12,
+		"frames": 1
+	},
+	"food-barrel-jungle": {
+		"w": 8,
+		"h": 12,
+		"frames": 1
+	},
+	"food-barrel-mountains": {
+		"w": 8,
+		"h": 12,
+		"frames": 1
+	},
+	"food-barrel-peaks": {
+		"w": 8,
+		"h": 12,
+		"frames": 1
+	},
+	"food-barrel-plains": {
+		"w": 8,
+		"h": 12,
+		"frames": 1
+	},
+	"food-barrel-swamp": {
+		"w": 8,
+		"h": 12,
+		"frames": 1
+	},
+	"food-crate-dunes": {
+		"w": 8,
+		"h": 10,
+		"frames": 1
+	},
+	"food-crate-gorge": {
+		"w": 8,
+		"h": 10,
+		"frames": 1
+	},
+	"food-crate-grasslands": {
+		"w": 8,
+		"h": 10,
+		"frames": 1
+	},
+	"food-crate-isles": {
+		"w": 8,
+		"h": 10,
+		"frames": 1
+	},
+	"food-crate-jungle": {
+		"w": 8,
+		"h": 10,
+		"frames": 1
+	},
+	"food-crate-mountains": {
+		"w": 8,
+		"h": 10,
+		"frames": 1
+	},
+	"food-crate-peaks": {
+		"w": 8,
+		"h": 10,
+		"frames": 1
+	},
+	"food-crate-plains": {
+		"w": 8,
+		"h": 10,
+		"frames": 1
+	},
+	"food-crate-swamp": {
+		"w": 8,
+		"h": 10,
+		"frames": 1
+	},
+	"global-apothecary": {
+		"w": 10,
+		"h": 13,
+		"frames": 1
+	},
+	"global-apothecary-2": {
+		"w": 10,
+		"h": 13,
+		"frames": 1
+	},
+	"global-cartographer": {
+		"w": 15,
+		"h": 13,
+		"frames": 1
+	},
+	"global-coachman": {
+		"w": 10,
+		"h": 15,
+		"frames": 1
+	},
+	"global-pix": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"global-treasurer": {
+		"w": 9,
+		"h": 13,
+		"frames": 1
+	},
+	"global-yaga": {
+		"w": 27,
+		"h": 24,
+		"frames": 4
+	},
+	"gold-0": {
+		"w": 3,
+		"h": 3,
+		"frames": 1
+	},
+	"gold-1": {
+		"w": 4,
+		"h": 4,
+		"frames": 1
+	},
+	"gold-2": {
+		"w": 5,
+		"h": 4,
+		"frames": 1
+	},
+	"gold-3": {
+		"w": 6,
+		"h": 4,
+		"frames": 1
+	},
+	"gold-4": {
+		"w": 4,
+		"h": 6,
+		"frames": 1
+	},
+	"gold-5": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"gold-6": {
+		"w": 6,
+		"h": 8,
+		"frames": 1
+	},
+	"gold-7": {
+		"w": 8,
+		"h": 10,
+		"frames": 1
+	},
+	"gold-8": {
+		"w": 11,
+		"h": 10,
+		"frames": 1
+	},
+	"gorge-arena-rope-h": {
+		"w": 10,
+		"h": 4,
+		"frames": 1
+	},
+	"gorge-arena-wave": {
+		"w": 6,
+		"h": 9,
+		"frames": 1
+	},
+	"gorge-beetle": {
+		"w": 17,
+		"h": 12,
+		"frames": 1
+	},
+	"gorge-beetle-flying": {
+		"w": 16,
+		"h": 12,
+		"frames": 1
+	},
+	"gorge-beetle-spit": {
+		"w": 10,
+		"h": 6,
+		"frames": 1
+	},
+	"gorge-fire-dart": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"gorge-fire-dart-blue": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"gorge-fire-sprite": {
+		"w": 9,
+		"h": 15,
+		"frames": 4
+	},
+	"gorge-fire-sprite-blue": {
+		"w": 9,
+		"h": 15,
+		"frames": 4
+	},
+	"gorge-fire-swirl": {
+		"w": 11,
+		"h": 12,
+		"frames": 1
+	},
+	"gorge-fire-swirl-blue": {
+		"w": 11,
+		"h": 12,
+		"frames": 1
+	},
+	"gorge-gorgon-dicer": {
+		"w": 23,
+		"h": 19,
+		"frames": 1
+	},
+	"gorge-gorgon-driver": {
+		"w": 27,
+		"h": 27,
+		"frames": 1
+	},
+	"gorge-gorgon-lava-bucket": {
+		"w": 6,
+		"h": 8,
+		"frames": 1
+	},
+	"gorge-gorgon-oiler": {
+		"w": 13,
+		"h": 16,
+		"frames": 1
+	},
+	"gorge-gorgon-pounder": {
+		"w": 21,
+		"h": 23,
+		"frames": 1
+	},
+	"gorge-gorgon-whip": {
+		"w": 16,
+		"h": 16,
+		"frames": 1
+	},
+	"gorge-gorgon-whipslash": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"gorge-hahn": {
+		"w": 23,
+		"h": 32,
+		"frames": 1
+	},
+	"gorge-hahn-armored": {
+		"w": 23,
+		"h": 32,
+		"frames": 1
+	},
+	"gorge-hahn-steam-1": {
+		"w": 8,
+		"h": 7,
+		"frames": 4
+	},
+	"gorge-hahn-steam-2": {
+		"w": 5,
+		"h": 6,
+		"frames": 4
+	},
+	"gorge-hahn-steam-3": {
+		"w": 5,
+		"h": 4,
+		"frames": 4
+	},
+	"gorge-hahn-steam-big": {
+		"w": 14,
+		"h": 13,
+		"frames": 4
+	},
+	"gorge-lava-oil-1": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"gorge-lava-oil-2": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"gorge-lava-oil-3": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"gorge-magma-sprite": {
+		"w": 22,
+		"h": 25,
+		"frames": 4
+	},
+	"gorge-phoenix": {
+		"w": 21,
+		"h": 20,
+		"frames": 4
+	},
+	"gorge-phoenix-blast": {
+		"w": 16,
+		"h": 15,
+		"frames": 1
+	},
+	"gorge-phoenix-blue": {
+		"w": 21,
+		"h": 20,
+		"frames": 4
+	},
+	"gorge-phoenix-blue-feather": {
+		"w": 21,
+		"h": 17,
+		"frames": 1
+	},
+	"gorge-phoenix-egg": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"gorge-phoenix-feather": {
+		"w": 16,
+		"h": 11,
+		"frames": 1
+	},
+	"gorge-phoenix-flying": {
+		"w": 28,
+		"h": 31,
+		"frames": 8
+	},
+	"gorge-phoenix-flying-blue": {
+		"w": 28,
+		"h": 31,
+		"frames": 8
+	},
+	"gorge-phoenix-flying-blue-low": {
+		"w": 28,
+		"h": 31,
+		"frames": 1
+	},
+	"gorge-phoenix-flying-low": {
+		"w": 28,
+		"h": 31,
+		"frames": 1
+	},
+	"gorge-proj-hahn-blade": {
+		"w": 11,
+		"h": 27,
+		"frames": 1
+	},
+	"gorge-rock-ball": {
+		"w": 20,
+		"h": 20,
+		"frames": 1
+	},
+	"gorge-salamander": {
+		"w": 23,
+		"h": 12,
+		"frames": 1
+	},
+	"gorge-salamander-poison-1": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"gorge-salamander-poison-2": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"gorge-shield-bash": {
+		"w": 13,
+		"h": 18,
+		"frames": 1
+	},
+	"gorge-shield-bash-large": {
+		"w": 17,
+		"h": 24,
+		"frames": 1
+	},
+	"gorge-shield-bash-plain": {
+		"w": 13,
+		"h": 18,
+		"frames": 1
+	},
+	"gorge-shield-bash-plain-large": {
+		"w": 17,
+		"h": 24,
+		"frames": 1
+	},
+	"gorge-shield-bash-slim": {
+		"w": 7,
+		"h": 15,
+		"frames": 1
+	},
+	"gorge-yoku-arena-post": {
+		"w": 10,
+		"h": 23,
+		"frames": 2
+	},
+	"gorge-yoku-ba": {
+		"w": 32,
+		"h": 35,
+		"frames": 1
+	},
+	"gorge-yoku-ba-shield": {
+		"w": 34,
+		"h": 32,
+		"frames": 1
+	},
+	"gorge-yoku-be": {
+		"w": 23,
+		"h": 29,
+		"frames": 1
+	},
+	"gorge-yoku-be-shield": {
+		"w": 22,
+		"h": 26,
+		"frames": 1
+	},
+	"gorge-yoku-bi": {
+		"w": 18,
+		"h": 20,
+		"frames": 1
+	},
+	"gorge-yoku-bo": {
+		"w": 19,
+		"h": 19,
+		"frames": 1
+	},
+	"gorge-yoku-bo-shield": {
+		"w": 16,
+		"h": 17,
+		"frames": 1
+	},
+	"gorge-yoku-bu": {
+		"w": 21,
+		"h": 20,
+		"frames": 1
+	},
+	"gorge-yoku-bu-shield": {
+		"w": 19,
+		"h": 19,
+		"frames": 1
+	},
+	"gorge-yoku-disc": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"gorge-yoku-shield": {
+		"w": 17,
+		"h": 17,
+		"frames": 1
+	},
+	"gorge-zap": {
+		"w": 9,
+		"h": 5,
+		"frames": 1
+	},
+	"grasslands-akuji-recruit": {
+		"w": 14,
+		"h": 14,
+		"frames": 1
+	},
+	"grasslands-firefly": {
+		"w": 1,
+		"h": 1,
+		"frames": 1
+	},
+	"grasslands-gloop": {
+		"w": 9,
+		"h": 5,
+		"frames": 2
+	},
+	"grasslands-gloop-ball": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"grasslands-gloop-black": {
+		"w": 9,
+		"h": 5,
+		"frames": 2
+	},
+	"grasslands-gloop-black-hit": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"grasslands-gloop-black-hit-2": {
+		"w": 4,
+		"h": 4,
+		"frames": 1
+	},
+	"grasslands-gloop-black-hit-3": {
+		"w": 4,
+		"h": 6,
+		"frames": 1
+	},
+	"grasslands-gloop-bones-1": {
+		"w": 6,
+		"h": 5,
+		"frames": 1
+	},
+	"grasslands-gloop-bones-2": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"grasslands-gloop-dagger": {
+		"w": 7,
+		"h": 3,
+		"frames": 1
+	},
+	"grasslands-gloop-giant": {
+		"w": 24,
+		"h": 14,
+		"frames": 2
+	},
+	"grasslands-gloop-giant-no-kobukin": {
+		"w": 24,
+		"h": 13,
+		"frames": 2
+	},
+	"grasslands-gloop-katana": {
+		"w": 13,
+		"h": 6,
+		"frames": 1
+	},
+	"grasslands-gloop-large-black": {
+		"w": 13,
+		"h": 8,
+		"frames": 2
+	},
+	"grasslands-gloop-large-black-active": {
+		"w": 13,
+		"h": 8,
+		"frames": 2
+	},
+	"grasslands-gloop-protector": {
+		"w": 22,
+		"h": 16,
+		"frames": 2
+	},
+	"grasslands-gloop-sword": {
+		"w": 16,
+		"h": 4,
+		"frames": 1
+	},
+	"grasslands-gloop-trail-1": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"grasslands-gloop-trail-2": {
+		"w": 4,
+		"h": 4,
+		"frames": 1
+	},
+	"grasslands-gloop-trail-3": {
+		"w": 6,
+		"h": 4,
+		"frames": 1
+	},
+	"grasslands-hirohashi": {
+		"w": 10,
+		"h": 13,
+		"frames": 1
+	},
+	"grasslands-kaga": {
+		"w": 9,
+		"h": 12,
+		"frames": 1
+	},
+	"grasslands-knight-arrow": {
+		"w": 14,
+		"h": 14,
+		"frames": 1
+	},
+	"grasslands-kobukin-archer": {
+		"w": 10,
+		"h": 12,
+		"frames": 1
+	},
+	"grasslands-kobukin-brute": {
+		"w": 22,
+		"h": 21,
+		"frames": 1
+	},
+	"grasslands-kobukin-king": {
+		"w": 17,
+		"h": 22,
+		"frames": 1
+	},
+	"grasslands-kobukin-king-weapon": {
+		"w": 19,
+		"h": 22,
+		"frames": 1
+	},
+	"grasslands-kobukin-lancer": {
+		"w": 10,
+		"h": 12,
+		"frames": 1
+	},
+	"grasslands-kobukin-ranger": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"grasslands-kobukin-servant": {
+		"w": 21,
+		"h": 12,
+		"frames": 1
+	},
+	"grasslands-kobukin-servant-no-weapon": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"grasslands-kobukin-warrior": {
+		"w": 15,
+		"h": 11,
+		"frames": 1
+	},
+	"grasslands-leader-nabi": {
+		"w": 9,
+		"h": 13,
+		"frames": 4
+	},
+	"grasslands-leader-sato": {
+		"w": 13,
+		"h": 16,
+		"frames": 4
+	},
+	"grasslands-moon-acolyte-weapon": {
+		"w": 13,
+		"h": 13,
+		"frames": 1
+	},
+	"grasslands-moon-blade": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"grasslands-mounted-knight": {
+		"w": 27,
+		"h": 37,
+		"frames": 1
+	},
+	"grasslands-muglug": {
+		"w": 11,
+		"h": 19,
+		"frames": 6
+	},
+	"grasslands-muglug-inactive": {
+		"w": 5,
+		"h": 17,
+		"frames": 1
+	},
+	"grasslands-proj-kobukin-club": {
+		"w": 18,
+		"h": 7,
+		"frames": 1
+	},
+	"grasslands-proj-muglug": {
+		"w": 6,
+		"h": 5,
+		"frames": 1
+	},
+	"grasslands-spear-1": {
+		"w": 16,
+		"h": 16,
+		"frames": 1
+	},
+	"grasslands-spear-2": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"grasslands-woodlum": {
+		"w": 20,
+		"h": 24,
+		"frames": 1
+	},
+	"grasslands-woodlum-log": {
+		"w": 17,
+		"h": 7,
+		"frames": 1
+	},
+	"grasslands-woodlum-log-leafs": {
+		"w": 17,
+		"h": 7,
+		"frames": 1
+	},
+	"grasslands-woodlum-no-arms": {
+		"w": 17,
+		"h": 24,
+		"frames": 1
+	},
+	"grasslands-woodlum-stick": {
+		"w": 11,
+		"h": 6,
+		"frames": 1
+	},
+	"grasslands-worker": {
+		"w": 11,
+		"h": 14,
+		"frames": 4
+	},
+	"hammer-0": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"hammer-1": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"hammer-2": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"hammer-3": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"hammer-4": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"hammer-5": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"hammer-6": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"hammer-7": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"hammer-8": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"hammer-9": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"hammer-candy-cane": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"hammer-elephant": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"hammer-golden": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"hammer-hammurabi": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"hammer-moon": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"hammer-ox": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"hammer-punishment": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"hammer-shroom": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"hammer-sun": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"hammers-proj-cicero-blast": {
+		"w": 17,
+		"h": 20,
+		"frames": 1
+	},
+	"hammers-proj-dune-bomb": {
+		"w": 8,
+		"h": 10,
+		"frames": 1
+	},
+	"hammers-proj-shroom-large": {
+		"w": 12,
+		"h": 12,
+		"frames": 4
+	},
+	"hats-akuji-1": {
+		"w": 11,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-akuji-2": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-akuji-3": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-akuji-4": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-akuji-5": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-akuji-6": {
+		"w": 12,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-akuji-7": {
+		"w": 9,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-arrow": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-bald": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"hats-balun": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-bhognin": {
+		"w": 11,
+		"h": 12,
+		"frames": 1
+	},
+	"hats-boar-head": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-bow": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-bowler": {
+		"w": 9,
+		"h": 5,
+		"frames": 1
+	},
+	"hats-bubra": {
+		"w": 7,
+		"h": 3,
+		"frames": 1
+	},
+	"hats-bullfrog": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-chancellor": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-christmas": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-cicero": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-crown": {
+		"w": 7,
+		"h": 4,
+		"frames": 1
+	},
+	"hats-daimyo": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"hats-djinn": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-dokai": {
+		"w": 5,
+		"h": 4,
+		"frames": 1
+	},
+	"hats-dokai-knight": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-dragon-body": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-dragon-head": {
+		"w": 12,
+		"h": 10,
+		"frames": 1
+	},
+	"hats-dragon-tail": {
+		"w": 10,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-forest-guardian": {
+		"w": 7,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-gloop": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-golem": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-gorgon": {
+		"w": 12,
+		"h": 5,
+		"frames": 1
+	},
+	"hats-green-feather": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-grug-1": {
+		"w": 9,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-gushna-1": {
+		"w": 12,
+		"h": 10,
+		"frames": 1
+	},
+	"hats-hammurabi": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-hammurabi-helm": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"hats-hatamoto": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"hats-heart": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-horns": {
+		"w": 10,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-horns-brown": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-hydra": {
+		"w": 12,
+		"h": 10,
+		"frames": 1
+	},
+	"hats-infernal-helm": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-jolly-cap": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-kage": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-kitsune": {
+		"w": 6,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-knight-1": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-knight-2": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-knight-helm": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-kobukin": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-lantern": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"hats-lizard": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-lunar-dragon": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-madgod": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-mannah": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-moon": {
+		"w": 7,
+		"h": 5,
+		"frames": 1
+	},
+	"hats-mummunt": {
+		"w": 11,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-mysterious-head": {
+		"w": 11,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-oni": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-ox": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-party-1": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-party-2": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-party-3": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-party-4": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-phoenix": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-pilgrim": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-pirate-1": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-pirate-2": {
+		"w": 9,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-pirate-3": {
+		"w": 11,
+		"h": 5,
+		"frames": 1
+	},
+	"hats-pogger": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-puffin": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-pumpkin": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-queoti": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-rabbit": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"hats-rajji": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-rictorn": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"hats-roasted-turkey": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-royal-advisor": {
+		"w": 11,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-royal-guard": {
+		"w": 10,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-royal-scout": {
+		"w": 11,
+		"h": 5,
+		"frames": 1
+	},
+	"hats-saint-klaus": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-shaman": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-shamrock": {
+		"w": 9,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-shogun": {
+		"w": 10,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-shroom": {
+		"w": 9,
+		"h": 5,
+		"frames": 1
+	},
+	"hats-skull": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-spring-1": {
+		"w": 11,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-spring-2": {
+		"w": 9,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-straw-1": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-straw-2": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-straw-3": {
+		"w": 11,
+		"h": 5,
+		"frames": 1
+	},
+	"hats-straw-4": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"hats-straw-5": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-sun": {
+		"w": 7,
+		"h": 5,
+		"frames": 1
+	},
+	"hats-tiko-1": {
+		"w": 7,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-tiko-2": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-tiko-3": {
+		"w": 7,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-tiko-4": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-traditional-2": {
+		"w": 10,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-traditional-3": {
+		"w": 11,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-traditional-4": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-turkey-king": {
+		"w": 10,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-umbra": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"hats-valdok": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-valeria": {
+		"w": 11,
+		"h": 12,
+		"frames": 1
+	},
+	"hats-valeria-knight": {
+		"w": 9,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-vika-1": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-wapo": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"hats-witch": {
+		"w": 11,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-woodlum": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-wook-1": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-wook-2": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-wook-3": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"hats-wraith": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"hats-yerk": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"hats-yoku": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"hats-zornan": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"horse": {
+		"w": 27,
+		"h": 21,
+		"frames": 1
+	},
+	"inferno-cicero-blast": {
+		"w": 21,
+		"h": 20,
+		"frames": 1
+	},
+	"inferno-cicero-executioner": {
+		"w": 25,
+		"h": 23,
+		"frames": 1
+	},
+	"inferno-cicero-hammer": {
+		"w": 32,
+		"h": 19,
+		"frames": 1
+	},
+	"inferno-cicero-hammer-throw": {
+		"w": 32,
+		"h": 25,
+		"frames": 1
+	},
+	"inferno-cicero-knife": {
+		"w": 16,
+		"h": 7,
+		"frames": 1
+	},
+	"inferno-cicero-magma": {
+		"w": 14,
+		"h": 14,
+		"frames": 1
+	},
+	"inferno-cicero-torment": {
+		"w": 7,
+		"h": 14,
+		"frames": 8
+	},
+	"inferno-hand-stab-1": {
+		"w": 7,
+		"h": 11,
+		"frames": 1
+	},
+	"inferno-hand-stab-2": {
+		"w": 13,
+		"h": 19,
+		"frames": 1
+	},
+	"inferno-hand-stab-3": {
+		"w": 12,
+		"h": 13,
+		"frames": 1
+	},
+	"inferno-lord-cicero": {
+		"w": 41,
+		"h": 35,
+		"frames": 1
+	},
+	"inferno-lord-cicero-final": {
+		"w": 41,
+		"h": 35,
+		"frames": 1
+	},
+	"inferno-lord-cicero-knives": {
+		"w": 28,
+		"h": 34,
+		"frames": 1
+	},
+	"isles-crane": {
+		"w": 15,
+		"h": 14,
+		"frames": 14
+	},
+	"isles-crav-beetle": {
+		"w": 15,
+		"h": 9,
+		"frames": 1
+	},
+	"isles-deflating-puffin": {
+		"w": 20,
+		"h": 17,
+		"frames": 2
+	},
+	"isles-fox": {
+		"w": 20,
+		"h": 15,
+		"frames": 1
+	},
+	"isles-kitsune-kiyoko": {
+		"w": 16,
+		"h": 12,
+		"frames": 1
+	},
+	"isles-kitsune-mamoru": {
+		"w": 25,
+		"h": 16,
+		"frames": 1
+	},
+	"isles-kitsune-mark": {
+		"w": 9,
+		"h": 10,
+		"frames": 4
+	},
+	"isles-kitsune-momoko": {
+		"w": 37,
+		"h": 27,
+		"frames": 1
+	},
+	"isles-kitsune-momoko-empowered": {
+		"w": 37,
+		"h": 27,
+		"frames": 1
+	},
+	"isles-kitsune-orb": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"isles-kitsune-orb-large": {
+		"w": 16,
+		"h": 16,
+		"frames": 1
+	},
+	"isles-kitsune-paw": {
+		"w": 10,
+		"h": 9,
+		"frames": 1
+	},
+	"isles-kitsune-ripple": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"isles-kitsune-taro": {
+		"w": 26,
+		"h": 18,
+		"frames": 1
+	},
+	"isles-kitsune-tooth-big-l": {
+		"w": 8,
+		"h": 17,
+		"frames": 1
+	},
+	"isles-kitsune-tooth-big-r": {
+		"w": 8,
+		"h": 17,
+		"frames": 1
+	},
+	"isles-kitsune-wave": {
+		"w": 7,
+		"h": 15,
+		"frames": 1
+	},
+	"isles-mamoru-orb": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"isles-npc-1": {
+		"w": 9,
+		"h": 13,
+		"frames": 4
+	},
+	"isles-npc-2": {
+		"w": 14,
+		"h": 13,
+		"frames": 4
+	},
+	"isles-npc-3": {
+		"w": 10,
+		"h": 13,
+		"frames": 4
+	},
+	"isles-npc-4": {
+		"w": 17,
+		"h": 13,
+		"frames": 4
+	},
+	"isles-pirate-barrel": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"isles-pirate-blade-thrower": {
+		"w": 17,
+		"h": 14,
+		"frames": 1
+	},
+	"isles-pirate-buccaneer": {
+		"w": 16,
+		"h": 14,
+		"frames": 1
+	},
+	"isles-pirate-cannon-ball": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"isles-pirate-cannon-ball-large": {
+		"w": 22,
+		"h": 22,
+		"frames": 1
+	},
+	"isles-pirate-captain": {
+		"w": 28,
+		"h": 28,
+		"frames": 1
+	},
+	"isles-pirate-chain": {
+		"w": 7,
+		"h": 11,
+		"frames": 1
+	},
+	"isles-pirate-monkey": {
+		"w": 13,
+		"h": 16,
+		"frames": 1
+	},
+	"isles-pirate-privateer": {
+		"w": 27,
+		"h": 21,
+		"frames": 1
+	},
+	"isles-pirate-stab": {
+		"w": 18,
+		"h": 18,
+		"frames": 1
+	},
+	"isles-pirate-swordsman": {
+		"w": 13,
+		"h": 14,
+		"frames": 1
+	},
+	"isles-pirate-wave": {
+		"w": 16,
+		"h": 16,
+		"frames": 1
+	},
+	"isles-puffin": {
+		"w": 18,
+		"h": 7,
+		"frames": 1
+	},
+	"isles-puffin-bomb": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"isles-puffin-expanded": {
+		"w": 20,
+		"h": 17,
+		"frames": 4
+	},
+	"isles-puffin-spike": {
+		"w": 13,
+		"h": 5,
+		"frames": 1
+	},
+	"isles-taro-tail": {
+		"w": 4,
+		"h": 10,
+		"frames": 1
+	},
+	"isles-throwing-blade": {
+		"w": 6,
+		"h": 10,
+		"frames": 1
+	},
+	"isles-wapo-aviator": {
+		"w": 15,
+		"h": 23,
+		"frames": 1
+	},
+	"isles-wapo-blast": {
+		"w": 14,
+		"h": 14,
+		"frames": 1
+	},
+	"isles-wapo-bomber": {
+		"w": 10,
+		"h": 14,
+		"frames": 1
+	},
+	"isles-wapo-helmsman": {
+		"w": 44,
+		"h": 35,
+		"frames": 4
+	},
+	"isles-wapo-net": {
+		"w": 20,
+		"h": 20,
+		"frames": 1
+	},
+	"isles-wapo-net-rope": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"isles-wapo-wind": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"isles-wapo-wind-large": {
+		"w": 16,
+		"h": 16,
+		"frames": 1
+	},
+	"isles-wapo-wingman": {
+		"w": 10,
+		"h": 17,
+		"frames": 4
+	},
+	"isles-wapo-wingman-flying": {
+		"w": 15,
+		"h": 24,
+		"frames": 4
+	},
+	"item-charter": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"item-proj-akuji-tornado": {
+		"w": 11,
+		"h": 13,
+		"frames": 4
+	},
+	"item-proj-fireball": {
+		"w": 21,
+		"h": 11,
+		"frames": 4
+	},
+	"items-hammer-slash": {
+		"w": 15,
+		"h": 14,
+		"frames": 1
+	},
+	"items-katana-akuji-1": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"items-katana-akuji-2": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"items-katana-gloop": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"items-katana-kingfall-1": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"items-katana-kingfall-2": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"items-katana-slash-1": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"items-katana-slash-2": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"items-kv-bomb": {
+		"w": 6,
+		"h": 7,
+		"frames": 1
+	},
+	"items-map": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-arrow-0": {
+		"w": 11,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-arrow-1": {
+		"w": 11,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-arrow-2": {
+		"w": 11,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-arrow-3": {
+		"w": 11,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-arrow-4": {
+		"w": 11,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-arrow-5": {
+		"w": 11,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-arrow-6": {
+		"w": 11,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-arrow-7": {
+		"w": 11,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-arrow-8": {
+		"w": 11,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-arrow-9": {
+		"w": 11,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-arrow-candy-cane": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-arrow-healing": {
+		"w": 11,
+		"h": 13,
+		"frames": 4
+	},
+	"items-proj-arrow-jungle": {
+		"w": 11,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-arrow-knight": {
+		"w": 11,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-arrow-knight-large": {
+		"w": 14,
+		"h": 14,
+		"frames": 1
+	},
+	"items-proj-arrow-moon": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-arrow-poison": {
+		"w": 11,
+		"h": 13,
+		"frames": 4
+	},
+	"items-proj-arrow-sun": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-arrow-wapo": {
+		"w": 14,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-attuned": {
+		"w": 17,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-banana": {
+		"w": 7,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-barrel-1": {
+		"w": 12,
+		"h": 12,
+		"frames": 4
+	},
+	"items-proj-barrel-2": {
+		"w": 10,
+		"h": 10,
+		"frames": 4
+	},
+	"items-proj-billow": {
+		"w": 16,
+		"h": 16,
+		"frames": 1
+	},
+	"items-proj-billow-small": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"items-proj-blowgun-1": {
+		"w": 8,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-bola-1": {
+		"w": 13,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-bola-2": {
+		"w": 13,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-bola-3": {
+		"w": 13,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-bola-4": {
+		"w": 13,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-bola-5": {
+		"w": 13,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-bola-6": {
+		"w": 13,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-bola-7": {
+		"w": 13,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-bola-8": {
+		"w": 13,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-bola-9": {
+		"w": 13,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-bomb-1": {
+		"w": 6,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-bomb-2": {
+		"w": 6,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-bomb-3": {
+		"w": 6,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-bomb-4": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"items-proj-bomb-5": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"items-proj-bomb-6": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"items-proj-bomb-7": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-bomb-8": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-bomb-9": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-bucket": {
+		"w": 6,
+		"h": 8,
+		"frames": 1
+	},
+	"items-proj-caltrops-1": {
+		"w": 5,
+		"h": 4,
+		"frames": 1
+	},
+	"items-proj-caltrops-2": {
+		"w": 5,
+		"h": 4,
+		"frames": 1
+	},
+	"items-proj-caltrops-3": {
+		"w": 5,
+		"h": 4,
+		"frames": 1
+	},
+	"items-proj-caltrops-4": {
+		"w": 5,
+		"h": 4,
+		"frames": 1
+	},
+	"items-proj-caltrops-5": {
+		"w": 5,
+		"h": 4,
+		"frames": 1
+	},
+	"items-proj-caltrops-6": {
+		"w": 5,
+		"h": 4,
+		"frames": 1
+	},
+	"items-proj-caltrops-7": {
+		"w": 5,
+		"h": 4,
+		"frames": 1
+	},
+	"items-proj-caltrops-8": {
+		"w": 5,
+		"h": 4,
+		"frames": 1
+	},
+	"items-proj-caltrops-9": {
+		"w": 5,
+		"h": 4,
+		"frames": 1
+	},
+	"items-proj-cannonball": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"items-proj-chancellor": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-chieftain": {
+		"w": 16,
+		"h": 23,
+		"frames": 1
+	},
+	"items-proj-cloud-bottle": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"items-proj-dash": {
+		"w": 13,
+		"h": 14,
+		"frames": 1
+	},
+	"items-proj-dragon-puff": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-dragonclaw-boulder": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"items-proj-firecracker-1": {
+		"w": 6,
+		"h": 3,
+		"frames": 1
+	},
+	"items-proj-firecracker-2": {
+		"w": 6,
+		"h": 3,
+		"frames": 1
+	},
+	"items-proj-firecracker-3": {
+		"w": 6,
+		"h": 3,
+		"frames": 1
+	},
+	"items-proj-firecracker-4": {
+		"w": 6,
+		"h": 3,
+		"frames": 1
+	},
+	"items-proj-firecracker-5": {
+		"w": 6,
+		"h": 3,
+		"frames": 1
+	},
+	"items-proj-firecracker-6": {
+		"w": 6,
+		"h": 3,
+		"frames": 1
+	},
+	"items-proj-firecracker-7": {
+		"w": 6,
+		"h": 3,
+		"frames": 1
+	},
+	"items-proj-firecracker-8": {
+		"w": 6,
+		"h": 3,
+		"frames": 1
+	},
+	"items-proj-firecracker-9": {
+		"w": 6,
+		"h": 3,
+		"frames": 1
+	},
+	"items-proj-fist": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-fist-rakasha": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-fume": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-garland-body": {
+		"w": 5,
+		"h": 4,
+		"frames": 1
+	},
+	"items-proj-garland-hook": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-golden-shuriken": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"items-proj-golem": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"items-proj-gorgon": {
+		"w": 15,
+		"h": 20,
+		"frames": 1
+	},
+	"items-proj-grenade-1": {
+		"w": 4,
+		"h": 4,
+		"frames": 1
+	},
+	"items-proj-grenade-2": {
+		"w": 4,
+		"h": 4,
+		"frames": 1
+	},
+	"items-proj-grenade-3": {
+		"w": 4,
+		"h": 4,
+		"frames": 1
+	},
+	"items-proj-grenade-4": {
+		"w": 4,
+		"h": 4,
+		"frames": 4
+	},
+	"items-proj-gust": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"items-proj-hahn": {
+		"w": 25,
+		"h": 8,
+		"frames": 1
+	},
+	"items-proj-hahn-glaive": {
+		"w": 12,
+		"h": 17,
+		"frames": 1
+	},
+	"items-proj-hahn-glaive-boomerang": {
+		"w": 19,
+		"h": 8,
+		"frames": 1
+	},
+	"items-proj-ham-staff": {
+		"w": 27,
+		"h": 19,
+		"frames": 1
+	},
+	"items-proj-hammer-golden": {
+		"w": 23,
+		"h": 11,
+		"frames": 1
+	},
+	"items-proj-hammurabi-sword": {
+		"w": 8,
+		"h": 27,
+		"frames": 1
+	},
+	"items-proj-hammurabi-sword-ground": {
+		"w": 7,
+		"h": 14,
+		"frames": 1
+	},
+	"items-proj-head-1": {
+		"w": 11,
+		"h": 15,
+		"frames": 1
+	},
+	"items-proj-head-2": {
+		"w": 11,
+		"h": 15,
+		"frames": 1
+	},
+	"items-proj-head-3": {
+		"w": 11,
+		"h": 15,
+		"frames": 1
+	},
+	"items-proj-hook-1": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-hook-2": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-katana-cuts": {
+		"w": 15,
+		"h": 17,
+		"frames": 4
+	},
+	"items-proj-kitsune": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"items-proj-knight-spear": {
+		"w": 18,
+		"h": 18,
+		"frames": 1
+	},
+	"items-proj-knight-spear-2": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-kobukin": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"items-proj-kobukin-minion": {
+		"w": 11,
+		"h": 22,
+		"frames": 4
+	},
+	"items-proj-kunai-0": {
+		"w": 7,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-kunai-1": {
+		"w": 7,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-kunai-2": {
+		"w": 7,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-kunai-3": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-kunai-4": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-kunai-5": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-kunai-6": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-kunai-7": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-kunai-8": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-kunai-9": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-kunai-boar": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-kunai-candy-cane": {
+		"w": 8,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-kunai-gloop": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-kunai-moon": {
+		"w": 9,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-kunai-piercer": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"items-proj-kunai-sun": {
+		"w": 8,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-lightning-bolt": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-lotus-0": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-lotus-1": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-lotus-2": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-lotus-3": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-lotus-4": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-lotus-5": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-lotus-6": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-lotus-7": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-lotus-8": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-lotus-g-1": {
+		"w": 18,
+		"h": 18,
+		"frames": 4
+	},
+	"items-proj-lotus-g-2": {
+		"w": 22,
+		"h": 22,
+		"frames": 4
+	},
+	"items-proj-mask-1": {
+		"w": 7,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-mask-2": {
+		"w": 7,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-mask-3": {
+		"w": 7,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-mistletoe": {
+		"w": 11,
+		"h": 11,
+		"frames": 4
+	},
+	"items-proj-mistletoe-leaf-1": {
+		"w": 4,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-mistletoe-leaf-2": {
+		"w": 4,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-moon": {
+		"w": 6,
+		"h": 13,
+		"frames": 1
+	},
+	"items-proj-moon-2": {
+		"w": 11,
+		"h": 13,
+		"frames": 1
+	},
+	"items-proj-moon-heal": {
+		"w": 11,
+		"h": 13,
+		"frames": 1
+	},
+	"items-proj-odd-mushroom": {
+		"w": 8,
+		"h": 10,
+		"frames": 4
+	},
+	"items-proj-oil-1": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"items-proj-oil-2": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"items-proj-oil-3": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"items-proj-plant": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"items-proj-puffin": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"items-proj-puffin-large": {
+		"w": 22,
+		"h": 18,
+		"frames": 4
+	},
+	"items-proj-queoti": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-queoti-poison": {
+		"w": 13,
+		"h": 15,
+		"frames": 1
+	},
+	"items-proj-razordrill": {
+		"w": 9,
+		"h": 6,
+		"frames": 1
+	},
+	"items-proj-safeguard": {
+		"w": 17,
+		"h": 23,
+		"frames": 1
+	},
+	"items-proj-sand-cloud": {
+		"w": 25,
+		"h": 12,
+		"frames": 4
+	},
+	"items-proj-scythe": {
+		"w": 18,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-scythe-sweep": {
+		"w": 17,
+		"h": 18,
+		"frames": 1
+	},
+	"items-proj-shiv": {
+		"w": 10,
+		"h": 5,
+		"frames": 1
+	},
+	"items-proj-shuriken-1": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"items-proj-shuriken-2": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"items-proj-shuriken-3": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"items-proj-shuriken-4": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"items-proj-shuriken-5": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"items-proj-shuriken-6": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"items-proj-shuriken-7": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"items-proj-shuriken-8": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"items-proj-shuriken-9": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"items-proj-snowball": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"items-proj-sun": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-sun-2": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-sun-fireball": {
+		"w": 23,
+		"h": 15,
+		"frames": 4
+	},
+	"items-proj-sun-large": {
+		"w": 15,
+		"h": 15,
+		"frames": 1
+	},
+	"items-proj-tanto": {
+		"w": 8,
+		"h": 4,
+		"frames": 1
+	},
+	"items-proj-tanto-gloop": {
+		"w": 8,
+		"h": 4,
+		"frames": 1
+	},
+	"items-proj-throwing-bomb": {
+		"w": 8,
+		"h": 15,
+		"frames": 1
+	},
+	"items-proj-torment": {
+		"w": 16,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-totem": {
+		"w": 7,
+		"h": 23,
+		"frames": 4
+	},
+	"items-proj-tree-large": {
+		"w": 15,
+		"h": 19,
+		"frames": 1
+	},
+	"items-proj-tree-medium": {
+		"w": 11,
+		"h": 15,
+		"frames": 1
+	},
+	"items-proj-tree-small": {
+		"w": 9,
+		"h": 12,
+		"frames": 1
+	},
+	"items-proj-tree-tiny": {
+		"w": 5,
+		"h": 7,
+		"frames": 1
+	},
+	"items-proj-umbra": {
+		"w": 15,
+		"h": 13,
+		"frames": 1
+	},
+	"items-proj-umbra-closed": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"items-proj-vika": {
+		"w": 8,
+		"h": 11,
+		"frames": 1
+	},
+	"items-proj-wreath": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"items-staff-stab": {
+		"w": 14,
+		"h": 11,
+		"frames": 1
+	},
+	"items-staff-swing": {
+		"w": 9,
+		"h": 15,
+		"frames": 1
+	},
+	"items-staff-swing-gloop": {
+		"w": 9,
+		"h": 15,
+		"frames": 1
+	},
+	"items-tekko-slash": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"items-tekko-slash-gloop": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"items-tekko-slash-rakasha": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"jungle-banana": {
+		"w": 5,
+		"h": 7,
+		"frames": 1
+	},
+	"jungle-basic-barrel": {
+		"w": 12,
+		"h": 17,
+		"frames": 1
+	},
+	"jungle-blank-element": {
+		"w": 10,
+		"h": 10,
+		"frames": 4
+	},
+	"jungle-fire-element": {
+		"w": 10,
+		"h": 10,
+		"frames": 4
+	},
+	"jungle-gorilla-banana": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"jungle-gorilla-barrel": {
+		"w": 12,
+		"h": 17,
+		"frames": 1
+	},
+	"jungle-gorilla-barrel-minion": {
+		"w": 12,
+		"h": 17,
+		"frames": 1
+	},
+	"jungle-gorilla-bruiser": {
+		"w": 14,
+		"h": 17,
+		"frames": 1
+	},
+	"jungle-gorilla-bruiser-big": {
+		"w": 10,
+		"h": 13,
+		"frames": 1
+	},
+	"jungle-gorilla-captain": {
+		"w": 22,
+		"h": 22,
+		"frames": 1
+	},
+	"jungle-gorilla-king": {
+		"w": 28,
+		"h": 28,
+		"frames": 1
+	},
+	"jungle-gorilla-net": {
+		"w": 15,
+		"h": 15,
+		"frames": 1
+	},
+	"jungle-gorilla-punch": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"jungle-gorilla-smash": {
+		"w": 9,
+		"h": 20,
+		"frames": 1
+	},
+	"jungle-grass-element": {
+		"w": 10,
+		"h": 10,
+		"frames": 4
+	},
+	"jungle-gushna": {
+		"w": 21,
+		"h": 30,
+		"frames": 4
+	},
+	"jungle-gushna-grass": {
+		"w": 11,
+		"h": 9,
+		"frames": 4
+	},
+	"jungle-gushna-water": {
+		"w": 8,
+		"h": 11,
+		"frames": 4
+	},
+	"jungle-head-1": {
+		"w": 11,
+		"h": 15,
+		"frames": 1
+	},
+	"jungle-head-2": {
+		"w": 11,
+		"h": 15,
+		"frames": 1
+	},
+	"jungle-head-3": {
+		"w": 11,
+		"h": 15,
+		"frames": 1
+	},
+	"jungle-head-ball": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"jungle-idol-beam": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"jungle-living-plant": {
+		"w": 30,
+		"h": 22,
+		"frames": 1
+	},
+	"jungle-living-vine": {
+		"w": 13,
+		"h": 7,
+		"frames": 1
+	},
+	"jungle-monkey": {
+		"w": 12,
+		"h": 13,
+		"frames": 1
+	},
+	"jungle-mysterious-head": {
+		"w": 19,
+		"h": 35,
+		"frames": 1
+	},
+	"jungle-mysterious-head-enlightened": {
+		"w": 19,
+		"h": 35,
+		"frames": 1
+	},
+	"jungle-mysterious-idol": {
+		"w": 7,
+		"h": 10,
+		"frames": 1
+	},
+	"jungle-mysterious-idol-angry": {
+		"w": 7,
+		"h": 10,
+		"frames": 1
+	},
+	"jungle-net": {
+		"w": 18,
+		"h": 18,
+		"frames": 1
+	},
+	"jungle-note-0": {
+		"w": 8,
+		"h": 11,
+		"frames": 1
+	},
+	"jungle-note-1": {
+		"w": 11,
+		"h": 10,
+		"frames": 1
+	},
+	"jungle-note-2": {
+		"w": 8,
+		"h": 11,
+		"frames": 1
+	},
+	"jungle-npc-1": {
+		"w": 10,
+		"h": 13,
+		"frames": 4
+	},
+	"jungle-npc-2": {
+		"w": 17,
+		"h": 13,
+		"frames": 4
+	},
+	"jungle-rakasha-dagger": {
+		"w": 23,
+		"h": 24,
+		"frames": 1
+	},
+	"jungle-rakasha-sword": {
+		"w": 19,
+		"h": 24,
+		"frames": 1
+	},
+	"jungle-rakasha-tekko": {
+		"w": 17,
+		"h": 24,
+		"frames": 1
+	},
+	"jungle-rakuto": {
+		"w": 17,
+		"h": 16,
+		"frames": 1
+	},
+	"jungle-rakuto-ring": {
+		"w": 6,
+		"h": 7,
+		"frames": 1
+	},
+	"jungle-ruby-ball": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"jungle-ruby-beam": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"jungle-ruby-shard": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"jungle-temple-trap-blue": {
+		"w": 10,
+		"h": 22,
+		"frames": 1
+	},
+	"jungle-temple-trap-fire": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"jungle-temple-trap-grass": {
+		"w": 7,
+		"h": 5,
+		"frames": 1
+	},
+	"jungle-temple-trap-green": {
+		"w": 12,
+		"h": 20,
+		"frames": 1
+	},
+	"jungle-temple-trap-red": {
+		"w": 10,
+		"h": 21,
+		"frames": 1
+	},
+	"jungle-temple-trap-water": {
+		"w": 6,
+		"h": 7,
+		"frames": 1
+	},
+	"jungle-tiko-drums": {
+		"w": 17,
+		"h": 12,
+		"frames": 4
+	},
+	"jungle-tiko-guard": {
+		"w": 15,
+		"h": 18,
+		"frames": 1
+	},
+	"jungle-tiko-ravager": {
+		"w": 17,
+		"h": 15,
+		"frames": 1
+	},
+	"jungle-tiko-ruby-bomb": {
+		"w": 7,
+		"h": 7,
+		"frames": 2
+	},
+	"jungle-tiko-spear": {
+		"w": 18,
+		"h": 5,
+		"frames": 1
+	},
+	"jungle-tiko-specialist": {
+		"w": 14,
+		"h": 15,
+		"frames": 1
+	},
+	"jungle-tiko-stab": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"jungle-tiko-tikatu": {
+		"w": 29,
+		"h": 28,
+		"frames": 1
+	},
+	"jungle-tiko-totem-blue": {
+		"w": 9,
+		"h": 27,
+		"frames": 4
+	},
+	"jungle-tiko-totem-green": {
+		"w": 9,
+		"h": 27,
+		"frames": 4
+	},
+	"jungle-tiko-totem-red": {
+		"w": 9,
+		"h": 26,
+		"frames": 4
+	},
+	"jungle-tiko-warrior": {
+		"w": 21,
+		"h": 20,
+		"frames": 1
+	},
+	"jungle-totem-mask-blue": {
+		"w": 9,
+		"h": 11,
+		"frames": 1
+	},
+	"jungle-totem-mask-green": {
+		"w": 9,
+		"h": 11,
+		"frames": 1
+	},
+	"jungle-totem-mask-red": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"jungle-water-element": {
+		"w": 10,
+		"h": 10,
+		"frames": 4
+	},
+	"katana-0": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"katana-1": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"katana-2": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"katana-3": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"katana-4": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"katana-5": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"katana-6": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"katana-7": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"katana-8": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"katana-9": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"katana-akuji-0": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"katana-candy-cane": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"katana-dragon": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"katana-moon": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"katana-proj-bolt": {
+		"w": 19,
+		"h": 8,
+		"frames": 1
+	},
+	"katana-proj-vindication": {
+		"w": 19,
+		"h": 9,
+		"frames": 1
+	},
+	"katana-proj-vindication-u": {
+		"w": 9,
+		"h": 16,
+		"frames": 1
+	},
+	"katana-slime-0": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"katana-sun": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"katana-vindication": {
+		"w": 12,
+		"h": 8,
+		"frames": 1
+	},
+	"katana-warring": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"katanas-proj-valeria": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"katanas-proj-valeria-small": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"keys-kobukin-village": {
+		"w": 7,
+		"h": 12,
+		"frames": 1
+	},
+	"keys-undead-burrows": {
+		"w": 7,
+		"h": 11,
+		"frames": 1
+	},
+	"koto": {
+		"w": 12,
+		"h": 10,
+		"frames": 10
+	},
+	"kunai-0": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"kunai-1": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"kunai-2": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"kunai-3": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"kunai-4": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"kunai-5": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"kunai-6": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"kunai-7": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"kunai-8": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"kunai-9": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"kunai-banana": {
+		"w": 8,
+		"h": 5,
+		"frames": 1
+	},
+	"kunai-boar": {
+		"w": 10,
+		"h": 9,
+		"frames": 1
+	},
+	"kunai-candy-cane": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"kunai-chain": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"kunai-gloop": {
+		"w": 8,
+		"h": 9,
+		"frames": 1
+	},
+	"kunai-moon": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"kunai-piercer": {
+		"w": 12,
+		"h": 8,
+		"frames": 1
+	},
+	"kunai-proj-ball": {
+		"w": 14,
+		"h": 14,
+		"frames": 1
+	},
+	"kunai-proj-chain": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"kunai-proj-feather": {
+		"w": 16,
+		"h": 11,
+		"frames": 1
+	},
+	"kunai-proj-sev": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"kunai-proj-sev-buff": {
+		"w": 11,
+		"h": 10,
+		"frames": 1
+	},
+	"kunai-severance": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"kunai-shiv": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"kunai-sun": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"kv-boggo": {
+		"w": 20,
+		"h": 27,
+		"frames": 1
+	},
+	"kv-bomb": {
+		"w": 6,
+		"h": 7,
+		"frames": 1
+	},
+	"kv-kobukin-bomber": {
+		"w": 13,
+		"h": 15,
+		"frames": 1
+	},
+	"kv-kobukin-captain": {
+		"w": 25,
+		"h": 22,
+		"frames": 1
+	},
+	"kv-kobukin-marksman": {
+		"w": 11,
+		"h": 14,
+		"frames": 1
+	},
+	"kv-kobukin-meat": {
+		"w": 20,
+		"h": 13,
+		"frames": 1
+	},
+	"kv-kobukin-ravager": {
+		"w": 16,
+		"h": 13,
+		"frames": 1
+	},
+	"kv-kobukin-tower-bomber": {
+		"w": 13,
+		"h": 15,
+		"frames": 1
+	},
+	"kv-portal": {
+		"w": 37,
+		"h": 36,
+		"frames": 1
+	},
+	"kv-portal-locked": {
+		"w": 37,
+		"h": 36,
+		"frames": 1
+	},
+	"lobby-azure-warrior": {
+		"w": 19,
+		"h": 16,
+		"frames": 4
+	},
+	"lobby-banker": {
+		"w": 12,
+		"h": 15,
+		"frames": 7
+	},
+	"lobby-black-sprite": {
+		"w": 12,
+		"h": 17,
+		"frames": 5
+	},
+	"lobby-black-sprite-assistant": {
+		"w": 16,
+		"h": 11,
+		"frames": 5
+	},
+	"lobby-black-warrior": {
+		"w": 13,
+		"h": 15,
+		"frames": 4
+	},
+	"lobby-blacksmith": {
+		"w": 32,
+		"h": 36,
+		"frames": 4
+	},
+	"lobby-caretaker": {
+		"w": 28,
+		"h": 27,
+		"frames": 4
+	},
+	"lobby-citizen-1": {
+		"w": 7,
+		"h": 14,
+		"frames": 1
+	},
+	"lobby-citizen-2": {
+		"w": 8,
+		"h": 16,
+		"frames": 1
+	},
+	"lobby-citizen-3": {
+		"w": 8,
+		"h": 15,
+		"frames": 1
+	},
+	"lobby-citizen-4": {
+		"w": 9,
+		"h": 16,
+		"frames": 1
+	},
+	"lobby-heal-potion": {
+		"w": 6,
+		"h": 8,
+		"frames": 1
+	},
+	"lobby-healer": {
+		"w": 21,
+		"h": 24,
+		"frames": 4
+	},
+	"lobby-leader": {
+		"w": 16,
+		"h": 29,
+		"frames": 1
+	},
+	"lobby-merchant": {
+		"w": 16,
+		"h": 31,
+		"frames": 1
+	},
+	"lobby-proj-pet-food-1": {
+		"w": 2,
+		"h": 2,
+		"frames": 1
+	},
+	"lobby-proj-pet-food-2": {
+		"w": 2,
+		"h": 2,
+		"frames": 1
+	},
+	"lobby-red-warrior": {
+		"w": 12,
+		"h": 22,
+		"frames": 4
+	},
+	"lobby-sleeping": {
+		"w": 23,
+		"h": 15,
+		"frames": 4
+	},
+	"lobby-thread-change": {
+		"w": 31,
+		"h": 23,
+		"frames": 4
+	},
+	"mannahs-fortress-dagger": {
+		"w": 13,
+		"h": 7,
+		"frames": 1
+	},
+	"mannahs-fortress-defense-system": {
+		"w": 11,
+		"h": 24,
+		"frames": 4
+	},
+	"mannahs-fortress-gate-lock": {
+		"w": 40,
+		"h": 18,
+		"frames": 1
+	},
+	"mannahs-fortress-guard-stab": {
+		"w": 11,
+		"h": 13,
+		"frames": 1
+	},
+	"mannahs-fortress-mannah": {
+		"w": 35,
+		"h": 32,
+		"frames": 1
+	},
+	"mannahs-fortress-mannah-ascended": {
+		"w": 35,
+		"h": 32,
+		"frames": 1
+	},
+	"mannahs-fortress-royal-advisor": {
+		"w": 14,
+		"h": 23,
+		"frames": 1
+	},
+	"mannahs-fortress-royal-advisor-transformed": {
+		"w": 19,
+		"h": 26,
+		"frames": 1
+	},
+	"mannahs-fortress-royal-guard": {
+		"w": 16,
+		"h": 26,
+		"frames": 1
+	},
+	"mannahs-fortress-royal-scout": {
+		"w": 17,
+		"h": 14,
+		"frames": 1
+	},
+	"mannahs-fortress-royal-stab": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"mannahs-fortress-spinning-saw": {
+		"w": 19,
+		"h": 11,
+		"frames": 3
+	},
+	"mannahs-fortress-spinning-soul-crux": {
+		"w": 10,
+		"h": 35,
+		"frames": 4
+	},
+	"mannahs-fortress-star": {
+		"w": 13,
+		"h": 13,
+		"frames": 1
+	},
+	"mannahs-fortress-sword": {
+		"w": 31,
+		"h": 10,
+		"frames": 1
+	},
+	"mannahs-fortress-sword-ascended": {
+		"w": 31,
+		"h": 10,
+		"frames": 1
+	},
+	"mannahs-fortress-sword-small": {
+		"w": 19,
+		"h": 6,
+		"frames": 1
+	},
+	"mannahs-fortress-wave": {
+		"w": 6,
+		"h": 16,
+		"frames": 1
+	},
+	"mannahs-fortress-wine-bottle": {
+		"w": 6,
+		"h": 11,
+		"frames": 1
+	},
+	"merchant-lobby": {
+		"w": 21,
+		"h": 16,
+		"frames": 4
+	},
+	"monk": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"mountain-golem-ball": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"mountains-claws": {
+		"w": 14,
+		"h": 12,
+		"frames": 4
+	},
+	"mountains-dokai-axeman": {
+		"w": 15,
+		"h": 12,
+		"frames": 1
+	},
+	"mountains-dokai-bomber": {
+		"w": 11,
+		"h": 12,
+		"frames": 1
+	},
+	"mountains-dokai-bomber-no-bomb": {
+		"w": 8,
+		"h": 12,
+		"frames": 1
+	},
+	"mountains-dokai-builder": {
+		"w": 11,
+		"h": 12,
+		"frames": 1
+	},
+	"mountains-dokai-chancellor": {
+		"w": 15,
+		"h": 23,
+		"frames": 1
+	},
+	"mountains-dokai-chancellor-unmasked": {
+		"w": 14,
+		"h": 20,
+		"frames": 1
+	},
+	"mountains-dokai-heavyweight-brother": {
+		"w": 26,
+		"h": 21,
+		"frames": 1
+	},
+	"mountains-dokai-knight": {
+		"w": 19,
+		"h": 18,
+		"frames": 1
+	},
+	"mountains-dokai-knight-no-shield": {
+		"w": 16,
+		"h": 18,
+		"frames": 1
+	},
+	"mountains-dokai-knight-shield": {
+		"w": 14,
+		"h": 10,
+		"frames": 7
+	},
+	"mountains-dokai-miner": {
+		"w": 13,
+		"h": 12,
+		"frames": 1
+	},
+	"mountains-flake": {
+		"w": 15,
+		"h": 15,
+		"frames": 1
+	},
+	"mountains-flake-small": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"mountains-hammer-ox": {
+		"w": 29,
+		"h": 24,
+		"frames": 1
+	},
+	"mountains-heavyweight-chain": {
+		"w": 24,
+		"h": 12,
+		"frames": 1
+	},
+	"mountains-heavyweight-dokai": {
+		"w": 26,
+		"h": 22,
+		"frames": 1
+	},
+	"mountains-jumping-spider": {
+		"w": 9,
+		"h": 6,
+		"frames": 1
+	},
+	"mountains-monk-duga": {
+		"w": 11,
+		"h": 15,
+		"frames": 4
+	},
+	"mountains-monk-gomi": {
+		"w": 16,
+		"h": 14,
+		"frames": 4
+	},
+	"mountains-monk-grahm": {
+		"w": 9,
+		"h": 13,
+		"frames": 4
+	},
+	"mountains-monk-kun": {
+		"w": 9,
+		"h": 13,
+		"frames": 4
+	},
+	"mountains-monk-worker": {
+		"w": 15,
+		"h": 15,
+		"frames": 4
+	},
+	"mountains-mummunt": {
+		"w": 17,
+		"h": 22,
+		"frames": 1
+	},
+	"mountains-mummunt-trapped": {
+		"w": 12,
+		"h": 8,
+		"frames": 1
+	},
+	"mountains-oni-brute": {
+		"w": 22,
+		"h": 22,
+		"frames": 1
+	},
+	"mountains-oni-spike-ball": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"mountains-oni-stab": {
+		"w": 13,
+		"h": 20,
+		"frames": 1
+	},
+	"mountains-oni-support": {
+		"w": 19,
+		"h": 20,
+		"frames": 1
+	},
+	"mountains-oni-warrior": {
+		"w": 16,
+		"h": 20,
+		"frames": 1
+	},
+	"mountains-ox-charge": {
+		"w": 20,
+		"h": 29,
+		"frames": 1
+	},
+	"mountains-rock": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"mountains-rock-ball": {
+		"w": 17,
+		"h": 19,
+		"frames": 4
+	},
+	"mountains-spider-mother": {
+		"w": 15,
+		"h": 12,
+		"frames": 1
+	},
+	"mountains-stone-giant-body-3": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"mountains-stone-giant-emerged": {
+		"w": 42,
+		"h": 28,
+		"frames": 1
+	},
+	"mountains-stone-giant-head": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"mountains-web": {
+		"w": 16,
+		"h": 14,
+		"frames": 1
+	},
+	"nomad": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"npc-dunes-blacksmith": {
+		"w": 5,
+		"h": 7,
+		"frames": 1
+	},
+	"npc-dunes-higher-guard": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"npc-dunes-lower-guard": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"npc-dunes-mystic": {
+		"w": 9,
+		"h": 6,
+		"frames": 1
+	},
+	"npc-dunes-talor": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"npc-dunes-trader": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"npc-dunes-villager-1": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"npc-dunes-villager-2": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"npc-dunes-villager-3": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"npc-dunes-villager-4": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"passes-arrow": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"passes-bow": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"passes-christmas": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"passes-halloween-free": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"passes-halloween-horns": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"passes-halloween-skull": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"passes-halloween-witch": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"passes-heart": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"passes-lunar-festival": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"passes-pilgrim": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"paths-agility-cd": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-bleed": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-bleed-big": {
+		"w": 10,
+		"h": 9,
+		"frames": 1
+	},
+	"paths-block": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-block-big": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"paths-boot": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"paths-boot-cd": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-boot-speedy": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-boots-bomb": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-bow-cd": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-crit": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-crit-big": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-dagger-cd": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-dash": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-dazed": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-dot-immunity": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"paths-hammer-cd": {
+		"w": 11,
+		"h": 9,
+		"frames": 1
+	},
+	"paths-hammer-fury": {
+		"w": 12,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-hard-immunity": {
+		"w": 11,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-invis-armored": {
+		"w": 11,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-invis-fury": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-invis-speedy": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-katana-cd": {
+		"w": 10,
+		"h": 9,
+		"frames": 1
+	},
+	"paths-kill-heal": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"paths-kunai-cd": {
+		"w": 10,
+		"h": 9,
+		"frames": 1
+	},
+	"paths-node": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"paths-rooted": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-slowed": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-soft-immunity": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"paths-speedy-emp": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-staff-cd": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-staff-fury": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"paths-stunned": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-sword-cd": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-sword-dmg": {
+		"w": 12,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-tabi-cd": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"paths-tekko-cd": {
+		"w": 10,
+		"h": 9,
+		"frames": 1
+	},
+	"paths-tekko-dmg": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-tekko-dmg-big": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"paths-true": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"paths-true-big": {
+		"w": 10,
+		"h": 9,
+		"frames": 1
+	},
+	"paths-vulnerable": {
+		"w": 10,
+		"h": 8,
+		"frames": 1
+	},
+	"peaks-acolyte-dagger": {
+		"w": 10,
+		"h": 6,
+		"frames": 1
+	},
+	"peaks-black-knight": {
+		"w": 21,
+		"h": 35,
+		"frames": 1
+	},
+	"peaks-boulder": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"peaks-dash-small": {
+		"w": 16,
+		"h": 18,
+		"frames": 1
+	},
+	"peaks-dash-smaller": {
+		"w": 8,
+		"h": 12,
+		"frames": 1
+	},
+	"peaks-dragon-drag": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"peaks-dragon-fireball": {
+		"w": 23,
+		"h": 15,
+		"frames": 4
+	},
+	"peaks-dragon-puff": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"peaks-golden-knight": {
+		"w": 23,
+		"h": 16,
+		"frames": 1
+	},
+	"peaks-grug-mant": {
+		"w": 27,
+		"h": 40,
+		"frames": 1
+	},
+	"peaks-grug-shard-1": {
+		"w": 7,
+		"h": 5,
+		"frames": 1
+	},
+	"peaks-grug-shard-2": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"peaks-grug-star": {
+		"w": 19,
+		"h": 19,
+		"frames": 1
+	},
+	"peaks-knight-archers": {
+		"w": 18,
+		"h": 19,
+		"frames": 1
+	},
+	"peaks-knight-arrow": {
+		"w": 26,
+		"h": 9,
+		"frames": 1
+	},
+	"peaks-knight-dash": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"peaks-knight-slash": {
+		"w": 16,
+		"h": 16,
+		"frames": 1
+	},
+	"peaks-knight-stab": {
+		"w": 26,
+		"h": 15,
+		"frames": 1
+	},
+	"peaks-lantern-huge": {
+		"w": 10,
+		"h": 25,
+		"frames": 1
+	},
+	"peaks-longman": {
+		"w": 14,
+		"h": 22,
+		"frames": 1
+	},
+	"peaks-mountain-dragon": {
+		"w": 35,
+		"h": 23,
+		"frames": 1
+	},
+	"peaks-mountain-dragon-body": {
+		"w": 20,
+		"h": 19,
+		"frames": 1
+	},
+	"peaks-mountain-dragon-tail": {
+		"w": 26,
+		"h": 24,
+		"frames": 1
+	},
+	"peaks-perk-axe": {
+		"w": 9,
+		"h": 13,
+		"frames": 1
+	},
+	"peaks-rajji-acolyte": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"peaks-rajji-crow": {
+		"w": 11,
+		"h": 10,
+		"frames": 1
+	},
+	"peaks-rajji-dash": {
+		"w": 13,
+		"h": 19,
+		"frames": 1
+	},
+	"peaks-rajji-priest": {
+		"w": 20,
+		"h": 31,
+		"frames": 1
+	},
+	"peaks-rajji-samurai": {
+		"w": 15,
+		"h": 18,
+		"frames": 1
+	},
+	"peaks-round-dash": {
+		"w": 22,
+		"h": 22,
+		"frames": 1
+	},
+	"peaks-spiral-slash": {
+		"w": 17,
+		"h": 18,
+		"frames": 1
+	},
+	"peaks-umbra": {
+		"w": 18,
+		"h": 21,
+		"frames": 1
+	},
+	"peaks-umbra-arrow": {
+		"w": 18,
+		"h": 5,
+		"frames": 1
+	},
+	"peaks-umbra-large-arrow": {
+		"w": 20,
+		"h": 7,
+		"frames": 1
+	},
+	"peaks-umbra-trap": {
+		"w": 13,
+		"h": 11,
+		"frames": 1
+	},
+	"peaks-vika-dagger": {
+		"w": 8,
+		"h": 11,
+		"frames": 1
+	},
+	"peaks-vika-dagger-large": {
+		"w": 19,
+		"h": 19,
+		"frames": 1
+	},
+	"peaks-vika-minci": {
+		"w": 30,
+		"h": 33,
+		"frames": 1
+	},
+	"peaks-vika-slash": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"peaks-yak": {
+		"w": 24,
+		"h": 18,
+		"frames": 1
+	},
+	"peaks-yak-umbra": {
+		"w": 24,
+		"h": 20,
+		"frames": 1
+	},
+	"peaks-yerk-axeman": {
+		"w": 20,
+		"h": 14,
+		"frames": 1
+	},
+	"peaks-yerk-bomb": {
+		"w": 8,
+		"h": 10,
+		"frames": 4
+	},
+	"peaks-yerk-bomber": {
+		"w": 20,
+		"h": 19,
+		"frames": 1
+	},
+	"peaks-yerk-trap-closed": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"peaks-yerk-trapper": {
+		"w": 19,
+		"h": 15,
+		"frames": 1
+	},
+	"pets-boar": {
+		"w": 12,
+		"h": 10,
+		"frames": 1
+	},
+	"pets-cardinal": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"pets-chicken-brown": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"pets-chicken-white": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"pets-deer": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"pets-dragon-head": {
+		"w": 12,
+		"h": 10,
+		"frames": 1
+	},
+	"pets-dune-worm-head": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"pets-fire-sprite": {
+		"w": 7,
+		"h": 11,
+		"frames": 1
+	},
+	"pets-forest-sprite": {
+		"w": 6,
+		"h": 11,
+		"frames": 1
+	},
+	"pets-frog-blue": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"pets-frog-green": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"pets-frog-purple": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"pets-frog-red": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"pets-gloop-black": {
+		"w": 9,
+		"h": 5,
+		"frames": 1
+	},
+	"pets-gloop-green": {
+		"w": 9,
+		"h": 5,
+		"frames": 1
+	},
+	"pets-goldfinch": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"pets-hula": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"pets-kage": {
+		"w": 9,
+		"h": 10,
+		"frames": 1
+	},
+	"pets-kitsune": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"pets-love-birds": {
+		"w": 10,
+		"h": 9,
+		"frames": 1
+	},
+	"pets-love-birds-2": {
+		"w": 1,
+		"h": 1,
+		"frames": 1
+	},
+	"pets-lunar-dragon-head": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"pets-monkey": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"pets-phoenix": {
+		"w": 11,
+		"h": 12,
+		"frames": 1
+	},
+	"pets-pig-brown": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"pets-pig-pink": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"pets-puffin": {
+		"w": 12,
+		"h": 10,
+		"frames": 1
+	},
+	"pets-rooster": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"pets-salamander": {
+		"w": 12,
+		"h": 8,
+		"frames": 1
+	},
+	"pets-snake": {
+		"w": 11,
+		"h": 9,
+		"frames": 1
+	},
+	"pets-spider": {
+		"w": 9,
+		"h": 6,
+		"frames": 1
+	},
+	"pets-stone-crab": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"pets-toad": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"pets-toucan": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"pets-wolf": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"pets-yak": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"pets-yak-umbra": {
+		"w": 12,
+		"h": 10,
+		"frames": 1
+	},
+	"pig-1": {
+		"w": 12,
+		"h": 8,
+		"frames": 4
+	},
+	"pig-2": {
+		"w": 12,
+		"h": 7,
+		"frames": 4
+	},
+	"plains-akuji-assassin": {
+		"w": 16,
+		"h": 14,
+		"frames": 1
+	},
+	"plains-akuji-bin": {
+		"w": 19,
+		"h": 19,
+		"frames": 1
+	},
+	"plains-akuji-bomb": {
+		"w": 8,
+		"h": 15,
+		"frames": 1
+	},
+	"plains-akuji-bonbo": {
+		"w": 21,
+		"h": 19,
+		"frames": 1
+	},
+	"plains-akuji-dart": {
+		"w": 8,
+		"h": 5,
+		"frames": 1
+	},
+	"plains-akuji-dash": {
+		"w": 18,
+		"h": 18,
+		"frames": 1
+	},
+	"plains-akuji-heichou": {
+		"w": 20,
+		"h": 14,
+		"frames": 1
+	},
+	"plains-akuji-kensei": {
+		"w": 21,
+		"h": 20,
+		"frames": 1
+	},
+	"plains-akuji-knife": {
+		"w": 7,
+		"h": 3,
+		"frames": 1
+	},
+	"plains-akuji-korro": {
+		"w": 22,
+		"h": 23,
+		"frames": 1
+	},
+	"plains-akuji-mozuki": {
+		"w": 20,
+		"h": 19,
+		"frames": 1
+	},
+	"plains-akuji-rallyman": {
+		"w": 15,
+		"h": 25,
+		"frames": 1
+	},
+	"plains-akuji-saikami": {
+		"w": 26,
+		"h": 27,
+		"frames": 1
+	},
+	"plains-akuji-scout": {
+		"w": 13,
+		"h": 14,
+		"frames": 1
+	},
+	"plains-akuji-slash": {
+		"w": 18,
+		"h": 18,
+		"frames": 1
+	},
+	"plains-akuji-tantoshi": {
+		"w": 11,
+		"h": 14,
+		"frames": 1
+	},
+	"plains-akuji-technic": {
+		"w": 25,
+		"h": 18,
+		"frames": 1
+	},
+	"plains-bhognin": {
+		"w": 30,
+		"h": 17,
+		"frames": 1
+	},
+	"plains-bhognin-ball": {
+		"w": 14,
+		"h": 14,
+		"frames": 1
+	},
+	"plains-bhognin-bomb": {
+		"w": 14,
+		"h": 14,
+		"frames": 1
+	},
+	"plains-bhognin-chain": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"plains-boar": {
+		"w": 23,
+		"h": 14,
+		"frames": 1
+	},
+	"plains-boar-charge": {
+		"w": 11,
+		"h": 19,
+		"frames": 1
+	},
+	"plains-boar-tracks-1": {
+		"w": 14,
+		"h": 15,
+		"frames": 1
+	},
+	"plains-boar-tracks-2": {
+		"w": 14,
+		"h": 15,
+		"frames": 1
+	},
+	"plains-boar-wave": {
+		"w": 22,
+		"h": 21,
+		"frames": 1
+	},
+	"plains-commander-axes": {
+		"w": 21,
+		"h": 21,
+		"frames": 1
+	},
+	"plains-cruk": {
+		"w": 14,
+		"h": 24,
+		"frames": 1
+	},
+	"plains-forest-guardian": {
+		"w": 13,
+		"h": 27,
+		"frames": 1
+	},
+	"plains-forest-guardian-large": {
+		"w": 23,
+		"h": 27,
+		"frames": 1
+	},
+	"plains-giant-arrow": {
+		"w": 28,
+		"h": 5,
+		"frames": 1
+	},
+	"plains-giant-boar": {
+		"w": 34,
+		"h": 24,
+		"frames": 1
+	},
+	"plains-giant-slash": {
+		"w": 29,
+		"h": 40,
+		"frames": 1
+	},
+	"plains-guardian-bola": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"plains-guardian-charm": {
+		"w": 16,
+		"h": 16,
+		"frames": 1
+	},
+	"plains-guardian-vine": {
+		"w": 13,
+		"h": 7,
+		"frames": 1
+	},
+	"plains-hill-giant-chief": {
+		"w": 31,
+		"h": 42,
+		"frames": 1
+	},
+	"plains-hill-giant-forager": {
+		"w": 26,
+		"h": 38,
+		"frames": 1
+	},
+	"plains-hill-giant-patrol": {
+		"w": 28,
+		"h": 41,
+		"frames": 1
+	},
+	"plains-hill-giant-shaman": {
+		"w": 38,
+		"h": 44,
+		"frames": 1
+	},
+	"plains-hill-giant-skeleton": {
+		"w": 11,
+		"h": 15,
+		"frames": 4
+	},
+	"plains-leader-jin": {
+		"w": 15,
+		"h": 21,
+		"frames": 4
+	},
+	"plains-leader-naomi": {
+		"w": 14,
+		"h": 15,
+		"frames": 4
+	},
+	"plains-shaman-bone-1": {
+		"w": 14,
+		"h": 6,
+		"frames": 1
+	},
+	"plains-shaman-bone-2": {
+		"w": 7,
+		"h": 14,
+		"frames": 1
+	},
+	"plains-shaman-skull": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"plains-shaman-skull-enchanted": {
+		"w": 16,
+		"h": 14,
+		"frames": 1
+	},
+	"plains-shaman-skulls": {
+		"w": 18,
+		"h": 15,
+		"frames": 5
+	},
+	"plains-sprite-ball": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"plains-sprite-charm": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"plains-sprite-forest": {
+		"w": 20,
+		"h": 22,
+		"frames": 4
+	},
+	"plains-sprite-forest-wanderer": {
+		"w": 8,
+		"h": 14,
+		"frames": 4
+	},
+	"plains-sprite-forest-watcher": {
+		"w": 8,
+		"h": 16,
+		"frames": 4
+	},
+	"plains-sprite-stick": {
+		"w": 7,
+		"h": 5,
+		"frames": 1
+	},
+	"plains-tree-spirit": {
+		"w": 8,
+		"h": 8,
+		"frames": 3
+	},
+	"plains-wook-commander": {
+		"w": 22,
+		"h": 26,
+		"frames": 1
+	},
+	"plains-wook-lance": {
+		"w": 17,
+		"h": 5,
+		"frames": 1
+	},
+	"plains-wook-lancer": {
+		"w": 12,
+		"h": 17,
+		"frames": 1
+	},
+	"plains-wook-mace-ball": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"plains-wook-macer": {
+		"w": 15,
+		"h": 15,
+		"frames": 1
+	},
+	"plains-wook-trainer": {
+		"w": 9,
+		"h": 14,
+		"frames": 1
+	},
+	"plains-wook-wolf": {
+		"w": 17,
+		"h": 12,
+		"frames": 1
+	},
+	"plains-wook-wolf-rider": {
+		"w": 19,
+		"h": 20,
+		"frames": 1
+	},
+	"portal-cathedral": {
+		"w": 38,
+		"h": 51,
+		"frames": 1
+	},
+	"portal-cathedral-locked": {
+		"w": 38,
+		"h": 51,
+		"frames": 1
+	},
+	"portal-inferno": {
+		"w": 48,
+		"h": 42,
+		"frames": 1
+	},
+	"portal-inferno-locked": {
+		"w": 48,
+		"h": 42,
+		"frames": 1
+	},
+	"portal-mannah": {
+		"w": 38,
+		"h": 41,
+		"frames": 4
+	},
+	"portal-sanctum": {
+		"w": 44,
+		"h": 43,
+		"frames": 1
+	},
+	"portal-sanctum-locked": {
+		"w": 44,
+		"h": 43,
+		"frames": 1
+	},
+	"portals-gate": {
+		"w": 46,
+		"h": 39,
+		"frames": 1
+	},
+	"portals-gate-grasslands": {
+		"w": 46,
+		"h": 39,
+		"frames": 1
+	},
+	"portals-gate-mountains": {
+		"w": 46,
+		"h": 39,
+		"frames": 1
+	},
+	"portals-gate-swamp": {
+		"w": 46,
+		"h": 39,
+		"frames": 1
+	},
+	"portals-simple": {
+		"w": 38,
+		"h": 36,
+		"frames": 1
+	},
+	"potion-medium-defense": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"potion-medium-fury": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"potion-medium-healing": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"potion-medium-health": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"potion-medium-speed": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"potion-medium-strength": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"proj-arrow": {
+		"w": 13,
+		"h": 5,
+		"frames": 1
+	},
+	"proj-bomb": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"proj-dokai-chancellor-star": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"proj-dokai-hammer": {
+		"w": 5,
+		"h": 7,
+		"frames": 1
+	},
+	"proj-dokai-knight-stab": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"proj-mountain-mummunt-0": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"proj-mountain-mummunt-1": {
+		"w": 22,
+		"h": 16,
+		"frames": 1
+	},
+	"proj-spear": {
+		"w": 15,
+		"h": 13,
+		"frames": 1
+	},
+	"proj-stone-ball": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-0": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-1": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-2": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-3": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-4": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-5": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-6": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-7": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-8": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-9": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-advisor": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-chancellor": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-dragon": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"robe-ethereal": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-guardian": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-gushna": {
+		"w": 10,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-kitsune": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-moon": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"robe-saikami": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"robe-sun": {
+		"w": 11,
+		"h": 8,
+		"frames": 1
+	},
+	"robe-umbra": {
+		"w": 9,
+		"h": 8,
+		"frames": 1
+	},
+	"robe-valeria": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-vika": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-wapo": {
+		"w": 9,
+		"h": 7,
+		"frames": 1
+	},
+	"robe-war-rags": {
+		"w": 7,
+		"h": 8,
+		"frames": 1
+	},
+	"robe-yoku": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
+	"samurai": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"sanctum-billow": {
+		"w": 14,
+		"h": 14,
+		"frames": 1
+	},
+	"sanctum-billow-dazed-old": {
+		"w": 20,
+		"h": 20,
+		"frames": 1
+	},
+	"sanctum-bull-of-hammurabi": {
+		"w": 21,
+		"h": 20,
+		"frames": 1
+	},
+	"sanctum-eye-of-hammurabi": {
+		"w": 17,
+		"h": 10,
+		"frames": 2
+	},
+	"sanctum-hammurabi-sword": {
+		"w": 8,
+		"h": 27,
+		"frames": 1
+	},
+	"sanctum-hammurabi-sword-ground": {
+		"w": 7,
+		"h": 15,
+		"frames": 6
+	},
+	"sanctum-hammurabis-judgement": {
+		"w": 23,
+		"h": 28,
+		"frames": 8
+	},
+	"sanctum-lord-hammurabi": {
+		"w": 37,
+		"h": 39,
+		"frames": 1
+	},
+	"sanctum-lord-hammurabi-broken": {
+		"w": 37,
+		"h": 39,
+		"frames": 1
+	},
+	"sanctum-proj-hammer": {
+		"w": 21,
+		"h": 11,
+		"frames": 1
+	},
+	"sanctum-proj-orb": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"sanctum-slash": {
+		"w": 11,
+		"h": 22,
+		"frames": 1
+	},
+	"sanctum-slash-blade": {
+		"w": 27,
+		"h": 9,
+		"frames": 1
+	},
+	"seasons-chest": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"shaolin": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"shinobi": {
+		"w": 7,
+		"h": 6,
+		"frames": 1
+	},
+	"shrine-altar": {
+		"w": 51,
+		"h": 24,
+		"frames": 1
+	},
+	"shrine-altar-world": {
+		"w": 13,
+		"h": 24,
+		"frames": 1
+	},
+	"soul-colossal": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"soul-common": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"soul-grand": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"soul-large": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"soul-slash": {
+		"w": 5,
+		"h": 17,
+		"frames": 1
+	},
+	"spawners-festive-lantern": {
+		"w": 11,
+		"h": 12,
+		"frames": 1
+	},
+	"spawners-pumpkin-seed": {
+		"w": 10,
+		"h": 9,
+		"frames": 1
+	},
+	"spawners-red-letter": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"spawners-turkey-call": {
+		"w": 10,
+		"h": 9,
+		"frames": 1
+	},
+	"staff-0": {
+		"w": 12,
+		"h": 3,
+		"frames": 1
+	},
+	"staff-1": {
+		"w": 12,
+		"h": 4,
+		"frames": 1
+	},
+	"staff-2": {
+		"w": 12,
+		"h": 4,
+		"frames": 1
+	},
+	"staff-3": {
+		"w": 12,
+		"h": 5,
+		"frames": 1
+	},
+	"staff-4": {
+		"w": 12,
+		"h": 5,
+		"frames": 1
+	},
+	"staff-5": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"staff-6": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"staff-7": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"staff-8": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"staff-9": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"staff-akuji-grand": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"staff-candy-cane": {
+		"w": 12,
+		"h": 8,
+		"frames": 1
+	},
+	"staff-chancellor": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"staff-chieftan-mauler": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"staff-hahn": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"staff-hammurabi": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"staff-knight": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"staff-moon": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"staff-slime-0": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"staff-sun": {
+		"w": 12,
+		"h": 5,
+		"frames": 1
+	},
+	"staff-valeria": {
+		"w": 12,
+		"h": 11,
+		"frames": 1
+	},
+	"staves-scythe": {
+		"w": 12,
+		"h": 12,
+		"frames": 1
+	},
+	"stone-crab": {
+		"w": 12,
+		"h": 16,
+		"frames": 1
+	},
+	"stone-golem": {
+		"w": 22,
+		"h": 19,
+		"frames": 1
+	},
+	"swamp-akuji-samurai": {
+		"w": 19,
+		"h": 17,
+		"frames": 1
+	},
+	"swamp-bullfrog-shaman": {
+		"w": 22,
+		"h": 29,
+		"frames": 1
+	},
+	"swamp-hydra-body": {
+		"w": 10,
+		"h": 11,
+		"frames": 1
+	},
+	"swamp-hydra-head": {
+		"w": 21,
+		"h": 12,
+		"frames": 1
+	},
+	"swamp-hydra-tail": {
+		"w": 14,
+		"h": 11,
+		"frames": 1
+	},
+	"swamp-kage-kai-spirit": {
+		"w": 9,
+		"h": 12,
+		"frames": 1
+	},
+	"swamp-kage-large-spirit": {
+		"w": 24,
+		"h": 18,
+		"frames": 4
+	},
+	"swamp-kage-union": {
+		"w": 13,
+		"h": 33,
+		"frames": 1
+	},
+	"swamp-npc-bati": {
+		"w": 12,
+		"h": 22,
+		"frames": 1
+	},
+	"swamp-npc-mida": {
+		"w": 10,
+		"h": 14,
+		"frames": 1
+	},
+	"swamp-npc-naren": {
+		"w": 11,
+		"h": 14,
+		"frames": 1
+	},
+	"swamp-npc-tobuka": {
+		"w": 14,
+		"h": 16,
+		"frames": 1
+	},
+	"swamp-pogger-alchemist": {
+		"w": 16,
+		"h": 14,
+		"frames": 4
+	},
+	"swamp-pogger-archer": {
+		"w": 14,
+		"h": 18,
+		"frames": 1
+	},
+	"swamp-pogger-barrel": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"swamp-pogger-beast": {
+		"w": 18,
+		"h": 18,
+		"frames": 1
+	},
+	"swamp-pogger-beast-chain": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"swamp-pogger-beast-tamer": {
+		"w": 27,
+		"h": 25,
+		"frames": 1
+	},
+	"swamp-pogger-savage": {
+		"w": 16,
+		"h": 19,
+		"frames": 1
+	},
+	"swamp-pogger-warrior": {
+		"w": 13,
+		"h": 18,
+		"frames": 1
+	},
+	"swamp-proj-arrow": {
+		"w": 14,
+		"h": 7,
+		"frames": 1
+	},
+	"swamp-proj-bullfrog-tongue": {
+		"w": 14,
+		"h": 20,
+		"frames": 15
+	},
+	"swamp-proj-fireball": {
+		"w": 21,
+		"h": 11,
+		"frames": 4
+	},
+	"swamp-proj-fume-1": {
+		"w": 6,
+		"h": 5,
+		"frames": 1
+	},
+	"swamp-proj-fume-2": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"swamp-proj-kage": {
+		"w": 10,
+		"h": 5,
+		"frames": 4
+	},
+	"swamp-proj-kage-bomb": {
+		"w": 15,
+		"h": 15,
+		"frames": 4
+	},
+	"swamp-proj-mud-1": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"swamp-proj-mud-2": {
+		"w": 12,
+		"h": 9,
+		"frames": 1
+	},
+	"swamp-proj-mud-3": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"swamp-proj-potion": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"swamp-proj-shroom-large": {
+		"w": 12,
+		"h": 12,
+		"frames": 4
+	},
+	"swamp-proj-shroom-large-str": {
+		"w": 12,
+		"h": 12,
+		"frames": 4
+	},
+	"swamp-proj-shroom-small": {
+		"w": 17,
+		"h": 16,
+		"frames": 1
+	},
+	"swamp-proj-toad-tongue": {
+		"w": 9,
+		"h": 16,
+		"frames": 15
+	},
+	"swamp-proj-tornado": {
+		"w": 9,
+		"h": 13,
+		"frames": 4
+	},
+	"swamp-shroom-appendage": {
+		"w": 9,
+		"h": 13,
+		"frames": 1
+	},
+	"swamp-shroom-conglomerate": {
+		"w": 32,
+		"h": 32,
+		"frames": 4
+	},
+	"swamp-shroom-gloop": {
+		"w": 5,
+		"h": 5,
+		"frames": 1
+	},
+	"swamp-shroom-joint": {
+		"w": 20,
+		"h": 17,
+		"frames": 1
+	},
+	"swamp-shroom-kite": {
+		"w": 14,
+		"h": 18,
+		"frames": 4
+	},
+	"swamp-stink-spirit": {
+		"w": 26,
+		"h": 18,
+		"frames": 4
+	},
+	"swamp-tiny-frog-blue": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"swamp-tiny-frog-green": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"swamp-tiny-frog-purple": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"swamp-tiny-frog-red": {
+		"w": 8,
+		"h": 6,
+		"frames": 1
+	},
+	"swamp-toad": {
+		"w": 14,
+		"h": 9,
+		"frames": 1
+	},
+	"swamp-worker-charcoal": {
+		"w": 15,
+		"h": 15,
+		"frames": 1
+	},
+	"swamp-worker-wood": {
+		"w": 17,
+		"h": 15,
+		"frames": 1
+	},
+	"sword-candy-cane": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"sword-cicero": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"sword-hammurabi": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"sword-knight": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"sword-kobukin-club": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"sword-mannah": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"sword-moon": {
+		"w": 12,
+		"h": 5,
+		"frames": 1
+	},
+	"sword-phoenix": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"sword-proj-stab-1": {
+		"w": 6,
+		"h": 9,
+		"frames": 1
+	},
+	"sword-proj-stab-2": {
+		"w": 11,
+		"h": 15,
+		"frames": 1
+	},
+	"sword-proj-stab-3": {
+		"w": 9,
+		"h": 11,
+		"frames": 1
+	},
+	"sword-queoti": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"sword-slime-0": {
+		"w": 12,
+		"h": 5,
+		"frames": 1
+	},
+	"sword-sun": {
+		"w": 12,
+		"h": 5,
+		"frames": 1
+	},
+	"swords-verdict-add": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"swords-verdict-stab": {
+		"w": 19,
+		"h": 7,
+		"frames": 1
+	},
+	"tabi-0": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-1": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-2": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-3": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-8": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-9": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-fused": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-guardian": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-jade": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-kitsune": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-moon": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-planewalker": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-sand": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-shroom": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-sun": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-traditional": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tabi-wrapped": {
+		"w": 8,
+		"h": 8,
+		"frames": 1
+	},
+	"tekko-0": {
+		"w": 9,
+		"h": 4,
+		"frames": 1
+	},
+	"tekko-1": {
+		"w": 9,
+		"h": 4,
+		"frames": 1
+	},
+	"tekko-2": {
+		"w": 9,
+		"h": 4,
+		"frames": 1
+	},
+	"tekko-3": {
+		"w": 10,
+		"h": 5,
+		"frames": 1
+	},
+	"tekko-4": {
+		"w": 10,
+		"h": 5,
+		"frames": 1
+	},
+	"tekko-5": {
+		"w": 10,
+		"h": 5,
+		"frames": 1
+	},
+	"tekko-6": {
+		"w": 10,
+		"h": 5,
+		"frames": 1
+	},
+	"tekko-7": {
+		"w": 10,
+		"h": 6,
+		"frames": 1
+	},
+	"tekko-8": {
+		"w": 10,
+		"h": 6,
+		"frames": 1
+	},
+	"tekko-9": {
+		"w": 10,
+		"h": 6,
+		"frames": 1
+	},
+	"tekko-candy-cane": {
+		"w": 10,
+		"h": 6,
+		"frames": 1
+	},
+	"tekko-dragon": {
+		"w": 12,
+		"h": 6,
+		"frames": 1
+	},
+	"tekko-golem": {
+		"w": 10,
+		"h": 5,
+		"frames": 1
+	},
+	"tekko-moon": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"tekko-proj-dragon": {
+		"w": 6,
+		"h": 6,
+		"frames": 1
+	},
+	"tekko-proj-dragon-fist": {
+		"w": 15,
+		"h": 9,
+		"frames": 1
+	},
+	"tekko-rakasha": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"tekko-slime-0": {
+		"w": 9,
+		"h": 5,
+		"frames": 1
+	},
+	"tekko-sun": {
+		"w": 12,
+		"h": 7,
+		"frames": 1
+	},
+	"tokens-wishbone-1": {
+		"w": 7,
+		"h": 9,
+		"frames": 1
+	},
+	"tokens-wishbone-15": {
+		"w": 12,
+		"h": 10,
+		"frames": 1
+	},
+	"tokens-wishbone-5": {
+		"w": 9,
+		"h": 9,
+		"frames": 1
+	},
+	"training-bamboo-1": {
+		"w": 8,
+		"h": 17,
+		"frames": 1
+	},
+	"training-bamboo-2": {
+		"w": 14,
+		"h": 16,
+		"frames": 1
+	},
+	"tutorial-amulet-defense": {
+		"w": 8,
+		"h": 21,
+		"frames": 1
+	},
+	"tutorial-amulet-dexterity": {
+		"w": 8,
+		"h": 21,
+		"frames": 1
+	},
+	"tutorial-amulet-health": {
+		"w": 10,
+		"h": 21,
+		"frames": 1
+	},
+	"tutorial-amulet-speed": {
+		"w": 8,
+		"h": 21,
+		"frames": 1
+	},
+	"tutorial-amulet-strength": {
+		"w": 8,
+		"h": 21,
+		"frames": 1
+	},
+	"tutorial-amulet-vigor": {
+		"w": 8,
+		"h": 21,
+		"frames": 1
+	},
+	"tutorial-shuriken-trainer": {
+		"w": 12,
+		"h": 13,
+		"frames": 1
+	},
+	"tutorial-slash": {
+		"w": 20,
+		"h": 20,
+		"frames": 1
+	},
+	"tutorial-slash-small": {
+		"w": 11,
+		"h": 11,
+		"frames": 1
+	},
+	"ub-portal": {
+		"w": 34,
+		"h": 32,
+		"frames": 1
+	},
+	"ub-portal-locked": {
+		"w": 34,
+		"h": 32,
+		"frames": 1
+	},
+	"undead-burrows-amalgamation": {
+		"w": 27,
+		"h": 17,
+		"frames": 1
+	},
+	"undead-burrows-baby-rock-rabbit": {
+		"w": 10,
+		"h": 10,
+		"frames": 1
+	},
+	"undead-burrows-boar": {
+		"w": 23,
+		"h": 12,
+		"frames": 1
+	},
+	"undead-burrows-boar-leader": {
+		"w": 23,
+		"h": 12,
+		"frames": 1
+	},
+	"undead-burrows-bone-small-1": {
+		"w": 4,
+		"h": 4,
+		"frames": 1
+	},
+	"undead-burrows-bone-small-2": {
+		"w": 4,
+		"h": 4,
+		"frames": 1
+	},
+	"undead-burrows-bundle": {
+		"w": 17,
+		"h": 18,
+		"frames": 1
+	},
+	"undead-burrows-cow": {
+		"w": 17,
+		"h": 11,
+		"frames": 1
+	},
+	"undead-burrows-cow-leader": {
+		"w": 17,
+		"h": 11,
+		"frames": 1
+	},
+	"undead-burrows-curse-orb": {
+		"w": 15,
+		"h": 15,
+		"frames": 4
+	},
+	"undead-burrows-curse-orb-remnant": {
+		"w": 1,
+		"h": 1,
+		"frames": 4
+	},
+	"undead-burrows-mouse": {
+		"w": 11,
+		"h": 9,
+		"frames": 1
+	},
+	"undead-burrows-rock-rabbit": {
+		"w": 27,
+		"h": 23,
+		"frames": 6
+	},
+	"undead-burrows-shaman": {
+		"w": 12,
+		"h": 14,
+		"frames": 1
+	},
+	"undead-burrows-shaman-boar": {
+		"w": 23,
+		"h": 22,
+		"frames": 1
+	},
+	"undead-burrows-shaman-skull": {
+		"w": 6,
+		"h": 6,
+		"frames": 4
+	},
+	"undead-burrows-shaman-skull-ally": {
+		"w": 6,
+		"h": 6,
+		"frames": 4
+	},
+	"undead-burrows-swirl": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"undead-burrows-swirl-ally": {
+		"w": 7,
+		"h": 7,
+		"frames": 1
+	},
+	"undead-burrows-totem": {
+		"w": 24,
+		"h": 40,
+		"frames": 1
+	},
+	"undead-burrows-wook-wolf": {
+		"w": 17,
+		"h": 12,
+		"frames": 1
+	},
+	"undead-burrows-wook-wolf-leader": {
+		"w": 17,
+		"h": 12,
+		"frames": 1
+	},
+	"undead-treasure": {
+		"w": 23,
+		"h": 14,
+		"frames": 1
+	},
+	"warrior": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"wildlife-cardinal": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"wildlife-goldfinch": {
+		"w": 8,
+		"h": 7,
+		"frames": 1
+	},
+	"wood-chipper": {
+		"w": 20,
+		"h": 26,
+		"frames": 1
+	}
+}
