@@ -39,6 +39,7 @@ export function enumText(prefix: string, value: string | undefined): string {
 export const norm = (value: unknown) => (typeof value === 'string' ? value.toLowerCase() : '');
 
 export const isHidden = (d: Def) =>
+	d.unreleased === true ||
 	list(d, 'flags').some((f) => ['hide', 'hideworld', 'hideminimap'].includes(norm(f))) ||
 	['admin', 'unreleased'].includes(norm(d.rarity));
 

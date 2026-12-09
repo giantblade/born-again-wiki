@@ -31,7 +31,8 @@ const hiddenFlags = new Set(['hide', 'hideworld', 'hideminimap']);
 const hiddenRarities = new Set(['admin', 'unreleased']);
 function isHidden(d: any) {
 	const flags = [d.flags ?? d.flag ?? []].flat().map((f: unknown) => String(f).toLowerCase());
-	return flags.some((f) => hiddenFlags.has(f)) || hiddenRarities.has(String(d.rarity ?? '').toLowerCase());
+	// "unreleased": true: not out yet (prod's content deploy strips it; dev keeps it)
+	return d.unreleased === true || flags.some((f) => hiddenFlags.has(f)) || hiddenRarities.has(String(d.rarity ?? '').toLowerCase());
 }
 
 async function get(url: string) {
