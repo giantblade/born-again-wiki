@@ -51,6 +51,9 @@ img.sprite, .pixel { image-rendering: pixelated; image-rendering: crisp-edges; m
 .wiki-table td.icon { width: 1%; text-align: center; padding: 0.15rem 0.4rem; }
 .wiki-table tr:hover td { background: var(--sl-color-gray-7, var(--sl-color-gray-6)); }
 .wiki-table a { text-decoration: none; font-weight: 600; }
+/* enemy names: the page's own text color, not the theme red (the game's are reds too: EnemyName, ChatEnemyName) */
+a.enemy-name { color: var(--sl-color-white); font-weight: 600; text-decoration: none; }
+a.enemy-name:hover { text-decoration: underline; }
 .sl-markdown-content .wiki-table :is(td, th) + :is(td, th) { margin: 0; }
 
 .rarity { font-weight: 700; }

@@ -24,7 +24,7 @@ const kinds: Record<string, string> = { encounter: 'Boss', campleader: 'Camp lea
 					<tbody>
 						{list.map((e) => (
 							<tr data-name={e.name.toLowerCase()}>
-								<td data-value={e.name}><a href={base + urlOf(e)} class="enemy-link"><Sprite name={textureOf(e)} />{e.name}</a></td>
+								<td data-value={e.name}><a href={base + urlOf(e)} class="enemy-link enemy-name"><Sprite name={textureOf(e)} />{e.name}</a></td>
 								<td data-label="Kind">{kinds[String(e.archetype ?? '').toLowerCase()] ?? '—'}</td>
 								<td class:list={['num', { empty: !num(e, 'level') }]} data-label="Level">{num(e, 'level') || '—'}</td>
 								<td class="num" data-label="Health" data-value={num(field(e, 'stats'), 'maxHealth')}>{num(field(e, 'stats'), 'maxHealth').toLocaleString('en-US')}</td>

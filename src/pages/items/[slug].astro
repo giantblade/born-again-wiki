@@ -47,14 +47,14 @@ const hasNote = !!noteFor('items', slug);
 			{sources.length === 0 && <p>No enemy drops it.</p>}
 			{named.length > 0 && (
 				<ul class="sources">
-					{named.map((x) => <li><a href={base + urlOf(x.enemy)}><Sprite name={textureOf(x.enemy)} />{x.enemy.name}</a></li>)}
+					{named.map((x) => <li><a href={base + urlOf(x.enemy)} class="enemy-name"><Sprite name={textureOf(x.enemy)} />{x.enemy.name}</a></li>)}
 				</ul>
 			)}
 			{pooled.length > 0 && (
 				<details class="sources-more">
 					<summary>{named.length ? 'Also' : 'Dropped'} as {poolNames.join(', or ')} by {pooled.length} {pooled.length === 1 ? 'enemy' : 'enemies'}</summary>
 					<ul class="sources">
-						{pooled.map((x) => <li><a href={base + urlOf(x.enemy)}><Sprite name={textureOf(x.enemy)} />{x.enemy.name}</a></li>)}
+						{pooled.map((x) => <li><a href={base + urlOf(x.enemy)} class="enemy-name"><Sprite name={textureOf(x.enemy)} />{x.enemy.name}</a></li>)}
 					</ul>
 				</details>
 			)}
