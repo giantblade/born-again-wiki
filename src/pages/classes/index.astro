@@ -8,7 +8,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <StarlightPage frontmatter={{ title: 'Classes', description: 'The classes of Born Again.', editUrl: false, tableOfContents: false }}>
 	<p>Each class has its own weapon, ability style, boots and armor. All share accessories.</p>
-	<div class="card-grid">
+	<div class="sprite-grid">
 		{classes.map((c) => {
 			const style = String(c.style ?? 'power').toLowerCase();
 			return (

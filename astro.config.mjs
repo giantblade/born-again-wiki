@@ -12,7 +12,7 @@ export default defineConfig({
 		starlight({
 			title: 'Born Again Wiki',
 			description: 'The community wiki for Born Again: items, abilities, classes, enemies and guides, kept in step with the game.',
-			logo: { src: './src/assets/logo.png', replacesTitle: true },
+			logo: { light: './src/assets/logo.png', dark: './src/assets/logo-dark.png', replacesTitle: true },
 			favicon: '/favicon.ico',
 			social: [
 				{ icon: 'discord', label: 'Discord', href: 'https://discord.gg/bornagain' },
