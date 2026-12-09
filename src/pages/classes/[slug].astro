@@ -4,6 +4,7 @@ import Sprite from '../../components/Sprite.astro';
 import ItemLink from '../../components/ItemLink.astro';
 import HoverTips from '../../components/HoverTips.astro';
 import Notes from '../../components/Notes.astro';
+import { ogImageHead } from '../../lib/og';
 import { categories, classes, enumText, get, itemsIn, slugOf, textureOf, type Def } from '../../lib/game';
 import { archetypeOf, field, list, num, statIcons, statKeys, statNames, statTypes, statAtLevel } from '../../lib/model';
 import { modifiersTooltip, styleColor } from '../../lib/tooltip';
@@ -26,7 +27,7 @@ const hasNote = !!noteFor('classes', slug);
 const style = String(def.style ?? slotCategories.find((x) => ['power', 'agility', 'focus', 'support'].includes(x.slot))?.slot ?? 'power').toLowerCase();
 ---
 <StarlightPage
-	frontmatter={{ title: def.name, description: def.description, editUrl: noteEditUrl('classes', slug) }}
+	frontmatter={{ title: def.name, head: textureOf(def) ? ogImageHead(Astro.site, `og/classes/${slugOf(def)}.png`, def.name, true) : [], description: def.description, editUrl: noteEditUrl('classes', slug) }}
 	headings={[
 		{ depth: 2, slug: 'stats', text: 'Stats' },
 		{ depth: 2, slug: 'equipment', text: 'Equipment' },

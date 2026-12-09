@@ -3,6 +3,7 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import Sprite from '../../components/Sprite.astro';
 import Tooltip from '../../components/Tooltip.astro';
 import Notes from '../../components/Notes.astro';
+import { ogImageHead } from '../../lib/og';
 import { enumText, items, rarityName, slugOf, textureOf, urlOf, type Def } from '../../lib/game';
 import { summary } from '../../lib/summary';
 import { noteEditUrl, noteFor } from '../../lib/notes';
@@ -24,7 +25,7 @@ const poolNames = [...new Set(pooled.map((x) => x.pool!))];
 const hasNote = !!noteFor('items', slug);
 ---
 <StarlightPage
-	frontmatter={{ title: def.name, description: def.description || `${rarityName(def.rarity)} ${kind.toLowerCase()} in Born Again.`, editUrl: noteEditUrl('items', slug), tableOfContents: false }}
+	frontmatter={{ title: def.name, head: textureOf(def) ? ogImageHead(Astro.site, `og/items/${slugOf(def)}.png`, def.name, true) : [], description: def.description || `${rarityName(def.rarity)} ${kind.toLowerCase()} in Born Again.`, editUrl: noteEditUrl('items', slug), tableOfContents: false }}
 >
 	<div class="article">
 		<aside class="infobox not-content">

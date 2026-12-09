@@ -4,8 +4,10 @@ import starlight from '@astrojs/starlight';
 
 const repo = 'https://github.com/giantblade/born-again-wiki';
 
+const siteUrl = new URL((process.env.SITE_BASE ?? '/').replace(/\/?$/, '/'), process.env.SITE_URL ?? 'https://wiki.bornagain.gg');
+
 export default defineConfig({
-	site: process.env.SITE_URL ?? 'https://wiki.bornagain.gg',
+	site: siteUrl.origin,
 	base: process.env.SITE_BASE ?? '/',
 	trailingSlash: 'ignore',
 	integrations: [
@@ -14,6 +16,14 @@ export default defineConfig({
 			description: 'The community wiki for Born Again: items, abilities, classes, enemies and guides, kept in step with the game.',
 			logo: { light: './src/assets/logo.png', dark: './src/assets/logo-dark.png', replacesTitle: true },
 			favicon: '/favicon.ico',
+			// link previews: the site's card (src/pages/og.png.ts); item, enemy and class pages swap in their sprite
+			head: [
+				{ tag: 'meta', attrs: { property: 'og:image', content: new URL('og.png', siteUrl).href } },
+				{ tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
+				{ tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
+				{ tag: 'meta', attrs: { property: 'og:image:alt', content: 'Born Again Wiki' } },
+				{ tag: 'meta', attrs: { name: 'twitter:image', content: new URL('og.png', siteUrl).href } },
+			],
 			social: [
 				{ icon: 'discord', label: 'Discord', href: 'https://discord.gg/bornagain' },
 				{ icon: 'github', label: 'GitHub', href: repo },

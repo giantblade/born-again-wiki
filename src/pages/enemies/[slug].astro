@@ -3,6 +3,7 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import Sprite from '../../components/Sprite.astro';
 import AttackCard from '../../components/AttackCard.astro';
 import Notes from '../../components/Notes.astro';
+import { ogImageHead } from '../../lib/og';
 import DropList from '../../components/DropList.astro';
 import HoverTips from '../../components/HoverTips.astro';
 import { dropsOf } from '../../lib/drops';
@@ -26,7 +27,7 @@ const drops = dropsOf(def);
 const hasNote = !!noteFor('enemies', slug);
 ---
 <StarlightPage
-	frontmatter={{ title: def.name, description: `${def.name}, ${archetype.toLowerCase()} of ${biomeName(def.biome)} in Born Again.`, editUrl: noteEditUrl('enemies', slug) }}
+	frontmatter={{ title: def.name, head: textureOf(def) ? ogImageHead(Astro.site, `og/enemies/${slugOf(def)}.png`, def.name, true) : [], description: `${def.name}, ${archetype.toLowerCase()} of ${biomeName(def.biome)} in Born Again: its stats, attacks and drops.`, editUrl: noteEditUrl('enemies', slug) }}
 	headings={[
 		{ depth: 2, slug: 'drops', text: 'Drops' },
 		{ depth: 2, slug: 'attacks', text: 'Attacks' },
