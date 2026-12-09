@@ -156,11 +156,22 @@ export function classesFor(d: Def): Def[] {
 	return classes.filter((c) => (c.slotTypes ?? []).some((s: string) => norm(s) === slot));
 }
 
+// the overworld's biomes, then the places beyond it (BiomeType's later values), then seasonal events
 export const biomes = [
 	'grasslands', 'plains', 'dunes', 'jungle', 'swamp', 'isles', 'mountains', 'peaks', 'gorge',
+	'kobukinvillage', 'sanctum', 'inferno', 'mannahsfortress', 'cathedral', 'undeadburrows', 'tutorial', 'events',
 ];
-export const biomeName = (b: string | undefined) =>
-	b ? (strings[`biome.${b}`] ?? b.replace(/^./, (c) => c.toUpperCase())) : 'Elsewhere';
+// the places beyond the overworld go by their world's name in the game (world.*)
+const worldNames: Record<string, string> = {
+	kobukinvillage: 'world.kobukin', sanctum: 'world.sanctum', inferno: 'world.inferno', mannahsfortress: 'world.mannah',
+	cathedral: 'world.cathedral', undeadburrows: 'world.ub',
+};
+export const biomeName = (b: string | undefined) => {
+	const key = norm(b);
+	if (!key) return 'Elsewhere';
+	if (worldNames[key] && strings[worldNames[key]]) return strings[worldNames[key]];
+	return strings[`biome.${key}`] ?? key.replace(/^./, (c) => c.toUpperCase());
+};
 
 export function enemiesByBiome(): [string, Def[]][] {
 	const groups = new Map<string, Def[]>();
