@@ -1,9 +1,10 @@
 /* Born Again Wiki theme */
 
 :root {
-	--sl-color-accent-low: #3b1d12;
-	--sl-color-accent: #d9773a;
-	--sl-color-accent-high: #ffd2a8;
+	/* torii red: hue 357°, 72% saturation */
+	--sl-color-accent-low: #3c0c0e;
+	--sl-color-accent: #ca2129;
+	--sl-color-accent-high: #e73b44;
 	--sl-font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 	--sl-content-width: 56rem;
 
@@ -33,9 +34,9 @@
 	--ba-admin: #aaa;
 }
 :root[data-theme='light'] {
-	--sl-color-accent-low: #ffe3cc;
-	--sl-color-accent: #b3541e;
-	--sl-color-accent-high: #4a220c;
+	--sl-color-accent-low: #fed8d9;
+	--sl-color-accent: #a3151c;
+	--sl-color-accent-high: #430a0d;
 }
 
 img.sprite, .pixel { image-rendering: pixelated; image-rendering: crisp-edges; max-width: none; height: auto; flex: none; }
