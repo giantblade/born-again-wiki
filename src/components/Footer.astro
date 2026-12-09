@@ -1,13 +1,44 @@
 ---
-import Default from '@astrojs/starlight/components/Footer.astro';
+// Starlight's footer (edit link, last updated, previous/next), then the site's own: its links and what the data is
+import EditLink from 'virtual:starlight/components/EditLink';
+import LastUpdated from 'virtual:starlight/components/LastUpdated';
+import Pagination from 'virtual:starlight/components/Pagination';
 import { contentVersion } from '../lib/game';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const created = new Date(contentVersion.createdAt);
+const links = [
+	{ label: 'Play Born Again', href: 'https://bornagain.gg' },
+	{ label: 'Discord', href: 'https://discord.gg/bornagain' },
+	{ label: 'GitHub', href: 'https://github.com/giantblade/born-again-wiki' },
+	{ label: 'Contributing', href: `${base}/contributing/` },
+];
 ---
-<Default />
-<p class="content-version">
-	Game data as of {created.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}.
-	Game text and art belong to Born Again’s developers.
-</p>
+<footer class="site-footer">
+	<div class="meta">
+		<EditLink />
+		<LastUpdated />
+	</div>
+	<Pagination />
+	<div class="site-footer-band">
+		<nav aria-label="Site">
+			<ul>{links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+		</nav>
+		<p>
+			Game data as of {created.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}.
+			Game text and art belong to Born Again’s developers.
+		</p>
+	</div>
+</footer>
+
 <style>
-	.content-version { font-size: var(--sl-text-xs); color: var(--sl-color-gray-3); margin-top: 1rem; }
+	.site-footer { display: flex; flex-direction: column; gap: 1.5rem; }
+	.meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem 3rem; margin-top: 3rem; font-size: var(--sl-text-sm); color: var(--sl-color-gray-3); }
+	.meta:empty { display: none; }
+	.meta > :global(p:only-child) { margin-inline-start: auto; }
+	.site-footer-band { margin-top: 1rem; padding-top: 1.25rem; border-top: 1px solid var(--sl-color-hairline); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.75rem 2rem; font-size: var(--sl-text-xs); color: var(--sl-color-gray-3); }
+	.site-footer-band ul { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin: 0; padding: 0; list-style: none; }
+	.site-footer-band a { color: var(--sl-color-gray-2); text-decoration: none; font-weight: 600; }
+	.site-footer-band a:hover { color: var(--sl-color-white); text-decoration: underline; }
+	.site-footer-band p { margin: 0; }
 </style>
