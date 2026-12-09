@@ -1,0 +1,50 @@
+---
+// Starlight's sidebar, with a game sprite before each page link: one of the page's own items, classes, enemies and so on.
+// The sprites are drawn by CSS on the links Starlight renders, matched by their href.
+import Default from '@astrojs/starlight/components/Sidebar.astro';
+import { blessings, categories, classes, enemiesByBiome, hats, itemsIn, pets, sprites, textureOf, type Def } from '../lib/game';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+// the boldest of a list at 20 px: the sprite that fills the most of a square, then the later (higher level) one
+const area = (d: Def) => {
+	const info = sprites[textureOf(d) ?? ''];
+	return info ? info.w * info.h * (Math.min(info.w, info.h) / Math.max(info.w, info.h)) : 0;
+};
+const firstWith = (list: Def[]) => list.filter((d) => area(d) > 0).reduce<Def | undefined>((best, d) => (!best || area(d) >= area(best) ? d : best), undefined);
+const picks: Record<string, Def | undefined> = {
+	'/classes/': firstWith(classes),
+	'/enemies/': firstWith(enemiesByBiome()[0]?.[1] ?? []),
+	'/blessings/': firstWith(blessings),
+	'/hats/': firstWith(hats),
+	'/pets/': firstWith(pets),
+	...Object.fromEntries(categories.map((c) => [`/${c.group}/${c.slug}/`, firstWith(itemsIn(c))])),
+};
+// all items: the strongest-looking of the categories' picks, a weapon
+picks['/items/'] = picks['/weapons/katanas/'];
+
+// each fills a 24 px square: whole multiples of the sprite's pixels where they fit, else scaled to fit (pixelated)
+const BOX = 24;
+const rules = Object.entries(picks).flatMap(([href, def]) => {
+	const name = textureOf(def);
+	const info = name ? sprites[name] : undefined;
+	if (!name || !info) return [];
+	const scale = Math.floor(BOX / Math.max(info.w, info.h));
+	const size = scale >= 2 ? `${info.w * scale}px ${info.h * scale}px` : 'contain';
+	return [`.sidebar-content ul.top-level a[href="${base}${href}"]::before { background-image: url("${base}/sprites/${name}.png"); background-size: ${size}; }`];
+});
+---
+<Default {...Astro.props}><slot /></Default>
+<style is:global set:html={rules.join('\n')}></style>
+<style is:global>
+	.sidebar-content ul.top-level a[href]::before {
+		content: '';
+		flex: none;
+		width: 24px;
+		height: 24px;
+		margin-inline-end: 0.5rem;
+		background-repeat: no-repeat;
+		background-position: center;
+		image-rendering: pixelated;
+	}
+	.sidebar-content ul.top-level a[href] { display: flex; align-items: center; }
+</style>

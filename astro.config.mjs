@@ -31,7 +31,7 @@ export default defineConfig({
 			editLink: { baseUrl: `${repo}/edit/main/` },
 			lastUpdated: true,
 			customCss: ['@fontsource/noto-serif/400.css', '@fontsource/noto-serif/700.css', './src/styles/wiki.css'],
-			components: { Footer: './src/components/Footer.astro', PageTitle: './src/components/PageTitle.astro' },
+			components: { Footer: './src/components/Footer.astro', PageTitle: './src/components/PageTitle.astro', Sidebar: './src/components/Sidebar.astro' },
 			sidebar: [
 				{ label: 'Classes', link: '/classes/' },
 				{ label: 'Enemies', link: '/enemies/' },
