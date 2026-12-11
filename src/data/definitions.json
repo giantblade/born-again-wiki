@@ -24102,48 +24102,6 @@
 	},
 	{
 		"class": "item",
-		"type": "0x500",
-		"name": "Gold Coin",
-		"description": "The currency of the world. Merchants will gladly accept gold for their items.",
-		"textures": [
-			"gold-0",
-			"gold-1",
-			"gold-2",
-			"gold-3",
-			"gold-4",
-			"gold-5",
-			"gold-6",
-			"gold-7",
-			"gold-8"
-		],
-		"countSwitch": [
-			2,
-			3,
-			4,
-			5,
-			100,
-			1000,
-			10000,
-			100000
-		],
-		"maxCount": 2147483647
-	},
-	{
-		"class": "item",
-		"type": "0x501",
-		"name": "Area Map",
-		"description": "A map of the surrounding area.",
-		"texture": "items-map"
-	},
-	{
-		"class": "item",
-		"type": "0x502",
-		"name": "Membership Charter",
-		"description": "A charter decreeing 14 days of membership when used.",
-		"texture": "item-charter"
-	},
-	{
-		"class": "item",
 		"type": "0x503",
 		"name": "Ruby Crystal",
 		"description": "Deep red and dense, this crystal catches light like a drop of molten glass.",
@@ -33908,7 +33866,6 @@
 		"rarity": "rare",
 		"tradable": false,
 		"keepOnDeath": true,
-		"outsideHelp": true,
 		"consumable": {
 			"sfx": "aoe",
 			"actions": [
@@ -34797,23 +34754,6 @@
 	},
 	{
 		"class": "item",
-		"type": "0xe81",
-		"name": "Undead Burrows Key",
-		"description": "A key adorned with a rabbit skull. Opens the entrance to the Undead Burrows.",
-		"texture": "keys-undead-burrows",
-		"slotType": "key",
-		"container": 7,
-		"maxCount": 5,
-		"consumable": {
-			"actions": [
-				{
-					"class": "unlock"
-				}
-			]
-		}
-	},
-	{
-		"class": "item",
 		"type": "0xf00",
 		"name": "Witch's Quest",
 		"description": "Help those who have lost their way, gather what the earth offers, and confront the looming shadow that stirs beyond the pumpkin fields. Something dark waits in the mist...",
@@ -35003,27 +34943,6 @@
 	},
 	{
 		"class": "item",
-		"type": "0xf09",
-		"name": "Lost Souls Quest",
-		"description": "Help those who have lost their way, gather what the earth offers, and confront the looming shadow that stirs beyond the pumpkin fields. Something dark waits in the mist...",
-		"texture": "passes-halloween-free",
-		"rarity": "limited",
-		"keepOnDeath": true,
-		"questOnPurchase": true,
-		"cost": {
-			"honor": 10
-		},
-		"consumable": {
-			"actions": [
-				{
-					"class": "quest",
-					"type": "0xd109"
-				}
-			]
-		}
-	},
-	{
-		"class": "item",
 		"type": "0xf80",
 		"name": "Wishbone",
 		"description": "A sturdy wishbone, plucked from the breast of a turkey.\n\n<i><size=90%>With enough of these, I can string together a fine necklace!",
@@ -35193,6 +35112,7 @@
 		"class": "enemy",
 		"type": "0x2806",
 		"name": "Hammurabi's Sanctum",
+		"biome": "sanctum",
 		"texture": "portal-sanctum-locked",
 		"light": "fire",
 		"deadLifetime": 50,
@@ -35224,6 +35144,7 @@
 		"class": "enemy",
 		"type": "0x2808",
 		"name": "Cicero's Inferno",
+		"biome": "inferno",
 		"texture": "portal-inferno-locked",
 		"light": "fire",
 		"deadLifetime": 50,
@@ -35255,6 +35176,7 @@
 		"class": "enemy",
 		"type": "0x280a",
 		"name": "Valeria's Cathedral",
+		"biome": "cathedral",
 		"texture": "portal-cathedral-locked",
 		"light": "fire",
 		"deadLifetime": 50,
@@ -35334,112 +35256,9 @@
 	},
 	{
 		"class": "enemy",
-		"type": "0x280f",
-		"name": "Undead Burrows",
-		"description": "An arch made of skulls, with a hare's head up top. Those who enter this den become a part of it.",
-		"biome": "plains",
-		"texture": "ub-portal-locked",
-		"interactType": "Activate",
-		"lockKeyType": "0xe81",
-		"lockMedallions": 25,
-		"light": "fire",
-		"deadLifetime": 50,
-		"flags": [
-			"named",
-			"tooltip",
-			"noflip"
-		]
-	},
-	{
-		"class": "portal",
-		"type": "0x2810",
-		"name": "Undead Burrows Portal",
-		"description": "An arch made of skulls, with a hare's head up top. Those who enter this den become a part of it.",
-		"biome": "plains",
-		"texture": "ub-portal",
-		"worldType": "undeadBurrows",
-		"interactType": "Activate",
-		"interactText": "menu.action.enter",
-		"signRadius": 2,
-		"light": "fire",
-		"flags": [
-			"named",
-			"sign"
-		]
-	},
-	{
-		"class": "npc",
-		"type": "0x2e02",
-		"name": "Undead Curse Orb",
-		"texture": "undead-burrows-curse-orb",
-		"effect": "curse-orb-aura",
-		"light": "curse-orb-glow",
-		"flags": [
-			"alwaysActive"
-		],
-		"rig": false,
-		"attacks": [
-			{
-				"type": "bomb",
-				"animationIndex": -1,
-				"radius": 2.5,
-				"effect": "curse-orb-burst",
-				"origin": "target",
-				"sfx": "fireball"
-			}
-		]
-	},
-	{
-		"class": "pet",
-		"type": "0x2e03",
-		"name": "Undead Curse Skull",
-		"template": false,
-		"texture": "undead-burrows-shaman-skull-ally",
-		"light": "curse-skull-glow",
-		"attacks": [
-			{
-				"type": "projectile",
-				"texture": "undead-burrows-swirl-ally",
-				"sfx": "shroom-charm",
-				"animationIndex": -1,
-				"damage": 45,
-				"collides": true,
-				"radius": 0.35,
-				"rotation": -2,
-				"gapDelay": 50,
-				"gap": 20,
-				"speed": 10,
-				"count": 2,
-				"lifetime": 700
-			}
-		]
-	},
-	{
-		"class": "npc",
-		"type": "0x2e04",
-		"name": "Undead Curse Orb Remnant",
-		"texture": "undead-burrows-curse-orb-remnant",
-		"effect": "curse-orb-aura",
-		"light": "curse-orb-glow",
-		"flags": [
-			"alwaysActive"
-		],
-		"rig": false,
-		"attacks": [
-			{
-				"type": "bomb",
-				"animationIndex": -1,
-				"radius": 2.5,
-				"effect": "curse-orb-burst",
-				"origin": "target",
-				"sfx": "fireball"
-			}
-		]
-	},
-	{
-		"class": "enemy",
 		"type": "0x5000",
 		"name": "Wood Chipper",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealthScalar": 0.2,
 			"defenseScalar": 0
@@ -35456,6 +35275,7 @@
 		"class": "enemy",
 		"type": "0x5001",
 		"name": "Training Bamboo 1",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealthScalar": 0.2,
 			"defenseScalar": 0
@@ -35472,6 +35292,7 @@
 		"class": "enemy",
 		"type": "0x5002",
 		"name": "Training Bamboo 2",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealthScalar": 20,
 			"defenseScalar": 0
@@ -35488,6 +35309,7 @@
 		"class": "enemy",
 		"type": "0x5003",
 		"name": "Tutorial Amulet Speed",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealthScalar": 0.2,
 			"defenseScalar": 0
@@ -35504,6 +35326,7 @@
 		"class": "enemy",
 		"type": "0x5004",
 		"name": "Testing Bamboo",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealth": 50000,
 			"defense": 0
@@ -35519,6 +35342,7 @@
 		"class": "enemy",
 		"type": "0x5005",
 		"name": "Testing Bamboo 2",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealthScalar": 50000,
 			"defense": 10
@@ -35534,6 +35358,7 @@
 		"class": "enemy",
 		"type": "0x5006",
 		"name": "Testing Bamboo 3",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealth": 50000,
 			"defense": 20
@@ -35549,6 +35374,7 @@
 		"class": "enemy",
 		"type": "0x5007",
 		"name": "Testing Bamboo 4",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealth": 50000,
 			"defense": 30
@@ -35564,6 +35390,7 @@
 		"class": "enemy",
 		"type": "0x5008",
 		"name": "Tutorial Amulet Dexterity",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealthScalar": 0.2,
 			"defenseScalar": 0
@@ -35580,6 +35407,7 @@
 		"class": "enemy",
 		"type": "0x5009",
 		"name": "Tutorial Amulet Defense",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealthScalar": 0.2,
 			"defenseScalar": 0
@@ -35596,6 +35424,7 @@
 		"class": "enemy",
 		"type": "0x500a",
 		"name": "Tutorial Amulet Strength",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealthScalar": 0.2,
 			"defenseScalar": 0
@@ -35612,6 +35441,7 @@
 		"class": "enemy",
 		"type": "0x500b",
 		"name": "Tutorial Amulet Health",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealth": 10
 		},
@@ -35629,6 +35459,7 @@
 		"class": "enemy",
 		"type": "0x500c",
 		"name": "Tutorial Amulet Vigor",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealthScalar": 0.2,
 			"defenseScalar": 0
@@ -35645,6 +35476,7 @@
 		"class": "enemy",
 		"type": "0x500d",
 		"name": "Moon Acolyte",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealth": 100
 		},
@@ -35678,6 +35510,7 @@
 		"class": "enemy",
 		"type": "0x500e",
 		"name": "Korro",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealth": 900
 		},
@@ -35726,6 +35559,7 @@
 		"class": "enemy",
 		"type": "0x500f",
 		"name": "Left Shuriken Trainer",
+		"biome": "tutorial",
 		"texture": "tutorial-shuriken-trainer",
 		"light": "candle",
 		"attacks": [
@@ -35745,6 +35579,7 @@
 		"class": "enemy",
 		"type": "0x5010",
 		"name": "Right Shuriken Trainer",
+		"biome": "tutorial",
 		"texture": "tutorial-shuriken-trainer",
 		"light": "candle",
 		"attacks": [
@@ -35764,6 +35599,7 @@
 		"class": "enemy",
 		"type": "0x5011",
 		"name": "Wandering Bull",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealth": 900,
 			"defense": 20
@@ -35819,6 +35655,7 @@
 		"class": "enemy",
 		"type": "0x5012",
 		"name": "Shadow of Hammurabi",
+		"biome": "tutorial",
 		"stats": {
 			"maxHealth": 35000,
 			"defense": 25
@@ -36242,6 +36079,7 @@
 		"class": "enemy",
 		"type": "0x5070",
 		"name": "Food Crate Grasslands",
+		"biome": "grasslands",
 		"stats": {
 			"maxHealth": 100,
 			"defense": 0
@@ -36263,6 +36101,7 @@
 		"class": "enemy",
 		"type": "0x5071",
 		"name": "Food Crate Mountains",
+		"biome": "mountains",
 		"stats": {
 			"maxHealth": 200,
 			"defense": 0
@@ -36284,6 +36123,7 @@
 		"class": "enemy",
 		"type": "0x5072",
 		"name": "Food Crate Swamp",
+		"biome": "swamp",
 		"stats": {
 			"maxHealth": 200,
 			"defense": 0
@@ -36305,6 +36145,7 @@
 		"class": "enemy",
 		"type": "0x5073",
 		"name": "Food Crate Jungle",
+		"biome": "jungle",
 		"stats": {
 			"maxHealth": 400,
 			"defense": 0
@@ -36326,6 +36167,7 @@
 		"class": "enemy",
 		"type": "0x5074",
 		"name": "Food Crate Plains",
+		"biome": "plains",
 		"stats": {
 			"maxHealth": 400,
 			"defense": 0
@@ -36347,6 +36189,7 @@
 		"class": "enemy",
 		"type": "0x5075",
 		"name": "Food Crate Dunes",
+		"biome": "dunes",
 		"stats": {
 			"maxHealth": 400,
 			"defense": 0
@@ -36368,6 +36211,7 @@
 		"class": "enemy",
 		"type": "0x5076",
 		"name": "Food Crate Gorge",
+		"biome": "gorge",
 		"stats": {
 			"maxHealth": 800,
 			"defense": 0
@@ -36389,6 +36233,7 @@
 		"class": "enemy",
 		"type": "0x5077",
 		"name": "Food Crate Isles",
+		"biome": "isles",
 		"stats": {
 			"maxHealth": 800,
 			"defense": 0
@@ -36410,6 +36255,7 @@
 		"class": "enemy",
 		"type": "0x5078",
 		"name": "Food Crate Peaks",
+		"biome": "peaks",
 		"stats": {
 			"maxHealth": 800,
 			"defense": 0
@@ -38859,6 +38705,7 @@
 		"class": "enemy",
 		"type": "0x51d3",
 		"name": "Kobukin Meat Stand",
+		"biome": "kobukinvillage",
 		"stats": {
 			"maxHealth": 100,
 			"defense": 0
@@ -39463,39 +39310,6 @@
 	},
 	{
 		"class": "enemy",
-		"type": "0x5212",
-		"name": "Elephant",
-		"stats": {
-			"maxHealthScalar": 8,
-			"defenseScalar": 1
-		},
-		"level": 38,
-		"expScalar": 6,
-		"archetype": "mob",
-		"textures": "dunes-elephant",
-		"radius": 1.5,
-		"attacks": [
-			{
-				"type": "slash",
-				"sfx": "slash",
-				"radius": 4.5,
-				"spread": 120,
-				"delay": 400,
-				"damageScalar": 1.6
-			},
-			{
-				"type": "slash",
-				"sfx": "slash",
-				"radius": 4.5,
-				"spread": 120,
-				"delay": 400,
-				"damageScalar": 1.6,
-				"animationIndex": 1
-			}
-		]
-	},
-	{
-		"class": "enemy",
 		"type": "0x5213",
 		"name": "Sand Eater",
 		"biome": "dunes",
@@ -40027,6 +39841,7 @@
 		"class": "enemy",
 		"type": "0x5219",
 		"name": "Bubra Chain",
+		"biome": "dunes",
 		"level": 13,
 		"textures": "dunes-bubra-chain"
 	},
@@ -40353,6 +40168,7 @@
 		"class": "enemy",
 		"type": "0x5224",
 		"name": "Sand Cloud Controller",
+		"biome": "dunes",
 		"archetype": "encounterMinion"
 	},
 	{
@@ -41830,6 +41646,7 @@
 		"class": "enemy",
 		"type": "0x529a",
 		"name": "Yoku Arena Post",
+		"biome": "gorge",
 		"level": 22,
 		"archetype": "encounterMinion",
 		"texture": "gorge-yoku-arena-post",
@@ -41909,6 +41726,7 @@
 		"class": "enemy",
 		"type": "0x529b",
 		"name": "Hahn's Lava Bucket",
+		"biome": "gorge",
 		"level": 22,
 		"archetype": "encounterMinion",
 		"texture": "gorge-gorgon-lava-bucket",
@@ -43232,39 +43050,6 @@
 	},
 	{
 		"class": "enemy",
-		"type": "0x531d",
-		"name": "War Mammoth",
-		"stats": {
-			"maxHealthScalar": 4,
-			"defenseScalar": 1
-		},
-		"level": 28,
-		"expScalar": 4,
-		"archetype": "mob",
-		"texture": "plains-war-mammoth",
-		"attacks": [
-			{
-				"type": "slash",
-				"sfx": "slash",
-				"damageScalar": 0.7,
-				"spread": 90,
-				"radius": 3,
-				"delay": 400,
-				"animationIndex": 1
-			},
-			{
-				"type": "projectile",
-				"texture": "plains-mammoth-charge",
-				"damageScalar": 1.5,
-				"radius": 0.7,
-				"lifetime": 400,
-				"speed": 30,
-				"delay": 600
-			}
-		]
-	},
-	{
-		"class": "enemy",
 		"type": "0x531e",
 		"name": "Forest Sprite Watcher",
 		"biome": "plains",
@@ -43762,12 +43547,14 @@
 		"class": "enemy",
 		"type": "0x5332",
 		"name": "Shaman Apparation Controller",
+		"biome": "plains",
 		"archetype": "encounterMinion"
 	},
 	{
 		"class": "enemy",
 		"type": "0x5333",
 		"name": "Shaman Skeleton Controller",
+		"biome": "plains",
 		"archetype": "encounterMinion"
 	},
 	{
@@ -45302,6 +45089,7 @@
 		"class": "enemy",
 		"type": "0x539f",
 		"name": "Kitsune Momoko ",
+		"biome": "isles",
 		"stats": {
 			"maxHealth": 28000,
 			"defense": 25
@@ -46269,6 +46057,7 @@
 		"class": "enemy",
 		"type": "0x540f",
 		"name": "Rakasha Assassin",
+		"biome": "jungle",
 		"stats": {
 			"maxHealthScalar": 6,
 			"defenseScalar": 1
@@ -48626,6 +48415,7 @@
 		"class": "enemy",
 		"type": "0x548c",
 		"name": "Peaks Spawner",
+		"biome": "peaks",
 		"minionRequirement": 10,
 		"texture": "peaks-grug-mant"
 	},
@@ -49052,6 +48842,7 @@
 		"class": "enemy",
 		"type": "0x5500",
 		"name": "Lord Hammurabi",
+		"biome": "sanctum",
 		"stats": {
 			"maxHealth": 60000,
 			"defense": 40
@@ -49489,6 +49280,7 @@
 		"class": "enemy",
 		"type": "0x5501",
 		"name": "Swirling Judgement",
+		"biome": "sanctum",
 		"level": 25,
 		"archetype": "encounterMinion",
 		"textures": "sanctum-hammurabis-judgement",
@@ -49546,6 +49338,7 @@
 		"class": "enemy",
 		"type": "0x5502",
 		"name": "Bull of Hammurabi",
+		"biome": "sanctum",
 		"stats": {
 			"maxHealth": 2500,
 			"defense": 25
@@ -49599,6 +49392,7 @@
 		"class": "enemy",
 		"type": "0x5503",
 		"name": "Eye of Hammurabi",
+		"biome": "sanctum",
 		"stats": {
 			"maxHealth": 1200,
 			"defense": 20
@@ -49630,6 +49424,7 @@
 		"class": "enemy",
 		"type": "0x5530",
 		"name": "Royal Scout",
+		"biome": "mannahsfortress",
 		"stats": {
 			"maxHealth": 2000,
 			"defense": 25
@@ -49665,6 +49460,7 @@
 		"class": "enemy",
 		"type": "0x5531",
 		"name": "Royal Guard",
+		"biome": "mannahsfortress",
 		"stats": {
 			"maxHealth": 5000,
 			"defense": 25
@@ -49711,6 +49507,7 @@
 		"class": "enemy",
 		"type": "0x5532",
 		"name": "Mannah's Gate Lock",
+		"biome": "mannahsfortress",
 		"stats": {
 			"maxHealth": 15000,
 			"defense": 80
@@ -49731,6 +49528,7 @@
 		"class": "enemy",
 		"type": "0x5533",
 		"name": "Left Spinning Saw",
+		"biome": "mannahsfortress",
 		"level": 25,
 		"archetype": "encounterMinion",
 		"textures": "mannahs-fortress-spinning-saw",
@@ -49759,6 +49557,7 @@
 		"class": "enemy",
 		"type": "0x5534",
 		"name": "Right Spinning Saw",
+		"biome": "mannahsfortress",
 		"level": 25,
 		"archetype": "encounterMinion",
 		"textures": "mannahs-fortress-spinning-saw",
@@ -49787,6 +49586,7 @@
 		"class": "enemy",
 		"type": "0x5535",
 		"name": "Left Defense System",
+		"biome": "mannahsfortress",
 		"stats": {
 			"maxHealth": 4000,
 			"defense": 20
@@ -49809,6 +49609,7 @@
 		"class": "enemy",
 		"type": "0x5536",
 		"name": "Right Defense System",
+		"biome": "mannahsfortress",
 		"stats": {
 			"maxHealth": 4000,
 			"defense": 20
@@ -49831,6 +49632,7 @@
 		"class": "enemy",
 		"type": "0x5537",
 		"name": "Food Crate",
+		"biome": "mannahsfortress",
 		"stats": {
 			"maxHealth": 2000,
 			"defense": 5
@@ -49853,6 +49655,7 @@
 		"class": "enemy",
 		"type": "0x5538",
 		"name": "Royal Advisor",
+		"biome": "mannahsfortress",
 		"stats": {
 			"maxHealth": 50000,
 			"defense": 25
@@ -49982,6 +49785,7 @@
 		"class": "enemy",
 		"type": "0x5539",
 		"name": "Mannah the Malevolent",
+		"biome": "mannahsfortress",
 		"stats": {
 			"maxHealth": 60000,
 			"defense": 35
@@ -50153,6 +49957,7 @@
 		"class": "enemy",
 		"type": "0x553a",
 		"name": "Spinning Soul Crux",
+		"biome": "mannahsfortress",
 		"stats": {
 			"maxHealth": 3000,
 			"defense": 30
@@ -50184,6 +49989,7 @@
 		"class": "enemy",
 		"type": "0x5581",
 		"name": "Saint Klaus",
+		"biome": "events",
 		"scalingFactor": 0.2,
 		"stats": {
 			"maxHealth": 35000,
@@ -50332,6 +50138,7 @@
 		"class": "enemy",
 		"type": "0x5582",
 		"name": "Jolly Kobukin",
+		"biome": "events",
 		"scalingFactor": 0.1,
 		"stats": {
 			"maxHealth": 2000,
@@ -50359,6 +50166,7 @@
 		"class": "enemy",
 		"type": "0x5583",
 		"name": "Easter Egg",
+		"biome": "events",
 		"stats": {
 			"maxHealthScalar": 0.25
 		},
@@ -50383,6 +50191,7 @@
 		"class": "enemy",
 		"type": "0x5584",
 		"name": "Looming Wraith",
+		"biome": "events",
 		"scalingFactor": 0.3,
 		"stats": {
 			"maxHealth": 40000,
@@ -50446,6 +50255,7 @@
 		"class": "enemy",
 		"type": "0x5585",
 		"name": "Wild Pumpkin",
+		"biome": "events",
 		"scalingFactor": 0.4,
 		"stats": {
 			"maxHealth": 15000
@@ -50517,6 +50327,7 @@
 		"class": "enemy",
 		"type": "0x5586",
 		"name": "Lost Soul",
+		"biome": "events",
 		"stats": {
 			"maxHealth": 1500
 		},
@@ -50554,6 +50365,7 @@
 		"class": "enemy",
 		"type": "0x5587",
 		"name": "Harvester's Pumpkin",
+		"biome": "events",
 		"scalingFactor": 0.4,
 		"stats": {
 			"maxHealth": 2000
@@ -50590,6 +50402,7 @@
 		"class": "enemy",
 		"type": "0x5588",
 		"name": "Hardened Bamboo",
+		"biome": "events",
 		"scalingFactor": 0.2,
 		"stats": {
 			"maxHealth": 30000,
@@ -50625,6 +50438,7 @@
 		"class": "enemy",
 		"type": "0x5589",
 		"name": "Turkey Egg",
+		"biome": "events",
 		"scalingFactor": 0.4,
 		"stats": {
 			"maxHealth": 10000
@@ -50704,6 +50518,7 @@
 		"class": "enemy",
 		"type": "0x558a",
 		"name": "Wild Turkey",
+		"biome": "events",
 		"scalingFactor": 0.2,
 		"stats": {
 			"maxHealth": 35000,
@@ -50807,6 +50622,7 @@
 		"class": "enemy",
 		"type": "0x558b",
 		"name": "Baby Turkey",
+		"biome": "events",
 		"stats": {
 			"maxHealth": 3000
 		},
@@ -50820,6 +50636,7 @@
 		"class": "enemy",
 		"type": "0x558c",
 		"name": "Prized Turkey Egg",
+		"biome": "events",
 		"stats": {
 			"maxHealth": 2000
 		},
@@ -50848,6 +50665,7 @@
 		"class": "enemy",
 		"type": "0x558d",
 		"name": "Lovely Spirit",
+		"biome": "events",
 		"stats": {
 			"maxHealth": 2000
 		},
@@ -50866,6 +50684,7 @@
 		"class": "enemy",
 		"type": "0x558e",
 		"name": "Lovebird",
+		"biome": "events",
 		"stats": {
 			"maxHealth": 500
 		},
@@ -50883,6 +50702,7 @@
 		"class": "enemy",
 		"type": "0x558f",
 		"name": "Lunar Dragon",
+		"biome": "events",
 		"stats": {
 			"maxHealth": 45000,
 			"defense": 20
@@ -50962,6 +50782,7 @@
 		"class": "enemy",
 		"type": "0x5590",
 		"name": "Lunar Dragon Body",
+		"biome": "events",
 		"level": 20,
 		"archetype": "encounterMinion",
 		"textures": [
@@ -51014,6 +50835,7 @@
 		"class": "enemy",
 		"type": "0x5591",
 		"name": "Lunar Dragon Cloud",
+		"biome": "events",
 		"level": 20,
 		"archetype": "encounterMinion",
 		"texture": "events-dragon-cloud",
@@ -51041,6 +50863,7 @@
 		"class": "enemy",
 		"type": "0x5592",
 		"name": "Sky Lantern",
+		"biome": "events",
 		"stats": {
 			"maxHealth": 3000
 		},
@@ -51062,6 +50885,7 @@
 		"class": "enemy",
 		"type": "0x5593",
 		"name": "Sky Lantern",
+		"biome": "events",
 		"stats": {
 			"maxHealth": 3000
 		},
@@ -51081,13 +50905,9 @@
 	},
 	{
 		"class": "enemy",
-		"type": "0x5594",
-		"name": "Powerful Boss"
-	},
-	{
-		"class": "enemy",
 		"type": "0x5595",
 		"name": "Loot Chest",
+		"biome": "events",
 		"stats": {
 			"maxHealth": 1000,
 			"defense": 0
@@ -51103,6 +50923,7 @@
 		"class": "enemy",
 		"type": "0x5600",
 		"name": "Lord Cicero",
+		"biome": "inferno",
 		"stats": {
 			"maxHealth": 55000,
 			"defense": 45
@@ -51420,6 +51241,7 @@
 		"class": "enemy",
 		"type": "0x5601",
 		"name": "Hand of Cicero",
+		"biome": "inferno",
 		"stats": {
 			"maxHealth": 3500,
 			"defense": 25
@@ -51475,6 +51297,7 @@
 		"class": "enemy",
 		"type": "0x5602",
 		"name": "Tormenting Blades",
+		"biome": "inferno",
 		"level": 25,
 		"archetype": "encounterMinion",
 		"texture": "inferno-cicero-torment",
@@ -51502,6 +51325,7 @@
 		"class": "enemy",
 		"type": "0x5640",
 		"name": "Lady Valeria",
+		"biome": "cathedral",
 		"stats": {
 			"maxHealth": 65000,
 			"defense": 40
@@ -51720,6 +51544,7 @@
 		"class": "enemy",
 		"type": "0x5641",
 		"name": "Lightning Rod",
+		"biome": "cathedral",
 		"level": 25,
 		"archetype": "encounterMinion",
 		"textures": "cathedral-lightning-rod",
@@ -51749,6 +51574,7 @@
 		"class": "enemy",
 		"type": "0x5642",
 		"name": "Valeria's Vindication",
+		"biome": "cathedral",
 		"level": 25,
 		"archetype": "encounterMinion",
 		"textures": "cathedral-katana",
@@ -51791,6 +51617,7 @@
 		"class": "enemy",
 		"type": "0x5643",
 		"name": "Valeria's Severance",
+		"biome": "cathedral",
 		"level": 25,
 		"archetype": "encounterMinion",
 		"textures": "cathedral-kunai-large",
@@ -51814,6 +51641,7 @@
 		"class": "enemy",
 		"type": "0x5644",
 		"name": "Paladin of Valeria",
+		"biome": "cathedral",
 		"stats": {
 			"maxHealth": 2500,
 			"defense": 25
@@ -51854,593 +51682,6 @@
 				"radius": 0.4,
 				"rotation": -2,
 				"animationIndex": -1
-			}
-		]
-	},
-	{
-		"class": "enemy",
-		"type": "0x5680",
-		"name": "Undead Boar",
-		"stats": {
-			"maxHealth": 1440,
-			"defense": 20
-		},
-		"level": 20,
-		"scalingFactor": 0.15,
-		"exp": 290,
-		"flags": [
-			"alwaysActive"
-		],
-		"archetype": "mob",
-		"textures": [
-			"undead-burrows-boar",
-			"undead-burrows-boar-leader"
-		],
-		"attacks": [
-			{
-				"type": "projectile",
-				"textures": [
-					"plains-shaman-bone-1",
-					"plains-shaman-bone-2"
-				],
-				"sfx": "staff-swing",
-				"damage": 70,
-				"radius": 0.4,
-				"lifetime": 1800,
-				"speed": 6,
-				"rotation": 2,
-				"count": 5,
-				"animationIndex": -1,
-				"gap": 72
-			},
-			{
-				"type": "projectile",
-				"texture": "plains-boar-wave",
-				"sfx": "charge",
-				"damage": 140,
-				"radius": 1.25,
-				"lifetime": 400,
-				"speed": 15,
-				"delay": 800,
-				"onHit": [
-					{
-						"class": "move",
-						"statusEffect": "knockback",
-						"priority": 5,
-						"duration": 300,
-						"range": 3
-					}
-				]
-			},
-			{
-				"type": "bomb",
-				"animationIndex": -1,
-				"radius": 1.25,
-				"effect": "aoe",
-				"origin": "entity",
-				"sfx": "lightning"
-			}
-		]
-	},
-	{
-		"class": "enemy",
-		"type": "0x5681",
-		"name": "Undead Cow",
-		"stats": {
-			"maxHealth": 900,
-			"defense": 20
-		},
-		"level": 20,
-		"scalingFactor": 0.15,
-		"exp": 180,
-		"flags": [
-			"alwaysActive"
-		],
-		"archetype": "mob",
-		"textures": [
-			"undead-burrows-cow",
-			"undead-burrows-cow-leader"
-		],
-		"attacks": [
-			{
-				"type": "bomb",
-				"sfx": "thud",
-				"damage": 70,
-				"radius": 1.5,
-				"animationIndex": -1,
-				"onHit": [
-					{
-						"class": "force",
-						"magnitude": 10
-					},
-					{
-						"class": "statusEffect",
-						"type": "dazed",
-						"duration": 600
-					}
-				]
-			},
-			{
-				"type": "bomb",
-				"animationIndex": -1,
-				"radius": 1.25,
-				"effect": "aoe",
-				"origin": "entity",
-				"sfx": "lightning"
-			}
-		]
-	},
-	{
-		"class": "enemy",
-		"type": "0x5682",
-		"name": "Undead Totem",
-		"stats": {
-			"maxHealth": 2000,
-			"defense": 20
-		},
-		"level": 20,
-		"scalingFactor": 0.15,
-		"exp": 320,
-		"archetype": "mob",
-		"textures": [
-			"undead-burrows-totem"
-		],
-		"light": "candle",
-		"flags": [
-			"noFlip",
-			"stationary",
-			"alwaysActive"
-		],
-		"attacks": [
-			{
-				"type": "bomb",
-				"animationIndex": -1,
-				"radius": 3,
-				"effect": "aoe",
-				"origin": "entity",
-				"sfx": "lightning"
-			},
-			{
-				"type": "bomb",
-				"effect": "none",
-				"animationIndex": -1,
-				"sfx": "undead-totem-revive"
-			}
-		]
-	},
-	{
-		"class": "enemy",
-		"type": "0x5683",
-		"name": "Undead Wook Wolf",
-		"stats": {
-			"maxHealth": 900,
-			"defense": 20
-		},
-		"level": 20,
-		"scalingFactor": 0.15,
-		"exp": 180,
-		"flags": [
-			"alwaysActive"
-		],
-		"archetype": "mob",
-		"textures": [
-			"undead-burrows-wook-wolf",
-			"undead-burrows-wook-wolf-leader"
-		],
-		"attacks": [
-			{
-				"type": "slash",
-				"sfx": "bite",
-				"damage": 55,
-				"delay": 100,
-				"spread": 120,
-				"radius": 2.5
-			},
-			{
-				"type": "bomb",
-				"animationIndex": -1,
-				"radius": 1.25,
-				"effect": "aoe",
-				"origin": "entity",
-				"sfx": "lightning"
-			}
-		]
-	},
-	{
-		"class": "enemy",
-		"type": "0x5684",
-		"name": "Undead Shaman",
-		"stats": {
-			"maxHealth": 22000,
-			"defense": 20
-		},
-		"level": 22,
-		"armor": 40,
-		"exp": 1600,
-		"archetype": "encounter",
-		"textures": [
-			"undead-burrows-shaman",
-			"undead-burrows-shaman-boar"
-		],
-		"flags": [
-			"alwaysActive"
-		],
-		"attacks": [
-			{
-				"type": "projectile",
-				"textures": [
-					"plains-shaman-bone-1",
-					"plains-shaman-bone-2"
-				],
-				"sfx": "staff-swing",
-				"damage": 80,
-				"radius": 0.2,
-				"lifetime": 1800,
-				"speed": 6,
-				"rotation": 2,
-				"count": 5,
-				"animationIndex": -1,
-				"gap": 72
-			},
-			{
-				"type": "projectile",
-				"texture": "plains-boar-wave",
-				"sfx": "charge",
-				"damage": 150,
-				"radius": 1.25,
-				"lifetime": 400,
-				"speed": 15,
-				"delay": 800,
-				"onHit": [
-					{
-						"class": "move",
-						"statusEffect": "knockback",
-						"priority": 5,
-						"duration": 300,
-						"range": 4
-					}
-				]
-			},
-			{
-				"type": "bomb",
-				"animationIndex": -1,
-				"radius": 3,
-				"effect": "aoe",
-				"origin": "entity",
-				"sfx": "lightning"
-			}
-		]
-	},
-	{
-		"class": "enemy",
-		"type": "0x5685",
-		"name": "Undead Shaman Skull Controller",
-		"archetype": "encounterMinion"
-	},
-	{
-		"class": "enemy",
-		"type": "0x5686",
-		"name": "Undead Shaman Skull",
-		"archetype": "encounterMinion",
-		"texture": "undead-burrows-shaman-skull",
-		"deadLifetime": 150,
-		"level": 21,
-		"stats": {
-			"maxHealth": 1250,
-			"defense": 20
-		},
-		"flags": [
-			"alwaysActive"
-		],
-		"attacks": [
-			{
-				"type": "projectile",
-				"texture": "undead-burrows-swirl",
-				"sfx": "shroom-charm",
-				"animationIndex": -1,
-				"damage": 70,
-				"trueDamage": false,
-				"collides": false,
-				"radius": 0.35,
-				"rotation": -2,
-				"gapDelay": 50,
-				"gap": 20,
-				"speed": 8,
-				"count": 2,
-				"lifetime": 1100
-			},
-			{
-				"type": "projectile",
-				"texture": "undead-burrows-swirl",
-				"sfx": "shroom-charm",
-				"animationIndex": -1,
-				"damage": 70,
-				"trueDamage": false,
-				"collides": false,
-				"radius": 0.35,
-				"rotation": -2,
-				"gapDelay": 50,
-				"gap": 20,
-				"speed": 8,
-				"count": 3,
-				"lifetime": 1600
-			}
-		]
-	},
-	{
-		"class": "enemy",
-		"type": "0x5687",
-		"name": "Undead Minion Skull",
-		"flags": [
-			"alwaysActive"
-		],
-		"archetype": "mob",
-		"texture": "undead-burrows-shaman-skull",
-		"deadLifetime": 150,
-		"stats": {
-			"maxHealth": 500,
-			"defense": 20
-		},
-		"level": 20,
-		"scalingFactor": 0.15,
-		"exp": 50,
-		"attacks": [
-			{
-				"type": "projectile",
-				"texture": "undead-burrows-swirl",
-				"sfx": "shroom-charm",
-				"animationIndex": -1,
-				"damage": 70,
-				"radius": 0.35,
-				"rotation": -2,
-				"gapDelay": 50,
-				"gap": 20,
-				"speed": -8,
-				"count": 5,
-				"lifetime": 1200
-			},
-			{
-				"type": "projectile",
-				"texture": "undead-burrows-swirl",
-				"sfx": "shroom-charm",
-				"animationIndex": -1,
-				"damage": 70,
-				"radius": 0.35,
-				"rotation": -2,
-				"gapDelay": 50,
-				"gap": 20,
-				"speed": 8,
-				"count": 4,
-				"lifetime": 1200
-			}
-		]
-	},
-	{
-		"class": "enemy",
-		"type": "0x5688",
-		"name": "Undead Treasure",
-		"archetype": "mob",
-		"texture": "undead-treasure",
-		"stats": {
-			"maxHealth": 7500,
-			"defense": 20
-		},
-		"flags": [
-			"noFlip",
-			"stationary"
-		],
-		"level": 21,
-		"scalingFactor": 0.15,
-		"exp": 640,
-		"attacks": [
-			{
-				"type": "bomb",
-				"texture": "undead-burrows-bundle",
-				"damage": 110,
-				"rotation": 1,
-				"animationIndex": -1,
-				"radius": 3,
-				"delay": 1350,
-				"sfx": "thud",
-				"effect": "shaman-skulls"
-			}
-		]
-	},
-	{
-		"class": "enemy",
-		"type": "0x5689",
-		"name": "Baby Rock Rabbit",
-		"stats": {
-			"maxHealth": 300,
-			"defense": 0
-		},
-		"level": 20,
-		"scalingFactor": 0.15,
-		"exp": 30,
-		"archetype": "mob",
-		"texture": "undead-burrows-baby-rock-rabbit"
-	},
-	{
-		"class": "enemy",
-		"type": "0x568a",
-		"name": "Undead Mouse",
-		"stats": {
-			"maxHealth": 900,
-			"defense": 20
-		},
-		"level": 20,
-		"scalingFactor": 0.15,
-		"exp": 170,
-		"flags": [
-			"alwaysActive"
-		],
-		"archetype": "mob",
-		"texture": "undead-burrows-mouse",
-		"attacks": [
-			{
-				"type": "projectile",
-				"textures": [
-					"undead-burrows-bone-small-1",
-					"undead-burrows-bone-small-2"
-				],
-				"sfx": "staff-swing",
-				"sfxPeriod": 100,
-				"damage": 70,
-				"radius": 0.2,
-				"lifetime": 1200,
-				"speed": 10,
-				"height": "floor",
-				"rotation": 3,
-				"count": 4,
-				"gapDelay": 100,
-				"gapDirection": "counterClockwise",
-				"gap": 16
-			},
-			{
-				"type": "projectile",
-				"textures": [
-					"undead-burrows-bone-small-1",
-					"undead-burrows-bone-small-2"
-				],
-				"sfx": "staff-swing",
-				"sfxPeriod": 100,
-				"damage": 70,
-				"radius": 0.2,
-				"height": "floor",
-				"lifetime": 1200,
-				"speed": 10,
-				"rotation": -3,
-				"count": 4,
-				"gapDelay": 100,
-				"gapDirection": "clockwise",
-				"gap": 16
-			}
-		]
-	},
-	{
-		"class": "enemy",
-		"type": "0x568b",
-		"name": "Rock Rabbit",
-		"stats": {
-			"maxHealth": 1750,
-			"defense": 0
-		},
-		"level": 20,
-		"scalingFactor": 0.15,
-		"exp": 190,
-		"archetype": "mob",
-		"texture": "undead-burrows-rock-rabbit",
-		"attacks": [
-			{
-				"sfx": "stone-smash",
-				"type": "bomb",
-				"texture": "mountains-rock",
-				"damage": 75,
-				"radius": 1,
-				"delay": 600,
-				"count": 2,
-				"rotation": 1,
-				"animationIndex": -1,
-				"trail": "none",
-				"gap": 36,
-				"effect": "stone-smash",
-				"onHit": [
-					{
-						"class": "force",
-						"magnitude": 10
-					},
-					{
-						"class": "move",
-						"statusEffect": "knockback",
-						"priority": 5,
-						"duration": 150,
-						"range": 1.5
-					}
-				]
-			},
-			{
-				"sfx": "stone-smash",
-				"type": "bomb",
-				"texture": "mountains-rock",
-				"damage": 75,
-				"radius": 1,
-				"delay": 600,
-				"count": 3,
-				"rotation": 1,
-				"trail": "none",
-				"animationIndex": -1,
-				"gap": 36,
-				"effect": "stone-smash",
-				"onHit": [
-					{
-						"class": "force",
-						"magnitude": 10
-					},
-					{
-						"class": "move",
-						"statusEffect": "knockback",
-						"priority": 5,
-						"duration": 150,
-						"range": 1.5
-					}
-				]
-			}
-		]
-	},
-	{
-		"class": "enemy",
-		"type": "0x568c",
-		"name": "Undead Amalgamation",
-		"stats": {
-			"maxHealth": 1125,
-			"defense": 20
-		},
-		"level": 21,
-		"scalingFactor": 0.15,
-		"exp": 170,
-		"flags": [
-			"alwaysActive"
-		],
-		"archetype": "mob",
-		"texture": "undead-burrows-amalgamation",
-		"attacks": [
-			{
-				"type": "projectile",
-				"textures": [
-					"plains-shaman-bone-1",
-					"plains-shaman-bone-2"
-				],
-				"sfx": "staff-swing",
-				"sfxPeriod": 100,
-				"damage": 70,
-				"radius": 0.2,
-				"amplitude": -1,
-				"frequency": 0.275,
-				"lifetime": 1200,
-				"speed": 10,
-				"rotation": 3,
-				"count": 4,
-				"gapDelay": 100,
-				"gap": 16
-			},
-			{
-				"type": "projectile",
-				"textures": [
-					"plains-shaman-bone-1",
-					"plains-shaman-bone-2"
-				],
-				"sfx": "staff-swing",
-				"sfxPeriod": 100,
-				"damage": 70,
-				"amplitude": -1,
-				"frequency": -0.275,
-				"radius": 0.2,
-				"lifetime": 1200,
-				"speed": 10,
-				"rotation": -3,
-				"count": 5,
-				"gapDelay": 100,
-				"gap": 16
 			}
 		]
 	},
@@ -53753,15 +52994,6 @@
 		"rig": false
 	},
 	{
-		"class": "enemy",
-		"type": "0x8000",
-		"name": "Horse",
-		"texture": "horse",
-		"stats": {
-			"maxHealth": 800
-		}
-	},
-	{
 		"class": "blessing",
 		"type": "0xa000",
 		"name": "Thread of Fate",
@@ -54429,77 +53661,6 @@
 						"amount": 50
 					}
 				]
-			}
-		]
-	},
-	{
-		"class": "blessing",
-		"type": "0xa027",
-		"name": "Curse of the Undead",
-		"description": "Necromancy stolen from the Undead Shaman, paid for with your own body.",
-		"textures": [
-			"curse-undead",
-			"curse-undead"
-		],
-		"blessingStyle": "standard",
-		"abilityStyle": "power",
-		"shadow": false,
-		"modifiers": [
-			{
-				"class": "trigger",
-				"events": [
-					"killedEnemy"
-				],
-				"cooldown": 3000,
-				"conditions": [
-					{
-						"class": "highHealth",
-						"percentage": 90
-					},
-					{
-						"class": "minionsBelow",
-						"type": "0x2e03",
-						"count": 3
-					}
-				],
-				"actions": [
-					{
-						"class": "spawn",
-						"type": "0x2e03",
-						"leader": true,
-						"tooltip": false
-					},
-					{
-						"class": "damageOverTime",
-						"statusEffect": "bleeding",
-						"damage": 20,
-						"ticks": 2,
-						"tickRate": 1000,
-						"trueDamage": true
-					},
-					{
-						"class": "attack",
-						"index": 0,
-						"execute": false
-					}
-				]
-			}
-		],
-		"attacks": [
-			{
-				"type": "projectile",
-				"texture": "undead-burrows-swirl-ally",
-				"sfx": "shroom-charm",
-				"animationIndex": -1,
-				"damage": 45,
-				"collides": false,
-				"radius": 0.35,
-				"rotation": -2,
-				"gapDelay": 50,
-				"gap": 20,
-				"speed": 10,
-				"count": 2,
-				"lifetime": 700
 			}
 		]
 	},
@@ -55591,8 +54752,8 @@
 				"requirements": [
 					{
 						"class": "kill",
-						"type": "0x5586",
-						"count": 10
+						"type": "0x519d",
+						"count": 5
 					}
 				],
 				"rewards": [
@@ -55609,7 +54770,7 @@
 				"requirements": [
 					{
 						"class": "kill",
-						"type": "0x5584",
+						"type": "0x532e",
 						"count": 3
 					}
 				],
@@ -55624,7 +54785,7 @@
 				"requirements": [
 					{
 						"class": "kill",
-						"type": "0x5585",
+						"type": "0x5500",
 						"count": 1
 					}
 				],
@@ -55654,8 +54815,8 @@
 				"requirements": [
 					{
 						"class": "kill",
-						"type": "0x5586",
-						"count": 10
+						"type": "0x5125",
+						"count": 5
 					}
 				],
 				"rewards": [
@@ -55672,7 +54833,7 @@
 				"requirements": [
 					{
 						"class": "kill",
-						"type": "0x5584",
+						"type": "0x5423",
 						"count": 3
 					}
 				],
@@ -55687,7 +54848,7 @@
 				"requirements": [
 					{
 						"class": "kill",
-						"type": "0x5585",
+						"type": "0x5600",
 						"count": 1
 					}
 				],
@@ -55717,8 +54878,8 @@
 				"requirements": [
 					{
 						"class": "kill",
-						"type": "0x5586",
-						"count": 10
+						"type": "0x50a1",
+						"count": 5
 					}
 				],
 				"rewards": [
@@ -55735,7 +54896,7 @@
 				"requirements": [
 					{
 						"class": "kill",
-						"type": "0x5584",
+						"type": "0x5221",
 						"count": 3
 					}
 				],
@@ -55750,7 +54911,7 @@
 				"requirements": [
 					{
 						"class": "kill",
-						"type": "0x5585",
+						"type": "0x5500",
 						"count": 1
 					}
 				],
@@ -56128,252 +55289,6 @@
 							"type": "0xc83",
 							"count": 5
 						}
-					}
-				]
-			}
-		]
-	},
-	{
-		"class": "quest",
-		"type": "0xd109",
-		"name": "Lost Souls Quest",
-		"description": "Help those who have lost their way, gather what the earth offers, and confront the looming shadow that stirs beyond the pumpkin fields. Something dark waits in the mist...",
-		"keepOnDeath": true,
-		"acceptCooldownHours": 24,
-		"variants": [
-			"0xd10a",
-			"0xd10b",
-			"0xd10c"
-		],
-		"phases": [
-			{
-				"requirements": [
-					{
-						"class": "kill",
-						"type": "0x5586",
-						"count": 5
-					}
-				],
-				"rewards": [
-					{
-						"class": "item",
-						"item": {
-							"type": "0x566",
-							"count": 2
-						}
-					}
-				]
-			},
-			{
-				"requirements": [
-					{
-						"class": "kill",
-						"type": "0x5594",
-						"count": 1
-					}
-				],
-				"rewards": [
-					{
-						"class": "item",
-						"item": {
-							"type": "0x568",
-							"count": 2
-						}
-					}
-				]
-			},
-			{
-				"requirements": [
-					{
-						"class": "kill",
-						"type": "0x5584",
-						"count": 3
-					}
-				],
-				"rewards": [
-					{
-						"class": "item",
-						"item": "0xc80"
-					}
-				]
-			}
-		]
-	},
-	{
-		"class": "quest",
-		"type": "0xd10a",
-		"name": "Lost Souls Quest",
-		"description": "Help those who have lost their way, gather what the earth offers, and confront the looming shadow that stirs beyond the pumpkin fields. Something dark waits in the mist...",
-		"keepOnDeath": true,
-		"phases": [
-			{
-				"requirements": [
-					{
-						"class": "kill",
-						"type": "0x5586",
-						"count": 5
-					}
-				],
-				"rewards": [
-					{
-						"class": "item",
-						"item": {
-							"type": "0x567",
-							"count": 2
-						}
-					}
-				]
-			},
-			{
-				"requirements": [
-					{
-						"class": "kill",
-						"type": "0x531a",
-						"count": 1
-					}
-				],
-				"rewards": [
-					{
-						"class": "item",
-						"item": {
-							"type": "0x566",
-							"count": 2
-						}
-					}
-				]
-			},
-			{
-				"requirements": [
-					{
-						"class": "kill",
-						"type": "0x5584",
-						"count": 3
-					}
-				],
-				"rewards": [
-					{
-						"class": "item",
-						"item": "0xc80"
-					}
-				]
-			}
-		]
-	},
-	{
-		"class": "quest",
-		"type": "0xd10b",
-		"name": "Lost Souls Quest",
-		"description": "Help those who have lost their way, gather what the earth offers, and confront the looming shadow that stirs beyond the pumpkin fields. Something dark waits in the mist...",
-		"keepOnDeath": true,
-		"phases": [
-			{
-				"requirements": [
-					{
-						"class": "kill",
-						"type": "0x5586",
-						"count": 5
-					}
-				],
-				"rewards": [
-					{
-						"class": "item",
-						"item": {
-							"type": "0x566",
-							"count": 2
-						}
-					}
-				]
-			},
-			{
-				"requirements": [
-					{
-						"class": "kill",
-						"type": "0x5409",
-						"count": 1
-					}
-				],
-				"rewards": [
-					{
-						"class": "item",
-						"item": {
-							"type": "0x568",
-							"count": 2
-						}
-					}
-				]
-			},
-			{
-				"requirements": [
-					{
-						"class": "kill",
-						"type": "0x5584",
-						"count": 3
-					}
-				],
-				"rewards": [
-					{
-						"class": "item",
-						"item": "0xc80"
-					}
-				]
-			}
-		]
-	},
-	{
-		"class": "quest",
-		"type": "0xd10c",
-		"name": "Lost Souls Quest",
-		"description": "Help those who have lost their way, gather what the earth offers, and confront the looming shadow that stirs beyond the pumpkin fields. Something dark waits in the mist...",
-		"keepOnDeath": true,
-		"phases": [
-			{
-				"requirements": [
-					{
-						"class": "kill",
-						"type": "0x5586",
-						"count": 5
-					}
-				],
-				"rewards": [
-					{
-						"class": "item",
-						"item": {
-							"type": "0x568",
-							"count": 2
-						}
-					}
-				]
-			},
-			{
-				"requirements": [
-					{
-						"class": "kill",
-						"type": "0x5200",
-						"count": 1
-					}
-				],
-				"rewards": [
-					{
-						"class": "item",
-						"item": {
-							"type": "0x567",
-							"count": 2
-						}
-					}
-				]
-			},
-			{
-				"requirements": [
-					{
-						"class": "kill",
-						"type": "0x5584",
-						"count": 3
-					}
-				],
-				"rewards": [
-					{
-						"class": "item",
-						"item": "0xc80"
 					}
 				]
 			}
