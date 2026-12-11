@@ -1,4 +1,4 @@
-// Tooltip HTML: port of the game client ItemTooltip, ActionTooltip and ModifierTooltip (Hud/Tooltips/Content).
+// Tooltip HTML: a port of the game client's item, action and modifier tooltips.
 
 import { classes, definitions, get, isHidden, pixel, strings, sprites, textureOf, uiSprites, type Def } from './game';
 import {

@@ -1,8 +1,4 @@
 # Build the site and publish it to wiki.bornagain.gg; pull requests build only.
-#
-# The site is a bucket behind CloudFront in the production AWS account (infra/wiki-stack.yml, stack born-again-wiki in
-# us-east-1). The job runs in the GitHub Environment `prod` (deployment branches: main), whose variables are the
-# stack's outputs: AWS_ROLE_ARN (DeployRoleArn), BUCKET, DISTRIBUTION_ID. The role trusts only that environment.
 name: Deploy
 
 on:

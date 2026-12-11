@@ -1,4 +1,4 @@
-// Definition JSON parsing, matching the game's model JsonDataNode:
+// Definition JSON parsing, matching the game's own parsing:
 //  - keys are case-insensitive
 //  - lists are looked up as name.trimEnd('s'), name, name+'s', name+'es'; a single value is a one-element list
 //  - enums are names in any case; unparsable values keep the default
@@ -195,7 +195,7 @@ export function attackRange(a: Attack, action: Obj) {
 		: a.speed * (a.lifetime / 1000) * (a.time === 'boomerang' ? 0.5 : 1);
 }
 
-// the game's model Functions, in float32
+// The game's math functions, in float32
 const f = Math.fround;
 
 /** Stat.AttackCooldown, in ms. */

@@ -7,8 +7,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro check",
-    "drops": "node scripts/drops.ts"
+    "check": "astro check"
   },
   "engines": {
     "node": ">=22.18"
