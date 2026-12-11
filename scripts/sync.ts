@@ -56,7 +56,11 @@ async function main() {
 
 	const [manifest, packed, anims, atlasBytes, strings] = await Promise.all([
 		get(`${base}/manifest.json`).then((r) => r.json()),
-		get(`${base}/packed.json`).then((r) => r.json() as Promise<any[]>),
+		// a definition file left empty (prod strips unreleased definitions) packs as an empty entry, `},,{`, which the
+		// game's parser skips and JSON.parse rejects
+		get(`${base}/packed.json`)
+			.then((r) => r.text())
+			.then((text) => JSON.parse(text.replace(/\}(\s*,)+\s*\{/g, '},{').replace(/^\s*\[(\s*,)+/, '[').replace(/(,\s*)+\]\s*$/, ']')) as any[]),
 		get(`${base}/packed.anim`).then((r) => r.json() as Promise<Animation[]>),
 		get(`${base}/packed.png`).then(async (r) => Buffer.from(await r.arrayBuffer())),
 		get(`${base}/en.strings.json`).then((r) => r.json()),
