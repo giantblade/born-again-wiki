@@ -48417,7 +48417,10 @@
 		"name": "Peaks Spawner",
 		"biome": "peaks",
 		"minionRequirement": 10,
-		"texture": "peaks-grug-mant"
+		"texture": "peaks-grug-mant",
+		"flags": [
+			"alwaysActive"
+		]
 	},
 	{
 		"class": "enemy",
@@ -50264,6 +50267,7 @@
 		"exp": 1000,
 		"radius": 1,
 		"archetype": "encounter",
+		"lootBoost": false,
 		"textures": [
 			"events-wild-pumpkin-1",
 			"events-wild-pumpkin-2",
@@ -50374,6 +50378,7 @@
 		"exp": 500,
 		"radius": 1,
 		"archetype": "encounter",
+		"lootBoost": false,
 		"textures": "events-wild-pumpkin-1",
 		"disableFlags": [
 			"scaling"
@@ -50412,7 +50417,8 @@
 		"archetype": "encounter",
 		"textures": "training-bamboo-2",
 		"flags": [
-			"noFlip"
+			"noFlip",
+			"stationary"
 		],
 		"attacks": [
 			{
@@ -50447,6 +50453,7 @@
 		"exp": 1000,
 		"radius": 1,
 		"archetype": "encounter",
+		"lootBoost": false,
 		"textures": [
 			"events-turkey-egg-1",
 			"events-turkey-egg-2",
@@ -50630,6 +50637,7 @@
 		"exp": 500,
 		"radius": 1,
 		"archetype": "encounter",
+		"lootBoost": false,
 		"texture": "events-baby-turkey"
 	},
 	{
@@ -50644,6 +50652,7 @@
 		"exp": 1000,
 		"radius": 1,
 		"archetype": "encounter",
+		"lootBoost": false,
 		"textures": [
 			"events-prized-turkey-egg-1",
 			"events-prized-turkey-egg-2",
@@ -50674,6 +50683,7 @@
 		"exp": 1000,
 		"radius": 0.5,
 		"archetype": "mob",
+		"lootBoost": false,
 		"texture": "events-valentines-fox",
 		"flags": [
 			"alwaysActive",
@@ -50893,6 +50903,7 @@
 		"exp": 500,
 		"radius": 0.6,
 		"archetype": "mob",
+		"lootBoost": false,
 		"textures": "events-festive-lantern-p",
 		"attack": [
 			{
