@@ -6857,7 +6857,7 @@
 							"class": "move",
 							"duration": 300,
 							"minRange": 0,
-							"maxRange": 99,
+							"maxRange": 20,
 							"statusEffect": "invincible",
 							"priority": 10,
 							"tooltip": false,
@@ -12037,7 +12037,7 @@
 							"class": "move",
 							"duration": 400,
 							"minRange": 0,
-							"maxRange": 99,
+							"maxRange": 20,
 							"gizmo": false,
 							"tooltip": false
 						},
