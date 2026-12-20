@@ -49993,6 +49993,16 @@
 		"type": "0x5581",
 		"name": "Saint Klaus",
 		"biome": "events",
+		"events": [
+			"dunes",
+			"isles",
+			"jungle",
+			"gorge",
+			"plains",
+			"peaks"
+		],
+		"eventsStart": "2026-12-19T07:00:00Z",
+		"eventsEnd": "2027-01-04T08:00:00Z",
 		"scalingFactor": 0.2,
 		"stats": {
 			"maxHealth": 35000,
@@ -55020,7 +55030,7 @@
 				"requirements": [
 					{
 						"class": "kill",
-						"type": "0x5125",
+						"type": "0x5582",
 						"count": 5
 					}
 				],
@@ -55038,7 +55048,7 @@
 				"requirements": [
 					{
 						"class": "kill",
-						"type": "0x5600",
+						"type": "0x5581",
 						"count": 2
 					}
 				],
