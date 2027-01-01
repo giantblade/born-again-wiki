@@ -54524,6 +54524,13 @@
 		"rarity": "limited"
 	},
 	{
+		"class": "hat",
+		"type": "0xb07c",
+		"name": "Pirate's Straw Hat",
+		"texture": "hats-january",
+		"rarity": "limited"
+	},
+	{
 		"class": "pet",
 		"type": "0xb800",
 		"name": "Pet Black Gloop",
@@ -54758,6 +54765,14 @@
 		"name": "Pet Deer",
 		"rarity": "Limited",
 		"texture": "pets-deer",
+		"saveCost": 1000
+	},
+	{
+		"class": "pet",
+		"type": "0xb82d",
+		"name": "Pet Pirate Monkey",
+		"rarity": "Limited",
+		"texture": "pets-pirate-monkey",
 		"saveCost": 1000
 	},
 	{
@@ -55612,6 +55627,44 @@
 				"paid": {
 					"class": "sanctuary",
 					"pet": "0xb82c",
+					"fallback": {
+						"type": "0x567",
+						"count": 3
+					}
+				}
+			}
+		]
+	},
+	{
+		"class": "season",
+		"type": "0xe003",
+		"name": "January 2027",
+		"month": "2027-01",
+		"replace": [
+			{
+				"milestone": 1,
+				"paid": {
+					"class": "wardrobe",
+					"hat": "0xb07c",
+					"fallback": {
+						"type": "0x567",
+						"count": 3
+					}
+				}
+			},
+			{
+				"milestone": 25,
+				"free": {
+					"class": "wardrobe",
+					"hat": "0xb047",
+					"fallback": {
+						"type": "0xa0f",
+						"count": 1
+					}
+				},
+				"paid": {
+					"class": "sanctuary",
+					"pet": "0xb82d",
 					"fallback": {
 						"type": "0x567",
 						"count": 3

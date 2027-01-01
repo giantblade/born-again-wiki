@@ -3279,6 +3279,11 @@
 		"h": 8,
 		"frames": 1
 	},
+	"hats-january": {
+		"w": 11,
+		"h": 7,
+		"frames": 1
+	},
 	"hats-jolly-cap": {
 		"w": 12,
 		"h": 9,
@@ -6932,6 +6937,11 @@
 	"pets-pig-pink": {
 		"w": 11,
 		"h": 7,
+		"frames": 1
+	},
+	"pets-pirate-monkey": {
+		"w": 12,
+		"h": 12,
 		"frames": 1
 	},
 	"pets-puffin": {
